@@ -1,0 +1,65 @@
+# Criteria as given by the program team on 2026-12-06. Interpretations are marked [INTERPRETATION].
+id: delta-incubator-indian-nonprofits-2026
+title: "The Delta: incubator applicant sourcing from peer funder portfolios"
+purpose: >
+  Find Indian non-profits that are young (operating since 2016 or later), tech-first,
+  and already testing their solution at meaningful scale. Candidates come from
+  the portfolios of ACT Grants, DRK Foundation, the Gates Foundation and the Koita Foundation.
+  Founders of qualifying organizations are profiled as the second part of the research.
+
+order: sequential   # Level 1 -> Level 2 -> Level 3; failing Level 1 or Level 2 eliminates
+
+levels:
+  - level: 1
+    name: "Registered Indian non-profit"
+    gate: hard
+    unknown_policy: eliminate   # "if not stated as a registered non-profit -> automatically removed"
+    checks:
+      - id: L1.indian_nonprofit
+        question: "Is it a registered non-profit in India?"
+        pass_definition: >
+          An Indian-registered non-profit entity: Trust, Society, or Section 8 (formerly Section 25) company.
+          Stated by the funder's portfolio listing or by the organization itself (registration
+          details such as 12A/80G/FCRA/CSR-1 or NGO Darpan), or shown in a registry
+          (MCA Section 8 licence, NGO Darpan).
+        fail_definition: >
+          A for-profit company (Pvt Ltd/LLP), a government body, a university or public research
+          institute, a foreign organization with no Indian non-profit entity, or no statement of
+          non-profit registration found.
+        notes: "[INTERPRETATION] Government bodies, universities and public research institutes are not counted as non-profits for this purpose."
+
+  - level: 2
+    name: "Operating under 10 years"
+    gate: hard
+    unknown_policy: eliminate_and_flag
+    checks:
+      - id: L2.age
+        question: "Was the organization formed, or did it start operating, in 2016 or later?"
+        pass_definition: "Founded or started operations on or after 1 Jan 2016."
+        fail_definition: "Founded or operating before 2016 (an older predecessor or parent program counts as the start)."
+        notes: "[INTERPRETATION] When the registration date and the operations start differ, the earlier date is used. A Gates grant committed before 2016 is treated as proof the organization existed before 2016."
+
+  - level: 3
+    name: "Tech-first, tested solution, responsible AI"
+    gate: scored   # applied only to organizations passing L1 and L2; used to rank
+    checks:
+      - id: L3.tech_first
+        question: "Is the organization or its product tech-first in the social sector?"
+        pass_definition: "A technology product or platform (software, AI, data, digital public good, hardware) is the core delivery mechanism, not a support tool."
+      - id: L3.tested
+        question: "Is the solution already tested, with meaningful reach (not small or low-impact)?"
+        pass_definition: "Live deployments or pilots with reported reach or outcomes (users, beneficiaries, partner states or institutions), or independent evaluation."
+      - id: L3.responsible_ai
+        question: "Does it show a commitment to building AI responsibly?"
+        pass_definition: "Public evidence such as AI or ethics principles, data privacy and consent practices, bias or safety evaluation, human-in-the-loop design, open-source or openness commitments, or participation in responsible-AI initiatives."
+        notes: "[INTERPRETATION] If the organization does not build with AI, this is recorded as 'N/A (no AI)'."
+    rating: >
+      [INTERPRETATION] Strong = tech-first, tested and responsible-AI evidence all pass;
+      Good = tech-first and tested pass but responsible-AI evidence is missing or N/A;
+      Weak = tech-first or tested is partial; Fail = not tech-first or not tested.
+
+second_part:
+  founders: >
+    For every organization passing L1 and L2: list the founders and co-founders (name, role, public LinkedIn URL),
+    their background (education, prior work and ventures), and signals of full-time commitment
+    (the current role is the only role listed, statements in interviews or bios). Mark full-time as Yes / Likely / Unclear / No.
