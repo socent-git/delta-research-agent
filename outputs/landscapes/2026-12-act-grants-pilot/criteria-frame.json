@@ -1,0 +1,98 @@
+{
+  "profile_id": "delta-incubator-2026",
+  "purpose": "Find high-quality, tech-first social enterprises under 10 years old to invite to apply to The Delta incubator, sourced from the portfolios of reputable peer-or-better funders and fellowships (ACT Grants, DRK Foundation, Echoing Green and similar), where selection by such a funder is itself a quality signal, and which The Delta can realistically reach and help.",
+  "levels": [
+    {
+      "level": 1,
+      "name": "Eligibility gate",
+      "gate": "hard",
+      "checks": [
+        {
+          "id": "L1.age",
+          "question": "Was the organization founded within the last 10 years (as of 2026-12-06)?",
+          "pass_definition": "Earliest documented founding date (incorporation/registration date or operating start date, whichever is earlier) falls in calendar year 2016 or later.",
+          "fail_definition": "Earliest documented founding date (incorporation or operating start) is in 2015 or earlier, established by a T1 registry record or two independent T2/T3 sources that agree. A later re-incorporation (e.g. NGO-to-company conversion, new legal entity) does not reset the date if the same venture was operating before 2016.",
+          "evidence_needed": "One T1 registry record (MCA/Zauba Corp, NGO Darpan, Companies House, IRS/Candid) OR two independent sources (e.g. funder profile + LinkedIn company page) stating the same year. Record incorporation date and operating start date separately when they differ; use the earlier one and flag the discrepancy. If sources conflict, prefer T1 and show both."
+        },
+        {
+          "id": "L1.tech_first",
+          "question": "Is technology the core product or primary delivery mechanism through which the organization creates impact?",
+          "pass_definition": "The organization's main offering, as described on its official product/solution pages, is a technology product or platform it builds or operates (software/app, AI/ML or data product, hardware/deep tech device, or digital marketplace/platform), AND that technology is what delivers the impact or provides its scale/cost advantage (the counterfactual test: without the technology, the core model would not function). Corroborated by at least one independent source (funder profile, media, app store listing, GitHub repo, patent) that describes it as a tech product/platform.",
+          "fail_definition": "Impact is primarily delivered through people-intensive services, on-ground programs, advocacy, training or physical distribution, with technology used only as a support tool (website, WhatsApp groups, CRM, MIS/data dashboard, social media), i.e. the model would still work without the tech.",
+          "evidence_needed": "Product/solution description from the official site (T3, acceptable for describing the product) plus at least one independent corroboration (T2 funder profile or media, app store/GitHub/patent listing). Supporting signals: CTO or engineering team on team page/LinkedIn, product screenshots, user/download metrics. Reasoned judgment required; mentions of 'app' or 'AI' alone are not sufficient."
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Thesis & stage fit",
+      "gate": "soft",
+      "checks": [
+        {
+          "id": "L2.social_impact",
+          "question": "Is a social or environmental impact mission the primary purpose of the organization?",
+          "pass_definition": "The official site states a mission centred on outcomes for underserved/low-income/marginalised communities or the environment, AND this is the organization's primary purpose (not a CSR arm or side-line of a mainstream commercial business), AND at least one of: selection by an impact-focused funder/fellowship, or published impact metrics (beneficiaries reached, outcomes measured).",
+          "fail_definition": "Mission is primarily commercial with impact language as marketing or a secondary line, or impact accrues mainly to affluent/mainstream customers with no stated focus on underserved groups or environmental outcomes.",
+          "evidence_needed": "Mission/impact statement from the official site (T3) plus either an impact funder's portfolio listing (T2) or an impact report/metrics page."
+        },
+        {
+          "id": "L2.geography",
+          "question": "[ASSUMPTION] Does the organization operate in, serve, or plan to expand to India?",
+          "pass_definition": "At least one of: a registered entity in India (MCA/NGO Darpan record), named Indian operating locations or offices, beneficiaries/programs/customers in India, a team based in India, or a dated public statement of planned India expansion.",
+          "fail_definition": "No Indian entity, operations, beneficiaries or team, and no stated India plans, after checking the official site, registry search and media.",
+          "evidence_needed": "Location/contact page or registry record, India program pages, or media coverage naming Indian operations."
+        },
+        {
+          "id": "L2.stage",
+          "question": "[ASSUMPTION] Is the organization at a stage where incubation adds value (working product or pilot, but not yet late-stage or scaled)?",
+          "pass_definition": "Has a working product, MVP or live pilot with real users/beneficiaries, AND none of the late-stage markers apply: no Series B or later equity round, no single grant/round above roughly USD 10M, and fewer than 500 employees (LinkedIn company size or stated headcount).",
+          "fail_definition": "Either pre-product (idea or concept only, no pilot or users), or clearly late-stage/scaled: raised Series B or later, OR has 500+ employees, OR operates as a large established institution.",
+          "evidence_needed": "Funding history (Tracxn/Crunchbase, funder announcements, media), team size (LinkedIn company page, website), and product/pilot evidence (app store, case studies, pilot announcements). Headcount and funding are hard facts and need 2 sources or 1 T1."
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Quality & outreach readiness",
+      "gate": "soft",
+      "checks": [
+        {
+          "id": "L3.quality_signal",
+          "question": "Does the organization carry credible external validation from a reputable funder, fellowship, accelerator or award?",
+          "pass_definition": "Listed on the official portfolio/grantee/fellow/awardee page (or official announcement) of at least one reputable funder, fellowship, accelerator or award body (e.g. ACT Grants, DRK Foundation, Echoing Green, Skoll, Schwab, Ashoka, Acumen, Villgro, Social Alpha, Y Combinator, Google.org, MIT Solve). Two or more independent validations is noted as a stronger signal.",
+          "fail_definition": "No verifiable selection by any reputable funder, fellowship, accelerator or award; only self-reported or unverifiable claims, or listings on T4 directories only.",
+          "evidence_needed": "The funder's or award body's own portfolio/announcement page (T2), not the organization's self-claim alone."
+        },
+        {
+          "id": "L3.active",
+          "question": "Is the organization verifiably active right now?",
+          "pass_definition": "At least one dated public source from 2025-12-06 to 2026-12-06 showing activity: news coverage, a job posting, product release or app store update, blog/social post by the organization, regulatory filing, or funding/partnership announcement.",
+          "fail_definition": "No dated activity found after 2025-12-06 across website, news, LinkedIn, app stores and filings; or evidence of shutdown, dormancy, acquisition-and-wind-down, or a 'strike off' registry status.",
+          "evidence_needed": "At least one dated source within the 12-month window, with the date recorded. Undated website content does not count."
+        },
+        {
+          "id": "L3.reachable",
+          "question": "Can we identify a named founder or leader with a public professional contact channel?",
+          "pass_definition": "At least one current founder, co-founder or CEO/ED is identified by full name AND at least one public professional channel is found: a public LinkedIn profile URL, an organizational email address, or an official contact form on the organization's site.",
+          "fail_definition": "No current founder/leader can be identified by name, or no public professional channel exists (only personal or non-public contact details, which must not be collected).",
+          "evidence_needed": "Official team/about page, LinkedIn, funder profile or media naming the person and their current role; the URL or email of the channel."
+        }
+      ]
+    }
+  ],
+  "decision_rule": "Level 1 is a hard gate: a clear fail on L1.age or L1.tech_first => Not a Fit. If both L1 checks pass: Strong Fit when all L2 and all L3 checks are pass; Fit when no L2 check is fail and at most one L3 check is not pass; otherwise Maybe - needs a call. If either L1 check is unknown after a full search (and none failed): Maybe - needs a call if no L2 check fails and at most one L3 check is not pass; otherwise Insufficient Evidence. A partial on an L1 check is treated as unknown for gating purposes (it cannot produce Strong Fit or Fit) unless it can be resolved to pass or fail during gap-filling.",
+  "outreach_focus": "Suggest the best founder to approach (name, role, public professional channel), a personalised hook based on their recent work or a milestone dated within the last 12 months, and which part of The Delta incubator offer is most relevant to their current stage and gaps.",
+  "assumptions": [
+    "Criteria were taken from criteria/delta-incubator-2026.yaml; its levels, gates, check IDs and decision rule were preserved and only sharpened to be concrete and observable.",
+    "'Within the last 10 years' as of 2026-12-06 is evaluated at calendar-year granularity: founded in 2016 or later passes, matching the profile's own pass definition. An organization founded in late 2016 is treated as passing even though it is marginally over 10 years at the day level.",
+    "Founding date = the earlier of incorporation/registration date and documented operating start date; re-incorporation of the same venture does not reset the clock.",
+    "'Tech-first' is tested with a counterfactual test (would the core model break without the technology?) rather than keyword presence; this follows the profile's wording and methodology section 3.5.",
+    "L2.geography (India focus) is marked [ASSUMPTION] in the source profile and is unconfirmed by the program team; it is a soft check, so failing it lowers the verdict but does not disqualify.",
+    "L2.stage is marked [ASSUMPTION] in the source profile. The added 'single round above roughly USD 10M' marker is an interpretation of 'late-stage or scaled' to make the check observable; Series B+ and 500+ staff come from the profile itself.",
+    "L3.quality_signal: for organizations harvested from the ACT Grants portfolio (this pilot scan), the ACT Grants listing itself satisfies the check provided it is verified on ACT's own site; listing the funder names as examples of 'reputable' is an interpretation, not an exhaustive list.",
+    "L3.active uses the window 2025-12-06 to 2026-12-06 (12 months back from today); undated pages do not count as activity evidence.",
+    "Treatment of 'partial' and of L1 'unknown' in the decision rule was not fully specified in the profile; the rule above clarifies it consistently with docs/methodology.md section 5 (unknown hard gates cannot yield Fit or Strong Fit; they yield Maybe or Insufficient Evidence).",
+    "Hard facts (founding year, location, funding, headcount) follow the methodology triangulation rule: two independent sources or one T1 registry record; conflicts are recorded, with T1 preferred.",
+    "Only public information is used for L3.reachable (public LinkedIn URLs, organizational emails, contact forms); no personal phone numbers or addresses."
+  ]
+}
