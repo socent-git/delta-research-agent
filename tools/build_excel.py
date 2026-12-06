@@ -187,7 +187,7 @@ def table(ws, headers, rows, widths, start_row=1, link_cols=(), status_cols=()):
         col = get_column_letter(j)
         rng = f"{col}{start_row + 1}:{col}{last}"
         for txt, fill in [("Pass", "green"), ("Strong", "green"), ("Good", "blue"), ("Fail", "red"), ("Unclear", "amber"),
-                          ("Weak", "amber"), ("Partial", "amber"), ("Yes", "green"), ("Likely", "blue"), ("No evidence", "amber"),
+                          ("Weak", "amber"), ("Partial", "amber"), ("Flagged", "red"), ("Tech-first", "green"), ("Tech-building", "green"), ("Tech-enabled", "amber"), ("Not evident", "red"), ("Yes", "green"), ("Likely", "blue"), ("No evidence", "amber"),
                           ("Not checked", "grey"), ("N/A", "grey")]:
             ws.conditional_formatting.add(rng, FormulaRule(formula=[f'LEFT({col}{start_row + 1},{len(txt)})="{txt}"'], fill=FILLS[fill]))
     return last
@@ -198,7 +198,7 @@ def ck(d, k):
     return v.get("status", ""), v.get("finding", ""), v.get("sources", [])
 
 
-RANK = {"Strong": 0, "Good": 1, "Weak": 2, "Fail": 3, None: 4}
+RANK = {"Strong": 0, "Good": 1, "Weak": 2, "Flagged": 3, "Fail": 3, None: 4}
 
 # ---------------- Shortlist ----------------
 ws = wb.active
@@ -311,9 +311,10 @@ funnel = [
     ("Eliminated at Level 1 (not a registered Indian non-profit)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Eliminated at L1*")', "Includes for-profits, government and academic bodies, foreign organizations, and organizations with no non-profit statement found."),
     ("Eliminated at Level 2 (operating before 2016)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Eliminated at L2*")', "Includes organizations whose founding date could not be verified (marked Unclear)."),
     ("Qualified: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
-    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Strong")', "Tech-first, tested, and evidence of responsible AI."),
-    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Good")', "Tech-first and tested; responsible-AI evidence missing or N/A."),
-    ("   of which Level 3 = Weak / Fail", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Weak")+COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Fail")', "Not clearly tech-first, or not yet tested at meaningful scale."),
+    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
+    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
+    ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
+    ("   of which Level 3 = Flagged (tech not evident; kept for review)", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Flagged")', "Passed L1 and L2, but no evidence of building tech was found. Review manually."),
     ("Not screened (no result returned; re-run needed)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Not screened*")', "Should be 0."),
     ("Similar funders scoring ≥ 70%", f"=COUNTIF('Similar Funders'!{yes_letter}2:{yes_letter}{max(last, 2)},\"Yes\")", "See the Similar Funders sheet."),
 ]
@@ -331,7 +332,7 @@ levels = [
     ("Level 1: Registered Indian non-profit (eliminating)", "Trust, Society or Section 8 company registered in India, stated by the funder listing, the organization (12A/80G/FCRA/registration), or a registry. If not stated, eliminated. Government, academic, for-profit and foreign entities fail."),
     ("Level 2: Operating since 2016 or later (eliminating)", "Founded or started operations on or after 1 Jan 2016; the earlier of registration and operations start is used. A Gates grant committed before 2016 counts as proof the organization existed before 2016. Undatable means eliminated and flagged Unclear."),
     ("Re-check", "Every organization passing L1 and L2 is re-checked by an independent reviewer who tries to refute both passes (looks for an older start or a non-non-profit entity)."),
-    ("Level 3: Tech-first · Tested · Responsible AI (ranking)", "Strong = all three; Good = tech-first and tested, responsible AI missing or N/A; Weak = partial; Fail = not tech-first or not tested."),
+    ("Level 3: Tech-first · Tested · Responsible AI (ranking)", "Ranks, never removes. Tech-first means the organization builds technology itself (not necessarily AI), judged by understanding its work, not keywords. Strong = building tech + tested + responsible AI (or no AI); Good = tech + tested, AI without responsible-AI evidence; Weak = tech tools only or untested; Flagged = tech building not evident, kept for review."),
     ("Part 2: Founders", "Every qualified organization's founders: role, LinkedIn, background, and full-time signal (Yes / Likely / Unclear / No) with evidence."),
 ]
 for a, b in levels:

@@ -64,7 +64,7 @@ const DEEP_SCHEMA = {
     sector: { type: 'string' }, product: { type: 'string' },
     tech_first: CHECK, tested: CHECK, responsible_ai: CHECK,
     reach_metrics: { type: 'string' }, funding_backers: { type: 'string' }, team_size: { type: 'string' },
-    L3_rating: { type: 'string', enum: ['Strong', 'Good', 'Weak', 'Fail'] }, L3_reason: { type: 'string' },
+    L3_rating: { type: 'string', enum: ['Strong', 'Good', 'Weak', 'Flagged'] }, L3_reason: { type: 'string' },
     founders: { type: 'array', items: { type: 'object', properties: {
       name: { type: 'string' }, role: { type: 'string' }, linkedin: { type: 'string' }, background: { type: 'string' },
       full_time: { type: 'string', enum: ['Yes', 'Likely', 'Unclear', 'No'] }, full_time_evidence: { type: 'string' }, sources: { type: 'array', items: { type: 'string' } } },
@@ -188,12 +188,21 @@ async function deep(org) {
   return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and Level 2 (operating since 2016 or later). ${CRIT}
 ORGANIZATION: ${JSON.stringify(org)}
 
-PART A – LEVEL 3 (rate it):
-1. tech_first: is a technology product or platform the core delivery mechanism (not a support tool)? Describe the product.
-2. tested: is the solution already tested, with meaningful reach? Give concrete numbers (users, beneficiaries, states, institutions, government adoption), pilots, evaluations, dates.
-3. responsible_ai: does it use AI? If yes, find public evidence of responsible-AI commitment (AI/ethics principles, privacy and consent policy, bias or safety evaluation,
-   human-in-the-loop, open-source/openness, responsible-AI partnerships or initiatives). Status Pass / Partial / No evidence / N/A (no AI).
-   L3_rating: Strong = tech-first + tested + responsible-AI evidence; Good = tech-first + tested, but responsible AI is missing or N/A; Weak = tech-first or tested only partial; Fail = not tech-first or not tested.
+PART A – LEVEL 3 (rate it; this RANKS, it never removes):
+1. tech_first: is the organization BUILDING in the technology space alongside its social-sector work? Understand what they actually do; do not
+   keyword-match on words like "product", "AI" or "platform" in a portfolio blurb. Look for real signals: an in-house app/platform/software/data system
+   or digital public good they build and maintain, open-source repositories (GitHub), a tech/engineering team or CTO, engineering job postings,
+   product documentation, app-store listings, government or partner deployments of their tech. A product need not be AI.
+   status must start with one of: "Tech-first (core)" = technology they build is the core delivery mechanism; "Tech-building" = substantial in-house
+   tech built alongside programs; "Tech-enabled only" = uses off-the-shelf tools (WhatsApp, Excel, CRM) without building tech; "Not evident" = no tech building found.
+2. tested: is the solution already tested, with meaningful reach (not small or low-impact)? Give concrete numbers (users, beneficiaries, states,
+   institutions, government adoption), pilots, evaluations, with dates. status: "Pass" / "Partial" / "Not evident".
+3. responsible_ai: does it use AI? If yes, find public evidence of responsible-AI commitment (AI/ethics principles, privacy and consent policy, bias
+   or safety evaluation, human-in-the-loop, open-source/openness, responsible-AI partnerships). status: "Pass" / "Partial" / "No evidence" / "N/A (no AI)".
+   Organizations that do not use AI are NOT penalised.
+   L3_rating: "Strong" = Tech-first (core) or Tech-building + tested Pass + (responsible AI Pass/Partial, or N/A); "Good" = tech-first/building + tested
+   Pass/Partial, but uses AI with no responsible-AI evidence, or testing only Partial; "Weak" = Tech-enabled only, or tech present but not yet tested;
+   "Flagged" = tech building not evident (kept on the list for a human look; explain what you checked).
 PART B – FOUNDERS: every founder/co-founder: name, role, public LinkedIn URL, background (education, prior roles/ventures), full_time (Yes / Likely / Unclear / No)
    with the evidence (current role is the only role listed, statements in bios or interviews). Also the best public contact (org email or contact page).
 Also capture: funding/backers, team size, a dated sign of recent activity (last 12 months), red flags, and 2-3 non-obvious insights useful for outreach.

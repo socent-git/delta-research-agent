@@ -26,7 +26,7 @@ levels:
           A for-profit company (Pvt Ltd/LLP), a government body, a university or public research
           institute, a foreign organization with no Indian non-profit entity, or no statement of
           non-profit registration found.
-        notes: "[INTERPRETATION] Government bodies, universities and public research institutes are not counted as non-profits for this purpose."
+        notes: "Confirmed by the program team: government bodies, universities and public research institutes are not counted."
 
   - level: 2
     name: "Operating under 10 years"
@@ -37,26 +37,31 @@ levels:
         question: "Was the organization formed, or did it start operating, in 2016 or later?"
         pass_definition: "Founded or started operations on or after 1 Jan 2016."
         fail_definition: "Founded or operating before 2016 (an older predecessor or parent program counts as the start)."
-        notes: "[INTERPRETATION] When the registration date and the operations start differ, the earlier date is used. A Gates grant committed before 2016 is treated as proof the organization existed before 2016."
+        notes: "Confirmed: the organization must have been working for under 10 years. When registration and operations start differ, the earlier date is used. A Gates grant committed before 2016 proves the organization existed before 2016."
 
   - level: 3
     name: "Tech-first, tested solution, responsible AI"
-    gate: scored   # applied only to organizations passing L1 and L2; used to rank
+    gate: ranking   # confirmed: applied only to organizations passing L1 and L2; RANKS, never removes
     checks:
       - id: L3.tech_first
-        question: "Is the organization or its product tech-first in the social sector?"
-        pass_definition: "A technology product or platform (software, AI, data, digital public good, hardware) is the core delivery mechanism, not a support tool."
+        question: "Is the organization building in the technology space alongside its social-sector work?"
+        pass_definition: >
+          It builds technology itself: an in-house app, platform, software, data system or digital public good, open-source code,
+          a tech team or CTO, or deployments of its own tech. A product need not be AI. Judged by understanding what the organization
+          does, not by keywords in a portfolio blurb. Levels: Tech-first (core) / Tech-building / Tech-enabled only / Not evident.
+        notes: "Confirmed: if tech building is not evident, the organization is FLAGGED, not removed."
       - id: L3.tested
         question: "Is the solution already tested, with meaningful reach (not small or low-impact)?"
         pass_definition: "Live deployments or pilots with reported reach or outcomes (users, beneficiaries, partner states or institutions), or independent evaluation."
       - id: L3.responsible_ai
         question: "Does it show a commitment to building AI responsibly?"
-        pass_definition: "Public evidence such as AI or ethics principles, data privacy and consent practices, bias or safety evaluation, human-in-the-loop design, open-source or openness commitments, or participation in responsible-AI initiatives."
-        notes: "[INTERPRETATION] If the organization does not build with AI, this is recorded as 'N/A (no AI)'."
+        pass_definition: "Public evidence such as AI or ethics principles, data privacy and consent practices, bias or safety evaluation, human-in-the-loop design, openness, or responsible-AI initiatives."
+        notes: "Confirmed: organizations without AI are not penalised (N/A)."
     rating: >
-      [INTERPRETATION] Strong = tech-first, tested and responsible-AI evidence all pass;
-      Good = tech-first and tested pass but responsible-AI evidence is missing or N/A;
-      Weak = tech-first or tested is partial; Fail = not tech-first or not tested.
+      Strong = Tech-first (core) or Tech-building + tested + (responsible AI evidenced, or N/A);
+      Good = tech present + tested or partly tested, but AI used without responsible-AI evidence;
+      Weak = tech-enabled only, or tech not yet tested;
+      Flagged = tech building not evident (kept for human review).
 
 second_part:
   founders: >
