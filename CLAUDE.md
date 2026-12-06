@@ -26,14 +26,14 @@ Always pass `today` (YYYY-MM-DD) in workflow args; scripts cannot read the clock
 
 ```js
 // one organization, deep
-Workflow({ name: 'assess-org', args: {
+Workflow({ scriptPath: '/home/user/delta-research-agent/.claude/workflows/assess-org.js', args: {
   org: 'Example Org', url: 'https://example.org',
   criteria: 'criteria/delta-incubator-2026.yaml',   // or the user's plain-language conditions
   context: 'founder names / LinkedIn URLs / where we heard of them',
   mode: 'deep', today: '2026-12-06' } })
 
 // portfolio landscape scan
-Workflow({ name: 'landscape-scan', args: {
+Workflow({ scriptPath: '/home/user/delta-research-agent/.claude/workflows/landscape-scan.js', args: {
   scanId: '2026-12-act-grants', today: '2026-12-06',
   criteria: 'criteria/delta-incubator-2026.yaml',
   funders: [{ id: 'act-grants', name: 'ACT Grants', portfolio_url: 'https://www.actgrants.in' }],
@@ -41,7 +41,7 @@ Workflow({ name: 'landscape-scan', args: {
   deepLimit: 12, depth: 'lite' } })
 ```
 
-If a named workflow cannot be resolved, use `scriptPath: '.claude/workflows/<name>.js'`.
+Saved names may not be registered: if `name` is not found, call with `scriptPath: '/home/user/delta-research-agent/.claude/workflows/<name>.js'` (absolute path to this repo).
 
 ## Pipeline at a glance
 

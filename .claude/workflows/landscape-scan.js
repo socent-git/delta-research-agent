@@ -187,7 +187,19 @@ if (notDeep.length) log(`Deep-assessment cap ${DEEP_LIMIT}: ${notDeep.length} sc
 
 // ---------------- Assess ----------------
 phase('Assess')
-const assessments = await parallel(shortlist.map(r => () => workflow('assess-org', {
+// Resolve the child workflow: saved name first, then file paths (named workflows are not always registered).
+const ASSESS_REFS = ['assess-org', { scriptPath: '.claude/workflows/assess-org.js' }, { scriptPath: '/home/user/delta-research-agent/.claude/workflows/assess-org.js' }]
+async function runAssess(childArgs) {
+  let lastErr
+  for (const ref of ASSESS_REFS) {
+    try { return await workflow(ref, childArgs) } catch (e) {
+      lastErr = e
+      if (!/not found|unknown|unreadable|ENOENT|no such/i.test(String(e))) throw e
+    }
+  }
+  throw lastErr
+}
+const assessments = await parallel(shortlist.map(r => () => runAssess({
   org: r.name,
   url: r.website,
   criteria: A.criteria,
