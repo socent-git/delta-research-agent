@@ -1,0 +1,40 @@
+# Criteria profile template
+# Copy this file, rename it (e.g. criteria/my-program-2027.yaml) and fill it in.
+# You can also skip the file entirely and just describe your levels in plain
+# language. The Frame step will turn them into this structure for you.
+
+id: my-profile
+title: "What this research is for"
+purpose: >
+  One or two sentences on the outcome: who we are looking for and why.
+  The assessors read this to judge borderline cases sensibly.
+
+levels:
+  - level: 1
+    name: "Eligibility gate"
+    gate: hard            # hard = failing disqualifies | soft = lowers the score
+    checks:
+      - id: L1.example
+        question: "A single, testable question?"
+        pass_definition: "Exactly what counts as a pass. Be concrete (years, numbers, geographies)."
+        fail_definition: "Optional: what clearly counts as a fail."
+        evidence_needed: "What proof is acceptable (e.g. registry record, 2 independent sources)."
+        preferred_sources: ["company registry", "official website"]
+
+  - level: 2
+    name: "Thesis fit"
+    gate: soft
+    checks: []
+
+  - level: 3
+    name: "Outreach readiness"
+    gate: soft
+    checks: []
+
+# Optional. If omitted, the default rule in docs/methodology.md §5 applies.
+decision_rule: >
+  Any hard-gate fail => Not a Fit. ...
+
+# Optional: what the report's outreach section should focus on.
+outreach_focus: >
+  e.g. Which program benefit to pitch, which founder to approach, any timely hook.
