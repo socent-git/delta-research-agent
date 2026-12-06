@@ -1,0 +1,364 @@
+{
+  "funders": [
+    {
+      "name": "Michael & Susan Dell Foundation (India)",
+      "website": "https://www.dell.org",
+      "hq": "Austin, USA (India office)",
+      "type": "Global family foundation, gives grants and makes impact investments",
+      "portfolio_url": "https://www.dell.org/grants/?regions=india",
+      "portfolio_public": "Yes. Searchable grants database with an India filter, showing grantee, project and amount.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Grants database lists India grants to non-profits, e.g. Akanksha Foundation (INR 70 cr) and Mantra Social Services (T2).",
+          "source": "https://www.dell.org/grants/?regions=india"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "India is a dedicated region with an office and programmes in education, jobs and livelihoods, and small business finance (T2).",
+          "source": "https://www.dell.org/where-we-work/india/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 1,
+          "evidence": "Co-leads ShikshaNext, a 3-year INR 170 cr EdTech and AI initiative with Gates and Reliance Foundation (T2 media). Its India grants include 'Build Stable Incomes Through Paid AI Data Work' (USD 1.5M). The India page itself does not frame the work as tech-first.",
+          "source": "https://cxotoday.com/media-coverage/shikshanext-rs-170-cr-multi-partner-initiative-launched-to-strengthen-learning-through-edtech-and-ai-for-children-across-india/"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Backs early-stage ventures through the India Educational Investment Fund and edtech seed funds (equity side, T2 media, partly dated). Its large India grants go to established NGOs such as Akanksha and Dr Reddy's Foundation.",
+          "source": "https://nextbillion.net/news/michael-and-susan-dell-foundation-earmarks-50-million-for-indian-startups"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 1,
+          "evidence": "ShikshaNext ScaleX targets solutions with demonstrated, measurable learning gains integrated into state systems. Programme reach is reported at scale (e.g. 1.3M youth in jobs).",
+          "source": "https://www.entrepreneurindia.com/blog/en/news/shikshanext-selects-11-edtech-and-ai-solutions-targets-reach-of-13-million-children.61133"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Education, jobs and livelihoods, and financial inclusion.",
+          "source": "https://www.dell.org/where-we-work/india/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0.5,
+          "evidence": "ShikshaNext includes an accelerator and an innovation hub. No general capacity-building offer to grantees was found.",
+          "source": "https://reliancefoundation.org/shikshanext"
+        },
+        {
+          "attribute": "8 Public portfolio/grantee list",
+          "score": 1,
+          "evidence": "Public, searchable grants database (T2).",
+          "source": "https://www.dell.org/grants/?regions=india"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Multi-year programme grants (ShikshaNext runs 3 years). A third-party profile says it generally funds no more than 10% of a grantee's operating budget, so its money is not unrestricted.",
+          "source": "https://www.insidephilanthropy.com/grants-d/michael-and-susan-dell-foundation"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
+          "score": 0.5,
+          "evidence": "Takes part in the EdTech and AI ecosystem through ShikshaNext's AI Innovation Hub (Anthropic is a supporting partner). No explicit responsible-AI or DPG agenda was found.",
+          "source": "https://cxotoday.com/media-coverage/shikshanext-rs-170-cr-multi-partner-initiative-launched-to-strengthen-learning-through-edtech-and-ai-for-children-across-india/"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Strongest match in this batch, at 8/10. It is a Gates-like, data-driven funder in India with a public grants database, and it co-leads the EdTech and AI ShikshaNext initiative. Weaker points: its large grants go mostly to established NGOs, it does not give unrestricted funding, and its early-stage support is mainly through equity."
+    },
+    {
+      "name": "Rohini Nilekani Philanthropies",
+      "website": "https://rohininilekaniphilanthropies.org",
+      "hq": "Bengaluru, India",
+      "type": "Indian personal philanthropy",
+      "portfolio_url": "https://rohininilekaniphilanthropies.org/grantees/",
+      "portfolio_public": "Yes. A grantees page filterable by field and status, though only about 12 current grantees are shown.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Gives grants to Indian non-profits, e.g. INR 100 cr to NIMHANS and NCBS for mental health (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Based in Bengaluru and funds only India-based organisations.",
+          "source": "https://rohininilekaniphilanthropies.org/grantees/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Its fields of work (justice, active citizenship, arts, ecosystem building, climate) are not tech-first. Rohini Nilekani co-founded EkStep, a tech-for-education platform, but the RNP site does not tie EkStep to its grantmaking. FLAG: tech is not part of its funding thesis.",
+          "source": "https://rohininilekaniphilanthropies.org/fields-of-work/"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Gives smaller 'learning grants' to first-time grantees. Most current grantees are established civil-society organisations, and no explicit young-org focus was found.",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rohini-nilekani-philanthropies"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Emphasises long-term, patient support for networks and movements, not metrics-driven scale.",
+          "source": "https://rohininilekaniphilanthropies.org/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Access to justice, climate, mental health, active citizenship.",
+          "source": "https://rohininilekaniphilanthropies.org/fields-of-work/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0.5,
+          "evidence": "Lets grantees spend part of their grant on organisational development and reserves. No structured mentoring or tech support was found.",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rohini-nilekani-philanthropies"
+        },
+        {
+          "attribute": "8 Public portfolio/grantee list",
+          "score": 1,
+          "evidence": "Public grantees page (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/grantees/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Most grants are unrestricted and typically run 3 years, with corpus grants for long-term partners (Bridgespan PWIT profile, T2).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rohini-nilekani-philanthropies"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
+          "score": 0.5,
+          "evidence": "Indirect links to the tech-for-good ecosystem through the Nilekani family's EkStep and Societal Platform work. Not an explicit RNP grant theme.",
+          "source": "https://www.wikipedia.org/wiki/Rohini_Nilekani"
+        }
+      ],
+      "total": 7.5,
+      "summary": "7/10. Matches ACT and Koita on unrestricted, multi-year Indian grantmaking and a public grantee list. It is weak on a tech-first thesis and on an explicit young-org focus. Flagged on tech, but not removed."
+    },
+    {
+      "name": "EdelGive Foundation",
+      "website": "https://www.edelgive.org",
+      "hq": "Mumbai, India",
+      "type": "Indian grant-maker and philanthropy intermediary (Edelweiss group)",
+      "portfolio_url": "https://www.edelgive.org",
+      "portfolio_public": "Partial. Partner logos and annual reports are published, but there is no standalone grantee list. Its GROW cohort of 100 NGOs was announced publicly.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Has supported 300+ grassroots NGOs with grants (T3).",
+          "source": "https://www.edelgive.org"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Mumbai-based and works across 167 Indian districts.",
+          "source": "https://www.edelgive.org"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "No technology, digital or AI funding theme was found on its site or in searches. FLAG: not tech-first, but kept in the list.",
+          "source": "https://www.edelgive.org"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Began with small grants to young NGOs. GROW targets small and mid-sized grassroots NGOs, but does not explicitly target early-stage ones.",
+          "source": "https://idronline.org/partner/the-grow-fund/"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Offers research and measurement support, and reports Rs 1,429 cr in philanthropic capital influenced. It is not focused on evidence-backed scaling.",
+          "source": "https://www.edelgive.org"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Gender, education, livelihoods, climate.",
+          "source": "https://www.edelgive.org"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Offers capacity building and organisation development as core services, and GROW funds organisation development.",
+          "source": "https://idronline.org/partner/the-grow-fund/"
+        },
+        {
+          "attribute": "8 Public portfolio/grantee list",
+          "score": 0.5,
+          "evidence": "Partner logos and annual reports are public, but there is no scannable grantee page.",
+          "source": "https://cdn1.edelweissfin.com/wp-content/uploads/sites/3/2022/10/grow_EdelGive-Foundation_AR_2021-2022.pdf"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "GROW gives 2-year grants towards core costs. EdelGive is profiled by Bridgespan as a pay-what-it-takes funder.",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/edelgive-foundation"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
+          "score": 0,
+          "evidence": "No responsible-AI or DPG engagement was found.",
+          "source": "https://www.edelgive.org"
+        }
+      ],
+      "total": 6.5,
+      "summary": "6.5/10. Strong on Indian grassroots grantmaking, core-cost funding and capacity building, much like Koita and ACT. It lacks any tech or digital dimension and has no clean public grantee list. Flagged on tech, but not removed."
+    },
+    {
+      "name": "Tata Trusts",
+      "website": "https://www.tatatrusts.org",
+      "hq": "Mumbai, India",
+      "type": "Indian philanthropic trusts (India's largest)",
+      "portfolio_url": "https://www.tatatrusts.org/join-us/work-with-us",
+      "portfolio_public": "Partial. A partners page and annual reports are public, but there is no scannable grantee list (grantees use a Fluxx portal).",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Makes grants to NGOs through four pathways, plus individual grants (T3).",
+          "source": "https://www.tatatrusts.org"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Indian, with nationwide grantmaking.",
+          "source": "https://www.tatatrusts.org"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Set up the Social Alpha science and tech incubator in 2016 and runs a Data Driven Governance programme. The core grant pathways are not tech-first.",
+          "source": "https://horizons.tatatrusts.org/2024/august/foundation-innovation-social-enterprise.html"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Social Alpha backs early-stage, mission-driven tech startups. The Trusts mainly fund large institutions such as IIM-B, IIT Mandi and government partnerships.",
+          "source": "https://horizons.tatatrusts.org/2022/july/tata-trusts-horizons-social-alpha.html"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Works at very large scale, but its homepage frames impact as footprint (districts, grants), not evidence of what works.",
+          "source": "https://www.tatatrusts.org"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Health, nutrition, education, livelihoods, WASH, climate.",
+          "source": "https://www.tatatrusts.org"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0.5,
+          "evidence": "Social Alpha offers incubation, labs and market access to its startups. Trust-level capacity building is unclear.",
+          "source": "https://horizons.tatatrusts.org/2024/august/foundation-innovation-social-enterprise.html"
+        },
+        {
+          "attribute": "8 Public portfolio/grantee list",
+          "score": 0.5,
+          "evidence": "No public grantee list. Only annual reports and partner mentions are published.",
+          "source": "https://www.tatatrusts.org/know-us/annual-reports-and-financial-declaration"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Shifting toward institution-building. No explicit unrestricted or multi-year policy was found.",
+          "source": "https://www.tatatrusts.org"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
+          "score": 0.5,
+          "evidence": "Runs data-driven governance work (now repositioned as analytics and insights) and Social Alpha's AI Health Highway. No clear responsible-AI or DPG agenda.",
+          "source": "https://www.tata.com/newsroom/community/tata-trusts-delta-data-driven-governance"
+        }
+      ],
+      "total": 6.5,
+      "summary": "6.5/10. Comparable to Gates in scale and sector breadth, and its Social Alpha arm is tech-first and incubates young ventures. The core Trusts favour large institutions and publish no scannable grantee list."
+    },
+    {
+      "name": "Omidyar Network India",
+      "website": "https://www.omidyarnetwork.in",
+      "hq": "Bengaluru, India",
+      "type": "Philanthropic investment firm (grants and equity); wound down",
+      "portfolio_url": "https://www.omidyarnetwork.in",
+      "portfolio_public": "Unclear. The website returned HTTP 503 on 2026-12-06.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 0.5,
+          "evidence": "Historically made grants to non-profits alongside equity. It stopped making new investments in December 2023.",
+          "source": "https://techcrunch.com/2023/12/11/omidyar-network-to-pull-out-of-india-market/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 0,
+          "evidence": "FLAG: announced it would wind down its India operations by the end of 2024 (T2: TechCrunch, YourStory). It is no longer actively funding.",
+          "source": "https://yourstory.com/2023/12/omidyar-network-india-to-shut-operations"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 1,
+          "evidence": "Its thesis was digital-first: Digital Society, open digital ecosystems, vernacular internet.",
+          "source": "https://uploads-ssl.webflow.com/61b9a0d531bc5e31aa66a38d/63746f939f9cd18ac95a5b3b_Omidyar_Network_India_An_Introduction.pdf"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 1,
+          "evidence": "Backed 80+ early-stage startups and young organisations (historical).",
+          "source": "https://startup.outlookindia.com/investors/impact-investor-omidyar-network-to-exit-india-by-2024-news-10044"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Talked about catalysing impact at scale. Evidence-backed impact was not a central theme.",
+          "source": "https://techcrunch.com/2023/12/11/omidyar-network-to-pull-out-of-india-market/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Education, financial inclusion, property rights, digital society, livelihoods.",
+          "source": "https://uploads-ssl.webflow.com/61b9a0d531bc5e31aa66a38d/63746f939f9cd18ac95a5b3b_Omidyar_Network_India_An_Introduction.pdf"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0.5,
+          "evidence": "Investee support through board seats and networks (historical).",
+          "source": "https://yourstory.com/2023/12/omidyar-network-india-to-shut-operations"
+        },
+        {
+          "attribute": "8 Public portfolio/grantee list",
+          "score": 0.5,
+          "evidence": "A portfolio was published historically. The site is currently unavailable.",
+          "source": "https://www.omidyarnetwork.in"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Gave catalytic grant capital historically. No new commitments since 2023.",
+          "source": "https://impactalpha.com/omidyar-network-india-to-shut-down/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
+          "score": 1,
+          "evidence": "Was a core funder of India's DPI and open digital ecosystem work (historical).",
+          "source": "https://issuu.com/humanxdesign/docs/digital_20/7"
+        }
+      ],
+      "total": 6.5,
+      "summary": "6.5/10. Its thesis was the closest to DRK and ACT on tech-for-good and DPGs, but it stopped new investments in December 2023 and wound down by the end of 2024. FLAG: inactive. Useful only for mapping the networks of its former grantees, not as a live funder."
+    }
+  ]
+}
