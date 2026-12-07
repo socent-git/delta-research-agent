@@ -184,6 +184,7 @@ Schedule VII items (i)-(iii)). Try hard to REFUTE those passes. ${CRIT}
 - L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii), or only under other items?
 upheld = true only if L1 and every L2 check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
 FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
+${A.survivorsFile ? `Full first-screen evidence (L1/L2 age) is in ${A.survivorsFile} (repository path).` : ''}
 ${WEB} ${RULES}
 Save your structured result to ${OUT}/verify/${label}.json (create directories), then return it.`,
     { label: `verify:${label}`, phase: 'Verify', schema: VERIFY_SCHEMA })
@@ -250,6 +251,7 @@ Now apply EVERY OTHER Level 2 check in the criteria file (all checks of Level 2 
 Understand each organization's actual programs from its website and reliable sources; do not keyword-match. outcome = "Advance" only if ALL these checks pass
 (a flagged secondary-area pass counts as a pass); otherwise "Eliminated at L2" with the reason. "Unclear" on any check also means eliminated, flagged in the reason.
 ORGANIZATIONS: ${JSON.stringify(orgs)}
+${A.survivorsFile ? `Full first-screen evidence for these organizations is in ${A.survivorsFile} (repository path).` : ''}
 ${WEB} ${RULES}
 Save your structured result to ${OUT}/level2plus/${label}.json (create directories), then return it.`,
     { label: `level2+:${label}`, phase: 'Level 2+', schema: L2X_SCHEMA })
