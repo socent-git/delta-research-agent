@@ -136,6 +136,15 @@ for f in files("gate"):
                L2_tier=r.get("L2_tier"), HQ=r.get("hq"), OneLiner=r.get("one_liner"),
                Outcome=r.get("outcome"), Reason=r.get("reason"), Method="Researched")
 
+for f in files("level2plus"):
+    for r in (load(f) or {}).get("results", []):
+        o = upsert(r["name"])
+        o.update(L2_incubator=r.get("not_incubator", ""), L2_schedule=r.get("schedule_vii", ""),
+                 L2_items=f"{r.get('schedule_items', '')} {('· ' + r['schedule_note']) if r.get('schedule_note') else ''}".strip(),
+                 L2_incubator_note=r.get("incubator_note", ""))
+        if r.get("outcome") != "Advance":
+            o.update(L2="Fail", Outcome="Eliminated at L2 (incubator / Schedule VII)", Reason=r.get("reason", ""), Method="Researched")
+
 for f in files("verify"):
     for r in (load(f) or {}).get("reviews", []):
         o = upsert(r["name"])
@@ -224,19 +233,19 @@ for i, o in enumerate(qual, 1):
     srcs = list(dict.fromkeys([*tf[2], *tested[2], *rai[2], o.get("L1_source", ""), o.get("L2_source", "")]))
     rows.append([
         i, o["Organization"], o.get("Website", ""), ", ".join(o["funders"]), o.get("HQ", ""), o.get("OneLiner", ""),
-        o.get("L1_form", ""), o.get("Founded", ""), d.get("L3_rating", ""), d.get("L3_reason", ""),
+        o.get("L1_form", ""), o.get("Founded", ""), o.get("L2_items", ""), d.get("L3_rating", ""), d.get("L3_reason", ""),
         f"{tf[0]}: {tf[1]}", f"{tested[0]}: {tested[1]}", d.get("reach_metrics", ""), f"{rai[0]}: {rai[1]}",
         "\n".join(f"{p.get('name')} ({p.get('role')})" for p in fnd),
         "\n".join(f"{p.get('name')}: {p.get('full_time')}" for p in fnd),
         d.get("contact", ""), d.get("funding_backers", ""), d.get("team_size", ""), d.get("recent_activity", ""),
         "\n".join(d.get("insights", [])), "\n".join(d.get("red_flags", [])), "\n".join(s for s in srcs if s)[:2000],
     ])
-hdr = ["#", "Organization", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded (L2)",
+hdr = ["#", "Organization", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded (L2)", "Schedule VII area (L2)",
        "L3 rating", "L3 reasoning", "Tech-first", "Solution tested", "Reach / scale", "Responsible AI",
        "Founders", "Full-time?", "Contact", "Funding / backers", "Team size", "Recent activity", "Insights for outreach",
        "Red flags", "Key sources"]
-table(ws, hdr, rows, [5, 24, 26, 18, 16, 40, 18, 14, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
-      link_cols=(3,), status_cols=(9, 11, 12, 14))
+table(ws, hdr, rows, [5, 24, 26, 18, 16, 40, 18, 14, 30, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
+      link_cols=(3,), status_cols=(10, 12, 13, 15))
 
 # ---------------- Founders ----------------
 ws = wb.create_sheet("Founders")
@@ -251,13 +260,14 @@ for o in sorted(orgs.values(), key=lambda o: (min([v for k, v in order.items() i
     allrows.append([o["Organization"], o.get("Website", ""), ", ".join(o["funders"]), o.get("OrgType", ""),
                     o.get("L1", ""), o.get("L1_form", ""), o.get("L1_evidence", ""), o.get("L1_source", ""),
                     o.get("L2", ""), o.get("Founded", ""), o.get("L2_evidence", ""), o.get("L2_source", ""),
+                    o.get("L2_incubator", ""), o.get("L2_schedule", ""), o.get("L2_items", ""),
                     o.get("Verified", ""), o.get("L3", ""), o["Outcome"], o.get("Reason", ""), o.get("Method", ""),
                     o.get("ListingSource", "")])
 ALL_LAST = table(ws, ["Organization", "Website", "Portfolio(s)", "Org type", "L1 Indian non-profit", "Legal form", "L1 evidence", "L1 source",
-                      "L2 Since 2016", "Founded", "L2 evidence", "L2 source", "Independent re-check", "L3 rating", "Outcome",
-                      "Reason", "How decided", "Portfolio listing"],
-                 allrows, [28, 26, 18, 16, 11, 18, 40, 34, 11, 12, 40, 34, 13, 10, 24, 50, 16, 34],
-                 link_cols=(2, 8, 12, 18), status_cols=(5, 9, 14))
+                      "L2 overall", "Founded", "L2 age evidence", "L2 age source", "L2 Not an incubator", "L2 Schedule VII (i)-(iii)",
+                      "Schedule VII item(s)", "Independent re-check", "L3 rating", "Outcome", "Reason", "How decided", "Portfolio listing"],
+                 allrows, [28, 26, 18, 16, 11, 18, 40, 34, 11, 12, 40, 34, 12, 14, 36, 13, 10, 26, 50, 16, 34],
+                 link_cols=(2, 8, 12, 21), status_cols=(5, 9, 13, 14, 17))
 
 # ---------------- Similar funders ----------------
 ws = wb.create_sheet("Similar Funders")
@@ -319,14 +329,14 @@ ws.cell(row=r, column=1, value="Funnel").font = SUB
 r += 1
 funnel = [
     ("Organizations in scope (all portfolios, after merging duplicates)", f"=COUNTA({AO}!A2:A{ALL_LAST})", "Every organization found in the portfolios in scope."),
-    ("Eliminated at Level 1 (not a registered Indian non-profit)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Eliminated at L1*")', "Includes for-profits, government and academic bodies, foreign organizations, and organizations with no non-profit statement found."),
-    ("Eliminated at Level 2 (operating before 2016)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Eliminated at L2*")', "Includes organizations whose founding date could not be verified (marked Unclear)."),
-    ("Qualified: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
-    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
-    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
-    ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
-    ("   of which Level 3 = Flagged (tech not evident; kept for review)", f'=COUNTIF(Shortlist!I2:I{max(len(qual), 1) + 1},"Flagged")', "Passed L1 and L2, but no evidence of building tech was found. Review manually."),
-    ("Not screened (no result returned; re-run needed)", f'=COUNTIF({AO}!O2:O{ALL_LAST},"Not screened*")', "Should be 0."),
+    ("Eliminated at Level 1 (not a registered Indian non-profit)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L1*")', "Includes for-profits, government and academic bodies, foreign organizations, and organizations with no non-profit statement found."),
+    ("Eliminated at Level 2 (age, incubator, or outside Schedule VII (i)-(iii))", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L2*")', "Operating before 2016 or undatable; incubators or accelerators; or work outside Schedule VII items (i)-(iii)."),
+    ("Qualified: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
+    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!J2:J{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
+    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!J2:J{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
+    ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!J2:J{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
+    ("   of which Level 3 = Flagged (tech not evident; kept for review)", f'=COUNTIF(Shortlist!J2:J{max(len(qual), 1) + 1},"Flagged")', "Passed L1 and L2, but no evidence of building tech was found. Review manually."),
+    ("Not screened (no result returned; re-run needed)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Not screened*")', "Should be 0."),
     ("Similar funders scoring ≥ 70%", f"=COUNTIF('Similar Funders'!{yes_letter}2:{yes_letter}{max(last, 2)},\"Yes\")", "See the Similar Funders sheet."),
 ]
 for label, formula, note in funnel:
@@ -341,8 +351,8 @@ ws.cell(row=r, column=1, value="Levels applied (in order)").font = SUB
 r += 1
 levels = [
     ("Level 1: Registered Indian non-profit (eliminating)", "Trust, Society or Section 8 company registered in India, stated by the funder listing, the organization (12A/80G/FCRA/registration), or a registry. If not stated, eliminated. Government, academic, for-profit and foreign entities fail."),
-    ("Level 2: Operating since 2016 or later (eliminating)", "Founded or started operations on or after 1 Jan 2016; the earlier of registration and operations start is used. A Gates grant committed before 2016 counts as proof the organization existed before 2016. Undatable means eliminated and flagged Unclear."),
-    ("Re-check", "Every organization passing L1 and L2 is re-checked by an independent reviewer who tries to refute both passes (looks for an older start or a non-non-profit entity)."),
+    ("Level 2: Age · not an incubator · Schedule VII (i)-(iii) (eliminating)", "All three must pass. (a) Working for under 10 years: founded or operating since 1 Jan 2016, using the earlier of registration and operations start; a Gates grant before 2016 proves it is older. (b) Not an incubator or accelerator. (c) A core program falls under Schedule VII (Companies Act, 2013) item (i) hunger, poverty, health, sanitation or water; (ii) education, skills or livelihoods; or (iii) gender equality or reducing inequalities. A secondary-area match passes with a flag."),
+    ("Re-check", "Every organization passing L1 and L2 is re-checked by an independent reviewer who tries to refute every pass (an older start, no real non-profit entity, actually an incubator, or work outside Schedule VII (i)-(iii))."),
     ("Level 3: Tech-first · Tested · Responsible AI (ranking)", "Ranks, never removes. Tech-first means the organization builds technology itself (not necessarily AI), judged by understanding its work, not keywords. Strong = building tech + tested + responsible AI (or no AI); Good = tech + tested, AI without responsible-AI evidence; Weak = tech tools only or untested; Flagged = tech building not evident, kept for review."),
     ("Part 2: Founders", "Every qualified organization's founders: role, LinkedIn, background, and full-time signal (Yes / Likely / Unclear / No) with evidence."),
 ]

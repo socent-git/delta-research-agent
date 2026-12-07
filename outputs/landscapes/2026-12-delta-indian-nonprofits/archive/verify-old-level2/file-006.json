@@ -1,0 +1,18 @@
+{"reviews":[
+{"name":"Confluence for Health Action and Transformation Foundation","upheld":true,
+"L1":"Pass","L1_legal_form":"Section 8 company (CIN U74999MH2017NPL295776; NPL, company limited by guarantee)",
+"L1_note":"Registry aggregator shows an active private company limited by guarantee, incorporated 05-06-2017. The NPL suffix marks a licensed non-profit company. The IHF site describes itself as a Section 8 company supported by Tata Trusts. IHF is a Tata Trusts initiative, but it has its own Indian non-profit entity. It is not a government body or a foreign entity.",
+"L1_source":"https://www.registrationwala.com/company/confluence-for-health-action-and-transformation-foundation/U74999MH2017NPL295776 (T1 via aggregator) ; https://www.indiahealthfund.org/ (T3)",
+"L2":"Pass","L2_founded":"2016-08 (IHF launch); entity incorporated 2017-06-05",
+"L2_note":"The earliest start found is the IHF launch by Tata Trusts and the Global Fund on 3 August 2016 (some reports say 1 August 2016). No predecessor fund or earlier operations were found. Tata Trusts is the founding backer, not a predecessor programme.",
+"L2_source":"https://www.theglobalfund.org/en/news/2016-08-03-tata-trusts-and-the-global-fund-launch-india-health-fund/ (T2) ; https://www.tatatrusts.org/media/press-releases/tata-trusts-global-fund-the-india-health-fund-launch (T2)",
+"reason":"Both passes hold. The entity is a 2017 NPL (Section 8) company, and its earliest operation is the August 2016 launch, which is after 1 Jan 2016."},
+{"name":"Dor Education Foundation","upheld":true,
+"L1":"Pass","L1_legal_form":"Section 8 company (CIN U80904HR2018NPL075363)",
+"L1_note":"An active NPL company incorporated 23-08-2018. Its directors include Anuradha (Anu) Prasad, the ILSS founder, and Shaveta Sharma (CSF, the incubator), which confirms the link to ILSS. Give.do lists ILSS as Section 8 with this CIN and 80G registration. Neither registry page states 'Section 8' explicitly; the NPL suffix is the registry signal.",
+"L1_source":"https://qorpiq.com/company/dor-education-foundation/U80904HR2018NPL075363 (T1 via aggregator) ; https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/ (T4, corroborating)",
+"L2":"Pass","L2_founded":"2017-09 (ILSS incubated at Central Square Foundation); incorporated 2018-08-23",
+"L2_note":"The earliest start found is September 2017, when ILSS was incubated within CSF. It spun out as an independent organisation in 2018. CSF is the incubator, not a predecessor programme of ILSS. No ILSS activity before 2016 was found.",
+"L2_source":"https://www.business-standard.com/article/news-ani/ilss-gets-funding-from-ate-chandra-foundation-119061100583_1.html (T2) ; https://yourstory.com/socialstory/2019/10/ilss-anu-prasad-leadership-programme-ashoka-university (T2)",
+"reason":"Both passes hold. The entity is an NPL (Section 8) company linked to ILSS through its directors, and ILSS started in 2017."}
+]}

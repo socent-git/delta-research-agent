@@ -1,0 +1,17 @@
+{
+  "reviews": [
+    {
+      "name": "Centre for Research in Schemes and Policies (CRISP)",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Society (Societies Registration Act, 1860), registered office New Delhi",
+      "L1_note": "Refutation attempt failed. give.do (fetched 2026-12-07) lists it as a Non-profit, sub-type Society, with 12A AAAJC1235DE20221 and 80G AAAJC1235DF20221. Under the criteria, 12A/80G registration counts as a statement of non-profit registration. CRISP's own site and its Telangana page describe a non-profit society formed by 10 former Secretaries to the Government of India. We found no sign that it is a for-profit company, a government body or a foreign entity. The Gates committed-grant record (INV-094659, Feb 2026, New Delhi) names it as the grantee. Namesakes ruled out: the Indiana University Center for Research on Inclusion and Social Policy, and the MP Centre for Research and Industrial Staff Performance. Still missing: no NGO Darpan record or society registration number was retrieved from a government registry.",
+      "L1_source": "https://give.do/discover/1BPA/crisp/ (T4) ; https://crispindia.net/about.html (T3) ; https://crispindia.net/telangana.php (T3) ; https://www.gatesfoundation.org/about/committed-grants/2026/03/inv-094659 (T1)",
+      "L2": "Pass",
+      "L2_founded": "2022",
+      "L2_note": "Refutation attempt failed. We found no evidence of a start before 2022. The 12A/80G numbers carry the year 2022, and give.do says 'Since 2022'. RDAP shows the crispindia.net domain was first registered on 2022-07-18. The only Gates grant we found is dated Feb 2026; there are no pre-2016 grants. Searches for 'founded in', 'since 20xx' and 2017-2020 coverage turned up no earlier CRISP activity and no predecessor organisation. The CRISP@Glance.pdf brochure now returns 404, and we found no MCA, Zauba or Darpan entry because societies are not on MCA.",
+      "L2_source": "https://rdap.verisign.com/net/v1/domain/crispindia.net (domain registered 2022-07-18) ; https://give.do/discover/1BPA/crisp/ (T4) ; https://www.gatesfoundation.org/about/committed-grants/2026/03/inv-094659 (T1)",
+      "reason": "Both passes stand. CRISP is a Delhi-registered society with 12A/80G registrations issued in 2022. Its domain was first registered in July 2022, and we found no earlier activity or predecessor. Caveat: no government registry record (NGO Darpan or a society registration certificate) was retrieved, so L1 rests on give.do (T4), CRISP's own statements (T3) and the Gates grantee record."
+    }
+  ]
+}

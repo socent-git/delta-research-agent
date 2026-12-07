@@ -1,0 +1,17 @@
+{
+  "reviews": [
+    {
+      "name": "Atal Incubation Centre - Centre for Cellular & Molecular Biology",
+      "upheld": false,
+      "L1": "Unclear",
+      "L1_legal_form": "Section 8 company (company limited by guarantee, CIN U73200TG2017NPL117754; MCA sub-category 'Indian Non-Government Company'), promoted and controlled by CSIR-CCMB, a public research institute",
+      "L1_note": "The registry confirms a separate not-for-profit (NPL) company, limited by guarantee, Active, which MCA classes as a 'Non-Government Company' (T1). But the entity is in effect an SPV of CSIR-CCMB: its registered office is the CCMB campus (Uppal Road, Habsiguda), its MCA email is director@ccmb, and its directors at registration were CCMB scientists, including Rakesh Kumar Mishra, then CCMB Director. CCMB's own staff page lists the AIC under the CCMB Innovation Hub, with the CEO titled 'Consultant Scientist, CCMB'. It was set up as an Atal Innovation Mission (NITI Aayog) grant vehicle hosted by CCMB. The criteria (program team confirmed) exclude government bodies and public research institutes. Under the letter of the rule (legal form) it passes. Under the rule's intent (whose entity it is) it is a public-research-institute vehicle. A human decision is needed. It should not be auto-advanced.",
+      "L1_source": "https://www.instafinancials.com/company/atal-incubation-centre--centre-for-cellular-molecular-biology/U73200TG2017NPL117754 (T1, MCA data: Non-Government Co., limited by guarantee, address CCMB, email director@ccmb) ; https://www.tofler.in/atal-incubation-centre---centre-for-cellular-and-molecular-biology/company/U73200TG2017NPL117754/directors (T1, directors incl. Rakesh Kumar Mishra) ; https://ccmb.res.in/dept_people?sub_id=48 (T3, AIC listed under CCMB iHub; CEO 'Consultant Scientist, CCMB') ; https://aic.ccmb.res.in/?p=16 (T3, 'CSIR-CCMB ... one of the first 10 institutes to establish the Atal Incubation Centre')",
+      "L2": "Pass",
+      "L2_founded": "2017-06-14",
+      "L2_note": "Incorporated 14 Jun 2017 per MCA data. The AIM AIC list places it in the 2017 cohort, and CCMB was selected to host it in June 2017. No earlier registration, predecessor incubator entity or pre-2016 operations were found. The host institute, CCMB (founded 1977), is the parent of the program and not a predecessor of the incubator. If reviewers treat the AIC as a CCMB program instead of a separate entity, the start date would effectively be the parent's, and the case would fail L1 anyway.",
+      "L2_source": "https://www.instafinancials.com/company/atal-incubation-centre--centre-for-cellular-molecular-biology/U73200TG2017NPL117754 ; https://aim.gov.in/pdf/AIC_List_data.pdf ; https://www.business-standard.com/article/pti-stories/ccmb-to-host-atal-incubation-centre-117062200704_1.html",
+      "reason": "L2 survives: the company was incorporated in 2017 and no older predecessor exists. L1 does not cleanly survive. The legal form is a valid Section 8 company, and MCA labels it non-government. But it is controlled by CSIR-CCMB, a public research institute: registered at CCMB, run from a CCMB email, with a board of CCMB scientists, and set up as a NITI Aayog AIM grant vehicle. The program team's confirmed exclusion of government bodies and public research institutes applies in substance. L1 is downgraded to Unclear, so this should go to human review instead of advancing automatically. It is also an incubator (intermediary), not an operating non-profit."
+    }
+  ]
+}

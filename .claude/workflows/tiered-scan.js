@@ -6,7 +6,8 @@ export const meta = {
     { title: 'Similar funders', detail: 'discover and score funders similar to the reference set (>=70% match)' },
     { title: 'Harvest', detail: 'extract complete portfolios not yet on disk' },
     { title: 'Gate', detail: 'batched Level 1 then Level 2 checks; failures are eliminated' },
-    { title: 'Verify', detail: 'independent skeptic re-checks every survivor on L1 and L2' },
+    { title: 'Level 2+', detail: 'remaining Level 2 checks (e.g. not an incubator, Schedule VII area) on age-passers' },
+    { title: 'Verify', detail: 'independent skeptic re-checks every survivor on L1 and all of L2' },
     { title: 'Deep', detail: 'Level 3 + founder research per verified survivor' },
   ],
 }
@@ -19,6 +20,9 @@ export const meta = {
 //   harvest: [{id, name, portfolio_url, notes}] – portfolios to harvest in this run
 //   gateBatch: number           – orgs per gate agent for harvested orgs (default 8)
 //   similarFunders: { references: string[], exclude?: string[] } – optional similar-funders study
+//   survivors?: object[]        – RESUME MODE: gate results of orgs that passed L1 + L2.age in an earlier run;
+//                                 skips similar funders, harvest and gate, and runs Level 2+ -> Verify -> Deep on them
+//   survivorBatch?: number      – orgs per Level 2+ / verify agent in resume mode (default 4)
 // }
 // Every agent writes its own result file under outputs/landscapes/<scanId>/ so the run is auditable
 // and tools/build_excel.py can assemble the workbook.
@@ -172,11 +176,13 @@ Save your structured result to ${OUT}/gate/${label}.json (create directories), t
 
 async function verify(survivors, label) {
   if (!survivors.length) return []
-  const res = await agent(`You are an independent skeptic. Each organization below PASSED Level 1 (registered Indian non-profit) and Level 2 (operating since 2016 or later)
-in a first screen. Try hard to REFUTE those passes. ${CRIT}
+  const res = await agent(`You are an independent skeptic. Each organization below PASSED Level 1 (registered Indian non-profit) and ALL Level 2 checks
+in a first screen (operating since 2016 or later, and every other Level 2 check in the criteria file, e.g. not an incubator/accelerator and work under
+Schedule VII items (i)-(iii)). Try hard to REFUTE those passes. ${CRIT}
 - L1: confirm an Indian non-profit entity actually exists (registry, registration numbers, legal page, funder statement). Is it really a for-profit, a program of an older org, a foreign entity, or a government body?
-- L2: search for an EARLIER start: "since 20xx", "founded in", older registration (Zauba/Tofler/thecompanycheck/NGO Darpan), predecessor organization, earliest news coverage, older domain.
-upheld = true only if both passes survive. Otherwise give the corrected L1/L2 status with the source.
+- L2 age: search for an EARLIER start: "since 20xx", "founded in", older registration (Zauba/Tofler/thecompanycheck/NGO Darpan), predecessor organization, earliest news coverage, older domain.
+- L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii), or only under other items?
+upheld = true only if L1 and every L2 check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
 FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
 ${WEB} ${RULES}
 Save your structured result to ${OUT}/verify/${label}.json (create directories), then return it.`,
@@ -187,7 +193,7 @@ Save your structured result to ${OUT}/verify/${label}.json (create directories),
 
 async function deep(org) {
   const slug = (org.name || 'org').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
-  return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and Level 2 (operating since 2016 or later). ${CRIT}
+  return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and all of Level 2 (operating since 2016 or later, not an incubator, Schedule VII (i)-(iii) work). ${CRIT}
 ORGANIZATION: ${JSON.stringify(org)}
 
 PART A – LEVEL 3 (rate it; this RANKS, it never removes):
@@ -210,12 +216,59 @@ PART B – FOUNDERS: every founder/co-founder: name, role, public LinkedIn URL, 
 Also capture: funding/backers, team size, a dated sign of recent activity (last 12 months), red flags, and 2-3 non-obvious insights useful for outreach.
 Depth: read the website beyond the homepage (About, Team, Product, Impact/Annual report, Careers, Blog), plus at least 3 independent sources. ${WEB} ${RULES}
 Every finding needs source URLs. Save your structured result to ${OUT}/deep/${slug}.json (create directories), then return it.`,
-    { label: `deep:${org.name}`, phase: 'Deep' , schema: DEEP_SCHEMA })
+    { label: `deep:${org.name}`, phase: 'Deep', schema: DEEP_SCHEMA })
+}
+
+
+const L2X_SCHEMA = {
+  type: 'object',
+  properties: { results: { type: 'array', items: { type: 'object', properties: {
+    name: { type: 'string' },
+    not_incubator: STATUS, incubator_note: { type: 'string' },
+    schedule_vii: { type: 'string', enum: ['Pass', 'Pass (flagged: secondary area)', 'Fail', 'Unclear'] },
+    schedule_items: { type: 'string' }, schedule_note: { type: 'string' },
+    other_checks: { type: 'string' },
+    sources: { type: 'array', items: { type: 'string' } },
+    outcome: { type: 'string', enum: ['Advance', 'Eliminated at L2'] }, reason: { type: 'string' } },
+    required: ['name', 'not_incubator', 'schedule_vii', 'outcome', 'reason'] } } },
+  required: ['results'],
+}
+
+async function level2plus(orgs, label) {
+  if (!orgs.length) return []
+  const res = await agent(`These organizations passed Level 1 and the Level 2 AGE check. ${CRIT}
+Now apply EVERY OTHER Level 2 check in the criteria file (all checks of Level 2 except L2.age). Currently these include:
+- L2.not_incubator: FAIL if the organization's primary model is incubating, accelerating or investing in other ventures/organizations
+  (incubators, accelerators, venture-philanthropy platforms, technology business incubators, including government-promoted ones). Running its own
+  fellowship or capacity-building program for its own beneficiaries is not incubation.
+- L2.schedule_vii: PASS if a core program substantially falls under Schedule VII (Companies Act, 2013) item (i) hunger/poverty/malnutrition/health care/
+  sanitation/safe drinking water, (ii) education/special education/vocational skills/livelihood enhancement, or (iii) gender equality/women's
+  empowerment/homes and hostels for women, orphans and seniors/reducing inequalities faced by socially and economically backward groups.
+  FAIL if the work is only under other items (environment/agroforestry/water conservation (iv), heritage (v), research & incubators (ix), rural development (x), etc.)
+  or outside Schedule VII (philanthropy infrastructure, think-tank only). Use "Pass (flagged: secondary area)" when (i)-(iii) is a significant but secondary area.
+  Name the exact item(s) in schedule_items (e.g. "(i) preventive health care; (iii) inequalities") and justify from what the organization actually does.
+Understand each organization's actual programs from its website and reliable sources; do not keyword-match. outcome = "Advance" only if ALL these checks pass
+(a flagged secondary-area pass counts as a pass); otherwise "Eliminated at L2" with the reason. "Unclear" on any check also means eliminated, flagged in the reason.
+ORGANIZATIONS: ${JSON.stringify(orgs)}
+${WEB} ${RULES}
+Save your structured result to ${OUT}/level2plus/${label}.json (create directories), then return it.`,
+    { label: `level2+:${label}`, phase: 'Level 2+', schema: L2X_SCHEMA })
+  if (!res) throw new Error(`level2+ ${label} returned no result`)
+  return res.results
 }
 
 async function processBatch(batch, label) {
   const gated = await gate(batch, label)
-  const adv = gated.filter(r => r.outcome === 'Advance' && r.L1 === 'Pass' && r.L2 === 'Pass')
+  const ageOk = gated.filter(r => r.outcome === 'Advance' && r.L1 === 'Pass' && r.L2 === 'Pass')
+  return afterGate(ageOk, label, gated.length)
+}
+
+async function afterGate(ageOk, label, screenedCount) {
+  const l2 = await level2plus(ageOk, label)
+  const adv = ageOk.filter(a => { const r = l2.find(x => norm(x.name) === norm(a.name)); return r && r.outcome === 'Advance' })
+    .map(a => ({ ...a, level2plus: l2.find(x => norm(x.name) === norm(a.name)) }))
+  const l2out = ageOk.length - adv.length
+  if (l2out) log(`${label}: ${l2out} eliminated by the other Level 2 checks`)
   const reviews = await verify(adv, label)
   const verified = adv.filter(a => {
     const r = reviews.find(v => norm(v.name) === norm(a.name))
@@ -224,10 +277,24 @@ async function processBatch(batch, label) {
   const dropped = adv.filter(a => !verified.includes(a)).map(a => a.name)
   if (dropped.length) log(`${label}: verifier overturned ${dropped.join(', ')}`)
   const deepRes = await parallel(verified.map(o => () => deep(o)))
-  return { label, screened: gated.length, advanced: adv.length, verified: verified.map(v => v.name), overturned: dropped, deep: deepRes.filter(Boolean).map(d => ({ name: d.name, L3: d.L3_rating })) }
+  return { label, screened: screenedCount, ageOk: ageOk.length, advanced: adv.length, verified: verified.map(v => v.name), overturned: dropped, deep: deepRes.filter(Boolean).map(d => ({ name: d.name, L3: d.L3_rating })) }
 }
 
 // ---------------- Run ----------------
+if (A.survivors) {
+  const sb = A.survivorBatch || 4
+  const groups = chunk(A.survivors, sb).map((orgs, i) => ({ orgs, label: `resume-${pad(i + 1)}` }))
+  log(`Resume mode: ${A.survivors.length} organizations that passed L1 + L2 age, in ${groups.length} groups`)
+  const res = await pipeline(groups, g => afterGate(g.orgs, g.label, g.orgs.length))
+  const ok = res.filter(Boolean)
+  const failedGroups = groups.filter((g, i) => !res[i]).map(g => g.label)
+  if (failedGroups.length) log(`Groups that failed and need a re-run: ${failedGroups.join(', ')}`)
+  return {
+    scanId: A.scanId, mode: 'resume', groups: groups.length, failedGroups,
+    ageOk: ok.reduce((n, r) => n + r.ageOk, 0), passedLevel2: ok.reduce((n, r) => n + r.advanced, 0),
+    verified: ok.flatMap(r => r.verified), overturned: ok.flatMap(r => r.overturned), deep: ok.flatMap(r => r.deep),
+  }
+}
 const similarP = similarFunders()
 
 phase('Harvest')

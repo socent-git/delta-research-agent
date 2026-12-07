@@ -29,15 +29,30 @@ levels:
         notes: "Confirmed by the program team: government bodies, universities and public research institutes are not counted."
 
   - level: 2
-    name: "Operating under 10 years"
-    gate: hard
+    name: "Age, not an incubator, Schedule VII (i)-(iii) area"
+    gate: hard   # all three checks must pass (redefined by the program team on 2026-12-07)
     unknown_policy: eliminate_and_flag
     checks:
       - id: L2.age
-        question: "Was the organization formed, or did it start operating, in 2016 or later?"
+        question: "Has the organization been working for under 10 years (formed or operating since 2016 or later)?"
         pass_definition: "Founded or started operations on or after 1 Jan 2016."
         fail_definition: "Founded or operating before 2016 (an older predecessor or parent program counts as the start)."
-        notes: "Confirmed: the organization must have been working for under 10 years. When registration and operations start differ, the earlier date is used. A Gates grant committed before 2016 proves the organization existed before 2016."
+        notes: "Confirmed: when registration and operations start differ, the earlier date is used. A Gates grant committed before 2016 proves the organization existed before 2016."
+      - id: L2.not_incubator
+        question: "Is it NOT an incubator or accelerator?"
+        pass_definition: "Its own work is delivering a solution or program. Running a fellowship or capacity-building program for its own beneficiaries is fine."
+        fail_definition: "Its primary model is incubating, accelerating or investing in other ventures or organizations (incubators, accelerators, venture-philanthropy platforms, technology business incubators, including government-promoted ones)."
+      - id: L2.schedule_vii
+        question: "Does its work fall under activities (i), (ii) or (iii) of Schedule VII of the Companies Act, 2013?"
+        pass_definition: >
+          A core program substantially falls under:
+          (i) eradicating hunger, poverty and malnutrition; promoting health care, including preventive health care and sanitation; making safe drinking water available;
+          (ii) promoting education, including special education and employment-enhancing vocational skills, especially among children, women, the elderly and the differently abled; livelihood enhancement projects;
+          (iii) promoting gender equality and empowering women; setting up homes and hostels for women and orphans; old-age homes, day-care centres and similar facilities for senior citizens; measures to reduce inequalities faced by socially and economically backward groups.
+        fail_definition: "Its work falls only under other Schedule VII items, such as environment, animal welfare, agroforestry or water conservation (iv), heritage and culture (v), armed forces (vi), sports (vii), PM relief funds (viii), research and technology incubators (ix), rural development (x), slum development (xi) or disaster management (xii), or outside Schedule VII entirely, such as philanthropy infrastructure or think-tank work."
+        notes: >
+          The program team wrote "Companies Act 2007"; Schedule VII (CSR activities) belongs to the Companies Act, 2013, so that is applied.
+          If items (i)-(iii) are a significant secondary area rather than the primary one, the organization passes with a flag naming the item.
 
   - level: 3
     name: "Tech-first, tested solution, responsible AI"
