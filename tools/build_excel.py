@@ -53,8 +53,18 @@ def files(sub: str):
 STOP = re.compile(r"\b(the|foundation|india|trust|society|org|pvt|ltd|limited|inc|association)\b")
 
 
+def aliases(n: str) -> set[str]:
+    """Normalised forms of a name: the name without brackets, and each bracketed alias (e.g. 'Ekho Foundation (Rocket Learning)')."""
+    out = {norm(n)}
+    for a in re.findall(r"\(([^)]+)\)", n or ""):
+        if len(norm(a)) >= 4:
+            out.add(norm(a))
+    return {x for x in out if x}
+
+
 def norm(n: str) -> str:
-    n = (n or "").lower().replace("&", " and ")
+    n = re.sub(r"\([^)]*\)", " ", n or "")
+    n = n.lower().replace("&", " and ")
     n = re.sub(r"[^a-z0-9 ]+", " ", n)
     return re.sub(r"\s+", " ", STOP.sub(" ", n)).strip()
 
@@ -69,16 +79,17 @@ orgs: dict[str, dict] = {}
 
 
 def key_for(name: str, website: str = "") -> str:
-    n, d = norm(name), dom(website)
+    n, d, al = norm(name), dom(website), aliases(name)
     for k, o in orgs.items():
-        if (n and o["_norm"] == n) or (d and o["_dom"] == d):
+        if (al & o["_aliases"]) or (d and o["_dom"] == d):
+            o["_aliases"] |= al
             return k
     return n or d or name
 
 
 def upsert(name: str, website: str = "", **fields) -> dict:
     k = key_for(name, website)
-    o = orgs.setdefault(k, {"Organization": name, "Website": website, "_norm": norm(name), "_dom": dom(website), "funders": []})
+    o = orgs.setdefault(k, {"Organization": name, "Website": website, "_norm": norm(name), "_dom": dom(website), "_aliases": aliases(name), "funders": []})
     if website and not o["Website"]:
         o["Website"], o["_dom"] = website, dom(website)
     for f in fields.pop("funders", []) or []:
@@ -255,9 +266,9 @@ for f in files("similar-funders"):
     sim.extend((load(f) or {}).get("funders", []))
 seen, simu = set(), []
 for s in sim:
-    k = dom(s.get("website", "")) or norm(s["name"])
-    if k not in seen:
-        seen.add(k)
+    keys = {x for x in (dom(s.get("website", "")), norm(s["name"])) if x}
+    if not keys & seen:
+        seen |= keys
         simu.append(s)
 attrs = []
 for s in simu:
