@@ -1,0 +1,17 @@
+{
+  "reviews": [
+    {
+      "name": "A-PAG",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Indian non-profit foundation, 'Foundation for Improving the Quality of Life' (FIQL), New Delhi. Exact form (Trust, Society or Section 8) not verified from a registry.",
+      "L1_note": "ACT Grants lists A-PAG as Non-Profit (T2), and LinkedIn describes FIQL as a non-profit philanthropic foundation headquartered in New Delhi (T3). That meets the criteria's pass definition, which accepts a statement in the funder's portfolio listing. The refutation found no for-profit, foreign or government entity. A web-search summary said there was an NGO Darpan entry for FIQL (Barakhamba Road, Book No.4, which suggests a registered trust). The cited Darpan page loaded empty and its URL belongs to a different organization, so this is NOT used as evidence. A registry check (MCA or Darpan) is still outstanding. Direct fetches of Zauba, thecompanycheck and a-pag.org were not possible in this pass.",
+      "L1_source": "https://www.actgrants.in/portfolio (T2); https://www.linkedin.com/company/apag/ (T3)",
+      "L2": "Pass",
+      "L2_founded": "2019",
+      "L2_note": "Age: YourStory (Nov 2019) describes A-PAG as newly set up in 2019 by Mohit Beotra (formerly Airtel's Chief Brand Officer) with Vijay Chadda and Ashish Dhawan. LinkedIn and Brandfetch also say 2019. No earlier predecessor, registration or coverage was found; the Mulago '2026' date is the fellowship year. Not an incubator: it runs its own government-embedded execution programme (project management units and pilots with governments and municipal bodies on dust, industrial, biomass and vehicle emissions). It was itself incubated by The Convergence Foundation. Schedule VII: PASS WITH FLAG. The headline sector is environment, item (iv). Under the program team's calibration (2026-12-07), air-pollution and environmental-health work counts as preventive health care under item (i): cutting population exposure to toxic air in Delhi NCR and the Indo-Gangetic plain directly lowers the respiratory and cardiovascular disease burden. This pass relies on that calibration.",
+      "L2_source": "https://yourstory.com/socialstory/2019/11/man-quit-corporate-job-reduce-air-pollution-action-group (T2); https://theconvergencefoundation.notion.site/Air-Pollution-Action-Group-32d3ec3b856347f6b7fd85b2fe64f026 (T3); https://www.linkedin.com/company/apag/ (T3); https://www.mulagofoundation.org/fellows/mohit-beotra (T2); https://brandfetch.com/a-pag.org (T4)",
+      "reason": "Refutation failed. L1 rests on the ACT Grants T2 non-profit listing plus the LinkedIn non-profit statement, with no registry record yet (flag). The 2019 founding is backed by contemporaneous 2019 media with no earlier predecessor. It delivers its own programme, so it is not an incubator. Schedule VII passes on item (i), preventive health care, using the program team's air-pollution calibration; flag that the headline sector is (iv)."
+    }
+  ]
+}

@@ -23,6 +23,8 @@ export const meta = {
 //   survivors?: object[]        – RESUME MODE: gate results of orgs that passed L1 + L2.age in an earlier run;
 //                                 skips similar funders, harvest and gate, and runs Level 2+ -> Verify -> Deep on them
 //   survivorBatch?: number      – orgs per Level 2+ / verify agent in resume mode (default 4)
+//   reAge?: object[]            – RE-AGE MODE: orgs eliminated on age under an older rule; re-dated by registration, passers continue to Level 2+ -> Verify -> Deep
+//   reAgeBatch?: number         – orgs per re-age agent (default 10)
 //   labelPrefix?: string        – file-name prefix for resume-mode groups (default 'resume'); use a new one for a re-check run
 // }
 // Every agent writes its own result file under outputs/landscapes/<scanId>/ so the run is auditable
@@ -161,9 +163,11 @@ LEVEL 1 – registered Indian non-profit (Trust / Society / Section 8 company). 
 says non-profit, or the org states its Indian registration (12A/80G/FCRA/CSR-1/Section 8/trust or society registration/NGO Darpan), or a registry shows it.
 If no such statement is found -> L1 = Fail ("not stated as a registered non-profit") and outcome "Eliminated at L1"; set L2 = "Not checked".
 Government bodies, universities, public research institutes, for-profit companies and foreign entities without an Indian non-profit entity fail L1.
-LEVEL 2 (only if L1 = Pass) – formed or operating since 1 Jan 2016 or later. Find the founding/incorporation date (registry such as Zauba Corp/Tofler/
-thecompanycheck for Section 8 companies, NGO Darpan, the org's About page, funder profile, earliest press). Use the EARLIER of incorporation and
-start of operations; an older predecessor or parent program counts. If a date cannot be established -> L2 = "Unclear" and outcome "Eliminated at L2" (flag "date not verifiable").
+LEVEL 2 AGE (only if L1 = Pass) – the REGISTRATION date of the Indian non-profit entity must be on or after 1 Jan 2016. Find it in a registry (MCA incorporation date via
+Zauba Corp/Tofler/thecompanycheck for Section 8 companies, NGO Darpan, trust/society registration, 12A/80G records) or the org's legal page/annual report.
+Earlier informal operations, student projects, volunteer phases, foreign parent entities and pilots do NOT count. A renamed or re-registered continuation of
+the same entity keeps the original date; if the work is legally hosted by an older Indian non-profit, the host's date counts.
+If the registration date cannot be established -> L2 = "Unclear" and outcome "Eliminated at L2" (flag "registration date not verifiable").
 Also classify org_type (implementer, tech platform, grantmaker/intermediary, research/think-tank, academic, network/association, CSR foundation, for-profit, government, international org, other).
 ORGANIZATIONS: ${src}
 Method: for each org, check the funder listing, the org's website (About/Legal/Donate/Annual report pages usually state registration and founding year),
@@ -187,7 +191,8 @@ async function verify(survivors, label) {
 in a first screen (operating since 2016 or later, and every other Level 2 check in the criteria file, e.g. not an incubator/accelerator and work under
 Schedule VII items (i)-(iii)). Try hard to REFUTE those passes. ${CRIT}
 - L1: confirm an Indian non-profit entity actually exists (registry, registration numbers, legal page, funder statement). Is it really a for-profit, a program of an older org, a foreign entity, or a government body?
-- L2 age: search for an EARLIER start: "since 20xx", "founded in", older registration (Zauba/Tofler/thecompanycheck/NGO Darpan), predecessor organization, earliest news coverage, older domain.
+- L2 age: the REGISTRATION date of the Indian non-profit entity must be 2016 or later. Look for an older registration of the same entity (earlier name, re-registration),
+  or an older Indian non-profit that legally hosts the work. Earlier informal operations, student projects, volunteer phases, foreign parents and pilots do NOT count.
 - L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii)? ${SCHEDULE_CALIBRATION}
 upheld = true only if L1 and every L2 check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
 FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
@@ -201,7 +206,7 @@ Save your structured result to ${OUT}/verify/${label}.json (create directories),
 
 async function deep(org) {
   const slug = (org.name || 'org').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
-  return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and all of Level 2 (operating since 2016 or later, not an incubator, Schedule VII (i)-(iii) work). ${CRIT}
+  return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and all of Level 2 (Indian entity registered 2016 or later, not an incubator, Schedule VII (i)-(iii) work). ${CRIT}
 ORGANIZATION: ${JSON.stringify(org)}
 
 PART A – LEVEL 3 (rate it; this RANKS, it never removes):
@@ -267,6 +272,33 @@ Save your structured result to ${OUT}/level2plus/${label}.json (create directori
   return res.results
 }
 
+const REAGE_SCHEMA = {
+  type: 'object',
+  properties: { results: { type: 'array', items: { type: 'object', properties: {
+    name: { type: 'string' }, website: { type: 'string' },
+    entity_name: { type: 'string' }, entity_type: { type: 'string' }, registration_date: { type: 'string' },
+    L2: { type: 'string', enum: ['Pass', 'Fail', 'Unclear'] }, evidence: { type: 'string' }, source: { type: 'string' }, tier: { type: 'string' },
+    earlier_operations_note: { type: 'string' } },
+    required: ['name', 'L2', 'registration_date', 'evidence'] } } },
+  required: ['results'],
+}
+async function reAge(orgs, label) {
+  const res = await agent(`These organizations were eliminated in an earlier screen on the Level 2 AGE check under an older rule that counted earlier operations
+and predecessor projects. The rule is now: the REGISTRATION date of the Indian non-profit entity (trust, society or Section 8 company) must be on or after 1 Jan 2016. ${CRIT}
+For EACH organization, identify its Indian non-profit legal entity and that entity's registration/incorporation date: MCA incorporation date (Zauba Corp, Tofler,
+thecompanycheck; the CIN contains the year, e.g. U85300MH2017NPL...), NGO Darpan, trust/society registration, 12A/80G records, legal page or annual report.
+Earlier informal operations, student projects, volunteer phases, foreign parent entities and pilots do NOT count. A renamed or re-registered continuation of the same
+entity keeps the original date; if the work is legally hosted by an older Indian non-profit, that host's date counts. L2 = Pass (registered 2016 or later),
+Fail (registered before 2016), or Unclear (registration date not found). Note earlier operations in earlier_operations_note for transparency.
+Many of these are long-established organizations: confirm quickly from the registry, but do not guess.
+ORGANIZATIONS (with what the earlier screen found): ${JSON.stringify(orgs)}
+${WEB} ${RULES}
+Save your structured result to ${OUT}/reage/${label}.json (create directories), then return it.`,
+    { label: `re-age:${label}`, phase: 'Gate', schema: REAGE_SCHEMA })
+  if (!res) throw new Error(`re-age ${label} returned no result`)
+  return res.results
+}
+
 async function processBatch(batch, label) {
   const gated = await gate(batch, label)
   const ageOk = gated.filter(r => r.outcome === 'Advance' && r.L1 === 'Pass' && r.L2 === 'Pass')
@@ -291,6 +323,24 @@ async function afterGate(ageOk, label, screenedCount) {
 }
 
 // ---------------- Run ----------------
+if (A.reAge) {
+  const groups = chunk(A.reAge, A.reAgeBatch || 10).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'reage'}-${pad(i + 1)}` }))
+  log(`Re-age mode: ${A.reAge.length} organizations re-checked on registration date, in ${groups.length} groups`)
+  const res = await pipeline(groups,
+    g => reAge(g.orgs, g.label),
+    (r, g) => {
+      const passed = (r || []).filter(x => x.L2 === 'Pass').map(x => ({ ...(g.orgs.find(o => norm(o.name) === norm(x.name)) || {}), name: x.name,
+        founded: `registered ${x.registration_date}`, entity: x.entity_name }))
+      if (passed.length) log(`${g.label}: now pass age: ${passed.map(p => p.name).join(', ')}`)
+      return passed.length ? afterGate(passed, g.label, g.orgs.length) : { label: g.label, screened: g.orgs.length, ageOk: 0, advanced: 0, verified: [], overturned: [], deep: [] }
+    })
+  const ok = res.filter(Boolean)
+  const failedGroups = groups.filter((g, i) => !res[i]).map(g => g.label)
+  if (failedGroups.length) log(`Groups that failed and need a re-run: ${failedGroups.join(', ')}`)
+  return { scanId: A.scanId, mode: 're-age', groups: groups.length, failedGroups,
+    nowPassAge: ok.reduce((n, r) => n + r.ageOk, 0), passedLevel2: ok.reduce((n, r) => n + r.advanced, 0),
+    verified: ok.flatMap(r => r.verified), overturned: ok.flatMap(r => r.overturned), deep: ok.flatMap(r => r.deep) }
+}
 if (A.survivors) {
   const sb = A.survivorBatch || 4
   const groups = chunk(A.survivors, sb).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'resume'}-${pad(i + 1)}` }))

@@ -1,0 +1,116 @@
+{
+  "name": "Farmers for Forests",
+  "website": "https://www.farmersforforests.org/",
+  "one_liner": "Pune-based hybrid social enterprise. It pays smallholder and tribal farmers through results-based and carbon-finance payments to plant biodiverse agroforests and protect forests. It verifies tree survival and carbon with its own drone and AI monitoring stack (TreeLens / Project Anahita).",
+  "sector": "Agroforestry / forest protection / payments for ecosystem services / rural livelihoods (climate and nature tech)",
+  "hq": "Pune, Maharashtra (operations in Gadchiroli, Raigad, Pune, Ahmednagar districts; MIT Solve says 2 states)",
+  "product": "Programs: agroforestry with results-based payments, forest protection in Gadchiroli (efficient cookstoves for 22,000 households, fire prevention, assisted natural regeneration), human-elephant conflict prevention, urban biodiversity, climate education (Mobile Science Lab). Tech: FieldHQ (field-operations hub for farmer, land and inventory data), ChutkiAI (multilingual WhatsApp chatbot for farmer enrolment and feedback), Project Anahita (TreeLens drone-AI tree detection, species, carbon and health; Impact Dashboard; Forest Protection Dashboard), and an Android app (named in its privacy policy). Sources: https://www.farmersforforests.org/our-technology/ ; https://www.farmersforforests.org/FFF/lib/privacy_policy.pdf",
+  "tech_first": {
+    "status": "Tech-building: substantial in-house AI/MRV stack built alongside field programs. Tech is the verification layer for payments, not the delivery itself, so it is not 'core'.",
+    "finding": "Its own Tech page says it 'build[s] open-source technology' and describes FieldHQ, the ChutkiAI WhatsApp chatbot, TreeLens (drone imagery to geo-tagged trees, species, carbon and health), an Impact Dashboard and a Forest Protection Dashboard (T3). An August 2025 white paper, 'AI Based Automated Calculation of Carbon Stock in Agroforestry Plantations', is co-authored with an IIT Goa faculty fellow. It names a VP Wildlife & Tech (Makarand Datar), a VP Research & Tech (Pravin Mulay), six tech-team members and a drone-pilot team (T3). Hornbill Dispatch #13 (24 Jul 2025) documents retraining DeepForest/Detectron2 on about 55,000 hand-annotated Maharashtra trees: precision 0.92, recall 0.93 (T3). The May 2024 MIT Solve entry lists the stack: DJI multispectral drones, neural networks built on DeepForest, PlanetScope/Sentinel, Kobo, an Angular app, React/PHP/Python (T2/T3). Mulago (Dec 2025) independently describes 'AI-powered analysis of drone imagery' for carbon verification (T2). Caveat: the site's GitHub button shows 'Coming Soon'. A GitHub user 'farmersforforests24' exists, but no public repos could be verified (API rate-limited), so the 'open-source' claim is not yet verified.",
+    "sources": [
+      "https://www.farmersforforests.org/our-technology/",
+      "https://www.farmersforforests.org/FFF/images/our-tech/tree-lens-white-paper.pdf",
+      "https://farmersforforests.substack.com/p/hornbill-dispatch-13-from-deepforest",
+      "https://solve.mit.edu/solutions/84009",
+      "https://www.mulagofoundation.org/portfolio/farmers-for-forests",
+      "https://github.com/farmersforforests24"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Reach: more than 22,000 farmers across programs and about 1,800 farmers on the drone-measured agroforestry solution; 57 full-time staff; target of about 35,000 farmers and 15,000 ha in 2 years (MIT Solve, May 2024, T2). Efficient cookstoves distributed to 22,000 families in Gadchiroli (own site, T3). In January 2021 it began work with Gram Sabhas over 30,000 acres covering 8,000 tribal households (own site, T3). Rigorous testing: from July 2020, a payments-for-ecosystem-services pilot with UC Berkeley and J-PAL (King Climate Action Initiative) in Raigad, covering 120 farmers in 24 villages (own site, T3). Mulago (Dec 2025, T2): 75% tree survival, about 4x species increase, self-reported farmer income from about $2/day to $9/day after 3-4 years, about 30,000 ha in the pipeline. Mulago rates the impact evidence 'promising but not yet rigorous', with comparison-group studies underway. The 2022-23 figures on give.do (3,000 acres of forest under protection, 17,000 person-days of employment) do not match the smaller numbers in its own impact summary (T2/T4).",
+    "sources": [
+      "https://solve.mit.edu/solutions/84009",
+      "https://www.farmersforforests.org/story/",
+      "https://www.farmersforforests.org/forest-protection/",
+      "https://www.mulagofoundation.org/portfolio/farmers-for-forests",
+      "https://discover.give.do/19P8/farmers-for-forests/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "It uses AI: TreeLens computer vision and the ChutkiAI chatbot. Evidence found: (1) a public white paper (Aug 2025) with model validation, Gaussian-process uncertainty quantification for DBH/biomass, and a Limitations section; (2) a stated open-source intent (code not yet public: GitHub link 'Coming Soon'); (3) a privacy policy (last updated 01-08-2026) covering farmer enrolment data, land records, bank details, consent and its withdrawal, data security, retention and breach response, for the website and Android app; (4) humans in the loop in practice (field verification, a manually annotated training set). Gaps: no AI or ethics principles; the privacy policy does not mention AI, the chatbot or drone imagery; no bias or safety evaluation of ChutkiAI. Selection for the Salesforce / Fast Forward support program for AI-powered non-profits (Jan 2025, per its own news page) is a support program, not a responsible-AI commitment.",
+    "sources": [
+      "https://www.farmersforforests.org/FFF/images/our-tech/tree-lens-white-paper.pdf",
+      "https://www.farmersforforests.org/FFF/lib/privacy_policy.pdf",
+      "https://www.farmersforforests.org/our-technology/",
+      "https://www.farmersforforests.org/news/"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "It builds substantial tech in-house: a drone + AI tree and carbon MRV stack, FieldHQ, a WhatsApp chatbot and dashboards, with a named tech team and a published white paper. It is tested at real scale (22,000+ farmers, 22,000 cookstove households, a J-PAL/UC Berkeley pilot, Mulago portfolio). It shows partial responsible-AI evidence (validation and uncertainty work, privacy and consent policy, open-source intent). Main caveats: impact evidence is 'not yet rigorous' per Mulago, and the open-source code is not yet public.",
+  "founders": [
+    {
+      "name": "Krutika Ravishankar",
+      "role": "Co-Founder & Executive Director; MCA director and promoter of Efficient Ecosystem Protection Association (DIN 08636341)",
+      "linkedin": "https://in.linkedin.com/in/krutikar",
+      "background": "Studied Economics and Environmental Studies (institution not named). More than a decade in rural India across the public distribution system, health, agriculture and forests, plus international development and equity markets (Mulago fellow page). Mulago Fellow; listed as an Ashoka Fellow (page returned 403, so details were not read). Co-wrote opinion pieces in ThePrint with an IAS officer (SDM Etapalli) on carbon credits for farmers. Down To Earth author page lists her as Co-Founder.",
+      "full_time": "Yes",
+      "full_time_evidence": "Executive Director on give.do. Team lead on the May 2024 MIT Solve entry. Promoter-director of the Section 8 entity on MCA data (Qorpiq). Mulago Fellow attached to F4F. No other current role found.",
+      "sources": [
+        "https://www.mulagofoundation.org/fellows/krutika-ravishankar",
+        "https://discover.give.do/19P8/farmers-for-forests/",
+        "https://qorpiq.com/company/efficient-ecosystem-protection-association/U85300PN2019NPL188351",
+        "https://solve.mit.edu/solutions/84009",
+        "https://www.downtoearth.org.in/author/krutika-ravishankar-171546",
+        "https://www.ashoka.org/en/fellow/krutika-ravishankar"
+      ]
+    },
+    {
+      "name": "Arti Dhar",
+      "role": "Co-Founder. Listed as Co-Founder & Advisor on give.do; called co-founder and CEO in a Dec 2020 profile.",
+      "linkedin": "Not found in search results (profile at https://origami.chat/people/artidhar describes her as 'Co-Founder @ Farmers for Forests')",
+      "background": "MPA, Cornell University; BA International Relations, Mount Holyoke College. About a decade in international development and impact investing focused on the environment and women's financial inclusion (Ladderworks/Nasdaq, Dec 2020). Quoted in 2024 on F4F's use of technology (TriplePundit). Acknowledged in the Aug 2025 TreeLens white paper for stress-testing the model.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Called CEO in 2020, but the current give.do listing says 'Co-Founder & Advisor'. She is not among the five MCA directors of the Indian Section 8 entity. She is still involved as of Aug 2025 (white paper acknowledgement). She may sit with the US entity (Farmers for Forests Inc); not verified.",
+      "sources": [
+        "https://www.ladderworks.co/blogs/spiffys-blog/arti-dhar-paying-farmers-to-reforest-land",
+        "https://www.nasdaq.com/articles/arti-dhar%3A-paying-farmers-to-reforest-land-2020-11-30",
+        "https://discover.give.do/19P8/farmers-for-forests/",
+        "https://www.farmersforforests.org/FFF/images/our-tech/tree-lens-white-paper.pdf",
+        "https://triplepundit.com/story/2024/india-pays-farmers-forests/801181"
+      ]
+    },
+    {
+      "name": "Jaspreet Kaur",
+      "role": "Co-Founder & Advisor (give.do)",
+      "linkedin": "Not found",
+      "background": "A search-result snippet from an F4F profile page describes over 7 years in retail-asset credit risk at banks, including Deutsche Bank, and an MBA from IIM Calcutta. That link to this Jaspreet Kaur is likely but unconfirmed (common name; namesake risk).",
+      "full_time": "Unclear",
+      "full_time_evidence": "Listed only as 'Advisor'. Not an MCA director. Not named in the 2024-2025 MIT Solve leadership, the white paper or the news items. Probably not full-time, but there is no positive evidence either way.",
+      "sources": [
+        "https://discover.give.do/19P8/farmers-for-forests/",
+        "https://solve.mit.edu/challenges/resilient-ecosystems/solutions/50535"
+      ]
+    }
+  ],
+  "contact": "hello@farmersforforests.org (general); tech@farmersforforests.org (for platform demos, per its Tech page); https://www.farmersforforests.org/",
+  "funding_backers": "Mulago Foundation (portfolio since 2023/24; $600k total investment listed; page updated Dec 2025). Rohini Nilekani Philanthropies, Accenture and Meta (part of about $2M philanthropic capital, per MIT Solve 2024), plus larger undisclosed equity and carbon finance under NDA. Cisco Foundation Climate Grants (open-source AI monitoring platform). J-PAL King Climate Action Initiative (2020 pilot). Villgro x Cisco TVARAN accelerator, women-led climate startups (sister company ClimateSense Pvt Ltd, 2023). Salesforce / Fast Forward AI non-profit support (Jan 2025). Listed in The Nudge Meta-Pragati portfolio (search result; page 404 on fetch). WEF UpLink / India forest-landscape innovators (2022). Farmers co-pay 10-15% of implementation costs. MIT Solve says it was profitable in FY2023-24.",
+  "team_size": "57 full-time plus 60+ seasonal community staff (MIT Solve, May 2024); about 40 full-time field staff; 2 co-founders, a COO and 7 senior managers at that time.",
+  "reach_metrics": "22,000+ farmers across programs; about 1,800 on drone-monitored agroforestry (May 2024). 22,000 cookstove households in Gadchiroli. Gram Sabha program over 30,000 acres / 8,000 tribal households (from Jan 2021). About 30,000 ha agroforestry pipeline (Mulago, Dec 2025). 50 to 5,000 acres in six years (Pulse blog, Apr 2026, T4).",
+  "recent_activity": "Privacy policy last updated 01-08-2026 (1 Aug 2026), adding the Android app (T3). MCA annual filing dated 26 Dec 2025 per Qorpiq (T1-derived). Mulago portfolio page updated Dec 2025 (T2). TreeLens white paper Aug 2025 and Hornbill Dispatch #13 on 24 Jul 2025 (T3; outside 12 months). Note: several news-page dates on its own site look wrong; for example, ThePrint op-eds from 2023 are dated May 2026. Use those dates with caution.",
+  "red_flags": [
+    "Schedule VII: its primary area is (iv) environment / agroforestry. The user's relayed instruction says only activities (i)-(iii) pass. It passes only through the profile's calibration note (environmental work that raises farmer incomes counts under (i)/(ii)) and is named there explicitly as passing. A reviewer should confirm.",
+    "Possible duplicate: the criteria file calls Farmers for Forests a 'current-cohort organization'. If it is already in The Delta's cohort, outreach as a new applicant may be redundant. Check before contacting.",
+    "Hybrid structure: an Indian Section 8 company (Efficient Ecosystem Protection Association, CIN U85300PN2019NPL188351, incorporated 12 Dec 2019), a for-profit sister company (ClimateSense Private Limited, which won Villgro/Cisco TVARAN) and a US entity (Farmers for Forests Inc, San Francisco). It is unclear which entity owns the tech and carbon revenues. Confirm that the applicant would be the non-profit.",
+    "The open-source claim is not yet verified: the GitHub button on its Tech page says 'Coming Soon'.",
+    "Inconsistent impact figures across give.do, MIT Solve and its own site. Mulago calls the impact evidence 'promising but not yet rigorous'.",
+    "Dates on its own news page are unreliable (2023 articles relabelled as 2026). No FCRA or CSR-1 shown on give.do; 12A/80G not verified."
+  ],
+  "insights": [
+    "Its bottleneck is carbon-market demand, not tech. Mulago says the breakthrough would be one large carbon deal to lower farmer input costs and make the model replicable. Outreach that offers carbon-buyer or CSR-buyer introductions will land better than generic capacity building.",
+    "There is a real AI-for-MRV research arm (IIT Goa co-authorship, retrained DeepForest model at 0.92/0.93 precision/recall, plans for open tools that 'democratize how land, trees and carbon are measured'). That makes it a candidate for a digital-public-good or responsible-AI track. The missing pieces are a public code release and AI principles; both are concrete asks the incubator could support.",
+    "Krutika Ravishankar is the operating founder (ED, MCA promoter, Mulago Fellow). The other two co-founders now appear to be advisors. Address outreach to her and to Aditya Avinashe (COO, who runs drone operations). Vaibhav Mahatme was named COO in an earlier post, which suggests leadership turnover."
+  ],
+  "level2_note": "Inherited from the screen: L2 Schedule VII passed with a flag. Primary (iv); secondary (i)/(ii) through farmer incomes and results-based payments. Age is fine (incorporated 12 Dec 2019, confirmed by MCA CIN). Not an incubator.",
+  "registry": {
+    "entity": "Efficient Ecosystem Protection Association",
+    "cin": "U85300PN2019NPL188351",
+    "type": "Section 8 (NPL) company, per give.do and the CIN class",
+    "incorporated": "2019-12-12",
+    "directors": ["Krutika Ravishankar", "Anita Ravishankar", "Paresh Shreesh Parasnis", "Anand Abhay Bang", "Suvarna Apte"],
+    "sources": ["https://qorpiq.com/company/efficient-ecosystem-protection-association/U85300PN2019NPL188351", "https://discover.give.do/19P8/farmers-for-forests/"]
+  },
+  "assessed_on": "2026-12-07"
+}

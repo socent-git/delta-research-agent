@@ -34,10 +34,14 @@ levels:
     unknown_policy: eliminate_and_flag
     checks:
       - id: L2.age
-        question: "Has the organization been working for under 10 years (formed or operating since 2016 or later)?"
-        pass_definition: "Founded or started operations on or after 1 Jan 2016."
-        fail_definition: "Founded or operating before 2016 (an older predecessor or parent program counts as the start)."
-        notes: "Confirmed: when registration and operations start differ, the earlier date is used. A Gates grant committed before 2016 proves the organization existed before 2016."
+        question: "Is the registered Indian non-profit entity under 10 years old (registered in 2016 or later)?"
+        pass_definition: "The Indian non-profit entity (trust, society or Section 8 company) was registered or incorporated on or after 1 Jan 2016."
+        fail_definition: "The Indian non-profit entity was registered before 2016, including under an earlier name (a renamed or re-registered continuation of the same entity keeps its original date)."
+        notes: >
+          Decided by the program team on 2026-12-07, matching the Pragati eligibility wording "registered Indian non-profit ... 1-10 years old":
+          the REGISTRATION date of the Indian entity counts. Earlier informal operations, student projects, volunteer phases, foreign parent entities
+          or pre-registration pilots do not count. If a separate, older Indian non-profit is the legal host (e.g. a program run under a parent trust),
+          the host's registration date counts. A Gates grant committed before 2016 proves the grantee entity was registered before 2016.
       - id: L2.not_incubator
         question: "Is it NOT an incubator or accelerator?"
         pass_definition: "Its own work is delivering a solution or program. Running a fellowship or capacity-building program for its own beneficiaries is fine."

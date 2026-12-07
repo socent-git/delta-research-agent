@@ -1,0 +1,97 @@
+{
+  "name": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)",
+  "website": "https://pucar.org/",
+  "one_liner": "Unregistered non-profit public mission (founded 2023), hosted by Agami (Vayam Forum for Citizenship, a Section 8 company). It redesigns how high-volume dispute types move through Indian courts. Its open-source DRISTI platform runs Kerala High Court's 24x7 ON Court in Kollam for cheque-dishonour (Sec 138 NI Act) cases.",
+  "sector": "Justice / access-to-justice tech (Schedule VII (iii), flagged: beneficiaries are litigants broadly)",
+  "hq": "India. The team is distributed: the Kollam/Kochi program team is in Kerala and Agami is Bengaluru-based. No registered office is published for PUCAR itself.",
+  "product": "DRISTI is an open-source 'operating system for people-centric courts'. It is built on DIGIT (eGov Foundation) and does e-filing, scrutiny, case management, police/post/treasury integration, SMS alerts, an asynchronous workflow and a public dashboard. It is live as the 24x7 ON Court in Kollam (Kerala HC) since 20 Nov 2024. DRISTI 2.0 is being built and is described as 'AI-native'. PUCAR also publishes draft Model Rules for 24x7 ON Courts and policy submissions, including on the SC draft AI regulations (July 2026).",
+  "tech_first": {
+    "status": "Tech-first (core): its own open-source court platform (DRISTI) is the core delivery mechanism. Most engineering is done by partners (eGov Foundation/DIGIT); PUCAR's own team holds product, design and program roles.",
+    "finding": "PUCAR's main output is DRISTI. The platform runs the Kollam 24x7 ON Court and is described as a Digital Public Good feeding eCourts Phase III. Signals: (a) a GitHub org (github.com/pucardotorg, about 19 repositories including dristi, Qa-Automation and a DIGIT-Frontend fork), with third-party developer profiles showing dristi-solutions commits in Feb-Mar 2026; (b) a GitBook with technical docs (API-first, modular, cloud-agnostic, MIT licence per the docs licensing page); (c) a live government dashboard at oncourts.kerala.gov.in; (d) in-house Product Lead (Aditi Phadnis, ex-Samagra), Product Manager (Anshumanth Rao, ex-eGov, ex-Cisco software engineer) and Design Researcher. Caveat: no engineers or CTO are in the core team, and the careers page says it is 'not hiring'. A Godrej Foundation story says the E-Government Foundation built the digital infrastructure and Samagra ran programme management. Developer profiles suggest the vendor BeeHyv contributes code. PUCAR owns the product and the open-source code base and leads it, but outsources most of the engineering.",
+    "sources": [
+      "https://pucar.org/dristi/ (T3)",
+      "https://pucar.org/about/ (T3, core team bios)",
+      "https://github.com/pucardotorg (T3; listing seen via search snippet, direct fetch blocked by sandbox)",
+      "https://pucar.gitbook.io/dristi/about-dristi/overview (T3)",
+      "https://pucar.gitbook.io/dristi/resources/licensing (T3)",
+      "https://myteam.exceeds.ai/profile/utpalBeehyv (T4, developer activity on dristi-solutions)",
+      "https://godrej-foundation-site.pages.dev/stories/24x7-on-court-how-agami-is-helping-speed-up-justice-delivery-in-kerala (T2/T3, funder story on mirror domain: eGov built infra, Samagra programme mgmt)",
+      "https://pucar.org/careers/ (T3, not hiring)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Adopted by government and live for two years in one district, with expansion work underway. Kollam 24x7 ON Court, Kerala HC (Special JFCM court notified 17 Nov 2024, live 20 Nov 2024), handles all Sec 138 cases from the district's 20+ police stations. PUCAR's dashboard (synced 6 Dec 2026) reports 2,713 cases filed, 1,071 advocates and 2,446 litigants on the platform, a median 189 days and 8 hearings to disposal against a baseline of about 2 years, 98% of hearings held as scheduled against about 40% conventionally, and same-day registration against 10 days. For the Jan 2025 filing cohort, 39% were resolved at one year against an 11% Kerala average. In PUCAR's 2025 survey, 94% of advocates were satisfied. An earlier funder story gave 843 filings and 151 disposals in the first year, consistent with the growth trend. 'Coming soon' deployments: Thrissur (Kerala), Punjab & Haryana HC (Panchkula, Gurgaon, Chandigarh, Mohali) and Gujarat HC (SARAS 2.0 courts in 4 cities), with no go-live dates. An independent perception study (Nayaneethi Policy Collective, Jul 2025) found positive reception but also a learning curve, early glitches and low direct use of the portal by litigants. New Indian Express (Mar 2025) reported operational problems. Caveats: outcome metrics are self-reported, and scale is still one district and one case type.",
+    "sources": [
+      "https://pucar.org/dristi/ (T3, dashboard figures synced 6 Dec 2026)",
+      "https://oncourts.kerala.gov.in/dashboard (T1-equivalent government dashboard, cited by PUCAR; not fetched directly)",
+      "https://www.livelaw.in/news-updates/kerala-kollam-247-on-court-digital-initiative-launched-speedy-justice-accessibility-275738 (T2, Nov 2024 launch)",
+      "https://www.barandbench.com/news/indias-first-24x7-online-court-launched-in-kollam-kerala (T2)",
+      "https://thesouthfirst.com/news/justice-anytime-anywhere-kerala-launches-indias-first-24x7-on-court/ (T2)",
+      "https://nayadrishti.substack.com/p/understanding-the-on-courts-system (T2/T3, independent perception study, 20 Jul 2025)",
+      "https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Kollam/INDIAS-FIRST-24X7-ONLINE-COURT-HITS-EROADBLOCK (T2, Mar 2025, paywalled; headline/snippet only)",
+      "https://godrej-foundation-site.pages.dev/stories/24x7-on-court-how-agami-is-helping-speed-up-justice-delivery-in-kerala (T2/T3)",
+      "https://pucar.org/approach/ (T3)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "DRISTI 1.0 (live) uses rules-based workflows and 'Assisted' guidance, not AI. DRISTI 2.0 is described as 'AI-native from the first line of code', so AI is planned but not yet deployed. Responsible-AI evidence: (a) a formal July 2026 submission to the Supreme Court on the draft 'Regulations for Use of AI in Courts, 2026', drawn from a stakeholder consultation (Aapti, Trilegal, XKDR, Ikigai Law and others). It argues for unified institutional architecture and for standards on what AI systems and vendors must prove (Indian Express op-ed, 22 Jul 2026). (b) Open-source code and open data standards. (c) The co-founder was an expert member of the SC e-Committee for eCourts Phase 3. (d) Sibling mission OpenNyAI builds open AI public goods for justice. Gaps: PUCAR has no AI principles, privacy/consent policy or bias evaluation of its own for DRISTI, and the site has no privacy policy. Human review is implied by the workflow ('judges act on structured information') but not stated for AI. Note: the Kerala HC's July 2025 district-judiciary AI policy bars AI from deciding findings or orders, which limits how AI can be used here.",
+    "sources": [
+      "https://pucar.org/sc-ai-policy/ (T3, submission July 2026)",
+      "https://pucar.org/dristi/ (T3)",
+      "https://pucar.org/ (T3, links Indian Express 22 Jul 2026 op-ed)",
+      "https://indianexpress.com/article/opinion/columns/a-checklist-for-a-new-age-courtroom-10797368/ (T2)",
+      "https://opennyai.org (T3)"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): its own open-source DRISTI platform is the delivery mechanism of a government-adopted court (Kerala HC, live since Nov 2024; 2,713 cases, 1,071 advocates, 2,446 litigants; disposal time roughly a quarter of the baseline), with Punjab & Haryana and Gujarat HC deployments underway. Tested = Pass. AI is only planned (DRISTI 2.0). It has public AI-governance work (SC AI policy submission) but no AI principles of its own, so responsible AI = Partial. That still meets 'Strong'. Caveats for reviewers: engineering is largely partner-built (eGov Foundation/DIGIT), and outcome numbers are self-reported dashboard figures. PUCAR is an unregistered mission whose legal home is Agami (Section 8 company, 2018). Agami also runs the Agami Prize and Agamishaala innovator programs, which matters if the incubator test is applied at entity level. It is also very well backed (Nilekani, Binny Bansal and others), so its need for incubation is uncertain.",
+  "founders": [
+    {
+      "name": "Supriya Sankaran",
+      "role": "Co-founder, PUCAR; co-founder, Agami (the host entity)",
+      "linkedin": "https://www.linkedin.com/in/supriya-sankaran-b9b89917/",
+      "background": "Lawyer, NALSAR University of Law graduate. Spent 6+ years on capital-markets transactions at Amarchand Mangaldas (c. 2005-2010), then was Director of Ashoka India (Ashoka Innovators for the Public). Co-founded Agami (2018). Expert member of the Supreme Court e-Committee for eCourts Phase 3. 15+ years in social innovation.",
+      "full_time": "Likely",
+      "full_time_evidence": "PUCAR's team page lists her as co-founder and part of the core team that 'leads the mission day to day'. She also co-leads Agami, but PUCAR is an Agami mission, so this is one employer, not a competing role. She signed the July 2026 SC AI submission as 'Agami and PUCAR'. No separate outside job was found.",
+      "sources": [
+        "https://pucar.org/about/ (T3, bio and LinkedIn link)",
+        "https://www.ashoka.org/en/event/changehour-changemaking-law (T2)",
+        "https://idronline.org/gu-in/contributor/supriya-sankaran/ (T2)",
+        "https://www.affluense.ai/profile/supriya-sankaran-agami-2167f1 (T4, career dates only)",
+        "https://pucar.org/sc-ai-policy/ (T3)"
+      ]
+    },
+    {
+      "name": "Sachin Malhan",
+      "role": "Co-founder of Agami (the host). Not listed as a PUCAR co-founder or core-team member.",
+      "linkedin": "Not verified (no public LinkedIn URL in search snippets)",
+      "background": "National Law School (NLSIU) Bengaluru graduate. Began at Amarchand Mangaldas (Mumbai). Co-founded Law School Tutorials and other ventures, and led Ashoka's Changemakers program before co-founding Agami.",
+      "full_time": "Unclear",
+      "full_time_evidence": "He is not on PUCAR's core-team page, so his day-to-day involvement in PUCAR is not evidenced. He is included only because he co-founded the legal host entity.",
+      "sources": [
+        "https://thebastion.co.in/profile/sachinmalhan (T2/T3)",
+        "https://pucar.org/about/ (T3, absence from core team)"
+      ]
+    }
+  ],
+  "contact": "collaborate@pucar.org (decoded from pucar.org footer); 'Get in touch' on https://pucar.org/ ; Agami LinkedIn https://www.linkedin.com/company/agami-in",
+  "funding_backers": "Listed on pucar.org/about: Binny Bansal; Rohini & Nandan Nilekani Philanthropies; Tree of Life Foundation; Ravi Venkatesan; Harish & Bina Shah Foundation; Trilegal; Lal Foundation; Cyrus J. Guzder; Godrej; Spectrum Impact; C.S. Vaidyanathan; Ajit Issac; Mahesh Krishnamurthy; Amita Gupta. Also in the ACT Grants portfolio (per the L1/L2 screen). Amounts not disclosed.",
+  "team_size": "8-person core team (co-founder, senior curator, program lead, product lead, PM, design researcher, 2 program staff), plus '100+ contributors'. Engineering comes through partners (eGov Foundation; vendor developers).",
+  "recent_activity": "Kollam dashboard synced 6 Dec 2026 (2,713 cases). SC AI-regulation submission July 2026. Indian Express op-ed 22 Jul 2026. Bar & Bench columns May 2026. ThePrint op-ed 23 Mar 2026. dristi-solutions code commits Feb-Mar 2026.",
+  "reach_metrics": "Kollam ON Court (as of 6 Dec 2026, self-reported dashboard): 2,713 cases; 1,071 advocates; 2,446 litigants; median 189 days and 8 hearings to disposal; 98% of hearings as scheduled; 39% vs 11% resolved at one year (Jan 2025 cohort). Pipeline: Thrissur, Punjab & Haryana HC (4 cities), Gujarat HC (4 cities).",
+  "red_flags": [
+    "Not a legal entity: PUCAR is an 'unregistered non-profit public mission'. The contracting and registered entity is Agami / Vayam Forum for Citizenship (Section 8, 2018). Any grant or incubation would go to Agami.",
+    "Agami, the legal entity, runs the Agami Prize and Agamishaala innovator programs, so it has incubator-like features at entity level. PUCAR itself builds its own public goods.",
+    "Engineering is largely partner-built (eGov Foundation/DIGIT, a vendor). There is no in-house engineering team or CTO, and the careers page says 'not hiring'.",
+    "Outcome metrics come from PUCAR's own dashboard. An independent 2025 study and New Indian Express (Mar 2025) noted glitches, a learning curve and low direct litigant use.",
+    "Live in only one district and one case type after two years. Other HC deployments are 'coming soon' with no dates.",
+    "Already backed by top-tier philanthropy (Nilekani, Binny Bansal), so its incubation need and fit are uncertain."
+  ],
+  "insights": [
+    "The real lever is the Kerala HC relationship plus the Punjab & Haryana and Gujarat HC expansion. Outreach could frame incubator support around taking DRISTI 2.0 ('AI-native') through responsible-AI design and court-grade AI standards, which is the theme of PUCAR's own July 2026 SC submission.",
+    "PUCAR's 'unit of change is a dispute type' approach (cheque dishonour first, then motor-accident claims) is a replicable playbook. The next dispute type is a natural point for a new partnership.",
+    "Talk to Aditi Phadnis (Product Lead) and Anshumanth Rao (PM) about tech, and to Supriya Sankaran about strategy. Mehul Sehgal (ex-Samagra) helped set up the Kollam pilot. Because PUCAR has no legal entity, any agreement must be routed through Agami / Vayam Forum for Citizenship."
+  ]
+}
