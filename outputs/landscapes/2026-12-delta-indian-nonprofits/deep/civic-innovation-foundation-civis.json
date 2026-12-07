@@ -1,0 +1,82 @@
+{
+  "name": "Civic Innovation Foundation (Civis)",
+  "website": "https://www.civis.vote/",
+  "one_liner": "Mumbai-based Section 8 non-profit that builds and runs civis.vote, an open-source multilingual public-consultation platform. It simplifies draft laws and policies, collects citizen feedback (web, WhatsApp, voice/IVR), analyses it with AI and sends it to government.",
+  "sector": "Civic tech / participatory governance (Schedule VII (iii) borderline, flagged)",
+  "hq": "Bootstart, Wakefield House, Ballard Estate, Fort, Mumbai 400001 (give.do listing)",
+  "product": "civis.vote web platform (Angular frontend plus Ruby API at api.civis.vote, both MIT-licensed on GitHub at github.com/civis-vote: civis-api updated 7 Dec 2026, civis-frontend updated 26 Nov 2026); AI draft-analyser repos (ai-draft-analyser 2024, draft-analyzer-be/fe 2025); AI-generated citizen-friendly summaries, multilingual access, voice/IVR participation; open-source civic-engagement toolkits for low-literacy areas; Civis Public Consultation Awards (CIPCA, 3rd edition March 2026); GenC youth-politics series.",
+  "founders": [
+    {
+      "name": "Antaraa Vasudev",
+      "role": "Founder & CEO; Director (DIN 07761228)",
+      "linkedin": "Not verified. No profile URL surfaced in search snippets; the Civis LinkedIn company page is https://in.linkedin.com/company/civis-vote",
+      "background": "Before Civis she worked with DemocracyOS / Democracy.Earth (Argentina and France) on democracy-tech, and also at Asia Society and Niti Digital. Forbes 30 Under 30 Asia 2021 (per IDR contributor bio, not checked against Forbes). Ashoka Fellow (elected 2024). Education not found in accessible sources (Asia Society interview returned 402, Ashoka returned 403).",
+      "full_time": "Yes",
+      "full_time_evidence": "Societal Thinking (28 Feb 2024): she 'left a full-time job to set up Civis'. Named Founder and CEO in March 2026 coverage (Loktej) and interviewed as the person leading Civis in IDR (10 Jul 2026). Ashoka Fellowship is for full-time social entrepreneurs.",
+      "sources": [
+        "https://societalthinking.org/civis-enabling-citizens-to-become-active-participants-in-democratic-systems/",
+        "https://english.loktej.com/article/24897/whatsapp:/send",
+        "https://idronline.org/article/technology/what-does-it-take-to-embed-ai-in-government-systems/",
+        "https://idronline.org/contributor/antaraa-vasudev",
+        "https://ashoka.org/en/fellow/antaraa-vasudev",
+        "https://qorpiq.com/company/civic-innovation-foundation/U74999MH2018NPL308528"
+      ]
+    }
+  ],
+  "contact": "info@civis.vote (org email per Idealist/search listings); grievances@civis.vote (privacy-policy grievance officer, in the site code). LinkedIn: https://in.linkedin.com/company/civis-vote",
+  "funding_backers": "Rohini Nilekani Philanthropies (current grantee, Active Citizenship portfolio). Koita Foundation supports the IDR series in which Civis's AI work appears (this is series support, not confirmed as a grant to Civis). Has a Razorpay donation page. 80G (AAHCC5418NF20211) and 12A (AAHCC5418NE20211) registered; FCRA not listed on give.do. MCA aggregator: FY2025-26 revenue Rs 1-10 crore, no charges, last annual filing 26 Oct 2026.",
+  "team_size": "Small core team. LinkedIn About says 2-10 employees, but LinkedIn also shows 73 linked profiles (likely including volunteers and alumni). give.do lists 6 leadership/staff including a Product Manager. The GitHub org shows 1 public member. Exact headcount unknown.",
+  "reach_metrics": "Over 1,000 draft laws/policies consulted on; more than 8 lakh citizen inputs from 700+ cities and towns (Loktej, 19 Mar 2026). This is up from 23,000+ citizens and 33,700+ responses (Societal Thinking, Feb 2024), so most of the growth came in 2024-26. The '8.24 lakh citizens, 40+ government partners' figure from the screen step was not independently confirmed (closest confirmed: 8 lakh+ inputs). Maharashtra Housing Policy: nearly 7 in 10 suggestions submitted through Civis made it into the final policy (Civis LinkedIn, Dec 2026, self-reported). Voice features in a labour consultation raised interactions by 38% and first-time participants by 27% (IDR, Jul 2026).",
+  "recent_activity": "Dec 2026: LinkedIn posts on the Kerala Disabled-Friendly Schools Guidelines consultation (deadline 7 Dec 2026), a CSR-amendments webinar with Pacta (7 Dec 2026), and a review of 38 disability consultations from 2020-2026. civis-api GitHub repo updated 7 Dec 2026. MCA annual filing 26 Oct 2026. IDR feature 10 Jul 2026. CIPCA 2026 awards held in New Delhi, March 2026.",
+  "tech_first": {
+    "status": "Tech-first (core): its own open-source platform is the delivery mechanism",
+    "finding": "Civis builds and maintains its own consultation platform (civis.vote), which is the core of its delivery. Code is public on GitHub (civis-vote/civis-api in Ruby and civis-frontend in TypeScript, both MIT-licensed and actively updated in Nov-Dec 2026). It also has in-house AI repos: ai-draft-analyser (2024) and draft-analyzer-be/fe (2025). The live frontend calls its own API (api.civis.vote, with a v2.civis.vote instance). It employs a Product Manager (give.do). Rohini Nilekani Philanthropies describes the platform as 'built and maintained by Civic Innovation Foundation' and as open source. AI-generated summaries and voice/IVR participation are deployed in government consultations (IDR).",
+    "sources": [
+      "https://github.com/civis-vote",
+      "https://www.civis.vote/",
+      "https://rohininilekaniphilanthropies.org/grantees/civic-innovation-foundation-civis/",
+      "https://idronline.org/article/technology/what-does-it-take-to-embed-ai-in-government-systems/",
+      "https://give.do/discover/18XT/civis/"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Live since 2018 with large reach: 1,000+ draft laws/policies, 8 lakh+ citizen inputs, 700+ cities/towns (T2 media, Mar 2026). It runs the national Civis Public Consultation Awards; the 2026 edition assessed 390 government consultations from FY2024-25, with ministries such as MeitY among the winners, which shows standing with government. It partners with government departments to synthesise feedback (IDR, Jul 2026). In a labour consultation, voice features raised participation by 38%. Self-reported policy uptake: about 70% of Civis-submitted suggestions appeared in Maharashtra's final Housing Policy. No independent impact evaluation was found. The '40+ government partners' figure was not verified.",
+    "sources": [
+      "https://english.loktej.com/article/24897/whatsapp:/send",
+      "https://idronline.org/article/technology/what-does-it-take-to-embed-ai-in-government-systems/",
+      "https://societalthinking.org/civis-enabling-citizens-to-become-active-participants-in-democratic-systems/",
+      "https://in.linkedin.com/company/civis-vote"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "It uses AI: LLM-generated plain-language summaries, translation, voice participation and draft/feedback analysis. Its site privacy policy names third-party processors including OpenAI, Prashnam.ai, ElevenLabs (credited on the site), Glific and Gupshup, and gives a grievance contact. Responsible-AI evidence found: (1) human-in-the-loop principle stated by the founder: AI only scales tasks humans have already done by hand 'countless times', with editorial judgement kept (IDR, Jul 2026); (2) open-source code, including AI draft-analyser repos; (3) attention to government concerns about grounding in verified sources, output accuracy, and local/open-source deployment norms. No published AI-ethics principles, bias or safety evaluation, or model card was found.",
+    "sources": [
+      "https://idronline.org/article/technology/what-does-it-take-to-embed-ai-in-government-systems/",
+      "https://www.civis.vote/privacy-policy",
+      "https://github.com/civis-vote"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): its own MIT-licensed platform and AI tools, actively maintained in Dec 2026. Tested Pass: 8 lakh+ citizen inputs on 1,000+ draft laws across 700+ cities, with ongoing government consultations. Responsible AI Partial: human-in-the-loop stated, open source, processors disclosed in the privacy policy, but no formal AI principles or evaluations. The main caveat is at L2, not L3: Schedule VII (iii) is a borderline pass because Civis serves citizens in general. Recent disability-focused consultations (Kerala schools; 38 disability consultations reviewed) and low-literacy/voice access support the inequality-reduction reading.",
+  "red_flags": [
+    "Founding date differs by source: Ashoka says 2017, while MCA incorporation (25 Apr 2018) and Societal Thinking say 2018. Both are after 2016, so L2 age is unaffected.",
+    "Schedule VII fit is borderline (civic participation for all citizens). It passes only under the program-team calibration for civic/public-service tech, and is flagged.",
+    "The screen-step figures '8.24 lakh citizens' and '40+ government partners' could not be confirmed. Confirmed: 8 lakh+ citizen inputs (Mar 2026).",
+    "Headcount is unclear (LinkedIn says 2-10 employees but shows 73 linked profiles). The GitHub org shows only 1 public member, so the engineering team may be thin or outsourced.",
+    "FCRA is not listed (give.do), which limits foreign grants.",
+    "No co-founder found. Directors on MCA aggregators also include Starlene Sharma, Alisha Vasudev and Srikanth Viswanathan; their roles were not verified, and namesake risk applies to the Srikanth Viswanathan link.",
+    "The Nudge 'metapragati' portfolio page for Civis appears in search but now returns 404. A possible earlier Nudge relationship should be checked internally."
+  ],
+  "insights": [
+    "The founder publicly names recurring AI inference cost ('like a month's office rent') and government AI-procurement norms (open source, local deployment) as her main scaling barriers (IDR, Jul 2026). Support on AI infrastructure credits, cost engineering and compliant deployment is a concrete hook for outreach.",
+    "The IDR series featuring Civis is Koita Foundation-supported, and Koita is one of this scan's source funders. Civis is also a current Rohini Nilekani Philanthropies grantee. Check whether Civis already has (or had) a Nudge relationship, since a Nudge metapragati portfolio URL for Civis exists in search results.",
+    "Recent focus on disability consultations (Kerala Disabled-Friendly Schools, a 2020-26 disability consultations review) and voice/IVR for low-literacy users makes the Schedule VII (iii) case stronger than the generic 'civic tech' label suggests. Lead with this in outreach and internal review."
+  ],
+  "sources_registry": [
+    "https://qorpiq.com/company/civic-innovation-foundation/U74999MH2018NPL308528"
+  ],
+  "verification_notes": "T1 (MCA via Qorpiq): CIN U74999MH2018NPL308528, Section 8 (NPL), incorporated 25 Apr 2018, Active, last filing 26 Oct 2026. Zauba Corp and Ashoka were blocked (Cloudflare or 403); Asia Society returned 402. LinkedIn was used only through public page snippets. civis.vote is a single-page app, so content was read from its public JS bundle (privacy-policy processor list, API host, GitHub link).",
+  "assessed_on": "2026-12-07"
+}
