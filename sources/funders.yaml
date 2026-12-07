@@ -25,6 +25,38 @@ funders:
     portfolio_url: https://echoinggreen.org/fellows/
     notes: "Fellowship for emerging social innovators. Very large (1000+ fellows since 1987), so filter by recent years and by India where possible."
 
+  - id: unicef-venture-fund
+    name: UNICEF Venture Fund
+    status: core
+    added: 2026-12-07
+    geography: Global (invests in early-stage, open-source frontier-tech solutions in developing economies)
+    portfolio_url: https://www.unicefventurefund.org/
+    notes: "Mostly for-profit startups (equity-free investments); expect most to fail L1. Harvest India-based companies and non-profits."
+
+  - id: pjmf
+    name: Patrick J. McGovern Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global (AI and data for good)
+    portfolio_url: https://www.mcgovern.org/
+    notes: "Grantees listed on grants/impact pages; filter to organizations with Indian presence."
+
+  - id: rockefeller
+    name: The Rockefeller Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global
+    portfolio_url: https://www.rockefellerfoundation.org/grants/
+    notes: "Large grants database; harvest grantees with India presence or India-focused grants."
+
+  - id: nvidia-foundation
+    name: NVIDIA Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global
+    portfolio_url: https://www.nvidia.com/en-us/foundation/
+    notes: "Corporate foundation (employee giving, Compute the Cure, education/AI grants). It may not publish a grantee portfolio; report what exists."
+
   # ---- candidates (confirm before scanning) ----
   - id: villgro
     name: Villgro

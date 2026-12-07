@@ -385,7 +385,7 @@ log(`Harvested orgs to screen: ${fresh.length}; duplicates of known orgs: ${dupe
 
 const batches = [
   ...(A.batchFiles || []).map((file, i) => ({ file, label: `file-${pad(i + 1)}` })),
-  ...chunk(fresh, GB).map((orgs, i) => ({ orgs, label: `harvest-${pad(i + 1)}` })),
+  ...chunk(fresh, GB).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'harvest'}-${pad(i + 1)}` })),
 ]
 log(`Gate batches: ${batches.length}`)
 const results = await pipeline(batches, b => processBatch(b, b.label))

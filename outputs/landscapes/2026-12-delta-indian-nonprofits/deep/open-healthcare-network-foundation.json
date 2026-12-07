@@ -1,0 +1,122 @@
+{
+  "name": "Open Healthcare Network Foundation",
+  "website": "https://ohc.network/",
+  "one_liner": "Kochi-based not-for-profit (CIN U88100KL2025NPL098818, incorporated 2 Dec 2025) that stewards CARE, an MIT-licensed, FHIR-aligned open-source EMR/HMIS and Digital Public Good. CARE grew out of the 2020 Kerala CoronaSafe Network and now powers TeleICU (10BedICU), the Kerala palliative care grid and state hospital deployments.",
+  "sector": "Health care / digital public infrastructure (Schedule VII (i))",
+  "hq": "1st Floor, C M Complex, Kalavath Road, Palarivattom, Kochi (Ernakulam), Kerala, India (T3 https://ohc.network/foundation/governance; T4 aggregator https://qorpiq.com/company/open-healthcare-network-foundation/U88100KL2025NPL098818)",
+  "product": "CARE: an open-source EMR/HMIS (Python/Django and React/TypeScript), self-hosted by governments and hospitals. It covers workflows from the front desk to the ICU: HMIS, emergency and critical care, TeleICU, mother and child health, palliative care, specialty clinics, CARE Clinics desktop software, diagnostics and pharmacy, and Care Janwar animal health. CARE 3.0 moved the platform onto FHIR; the latest release is CARE 3.1 'Matcha'. CARE AI adds human-reviewed assistive tools: the 'Filly' AI scribe, discharge summaries, drug-safety alerts and Device Connect monitor reading. Verified DPG GID0090019, a DPG since 10 Mar 2023. Sources: https://ohc.network/, https://www.digitalpublicgoods.net/r/care, https://openai.com/index/10bedicu/",
+  "tech_first": {
+    "status": "Tech-first (core): the open-source CARE platform it builds and maintains is the organization's entire delivery mechanism.",
+    "finding": "The organization exists to build and steward CARE. Evidence: (1) an MIT-licensed codebase under the GitHub org ohcnetwork (formerly coronasafe), with 1,491 contributors over six years and 35+ contributors to the CARE 3.1 release (T3 https://ohc.network/impact, https://ohc.network/careers). (2) A Technical Steering Committee and a maintainer structure for architecture and releases (T3 https://ohc.network/foundation/governance). (3) A named CTO, Vignesh Hari, and an engineering internship asking for Python/Django and React/TypeScript (T3 https://ohc.network/about/team/foundation, https://ohc.network/careers). (4) Listed as a verified Digital Public Good since 10 Mar 2023 (T1-like registry https://www.digitalpublicgoods.net/r/care). (5) Independent coverage of CARE's architecture: cloud-agnostic, built on FHIR, and started as a COVID 'War Room' system in Kerala (T2 Analytics India Magazine, 23 Sep 2026). (6) Google Summer of Code mentoring organization (T4 https://gsoc-explorer.vercel.app/organizations/open-healthcare-network). Not verified: GitHub repository statistics; the GitHub API was not reachable from this session.",
+    "sources": [
+      "https://ohc.network/",
+      "https://ohc.network/impact",
+      "https://ohc.network/careers",
+      "https://ohc.network/about/team/foundation",
+      "https://ohc.network/foundation/governance",
+      "https://www.digitalpublicgoods.net/r/care",
+      "https://analyticsindiamag.com/ai-features/forget-propreitary-llms-open-networks-can-unlock-health-ais-upi-moment",
+      "https://github.com/Coronasafe"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "CARE has run at large scale under government adoption since 2020. Self-reported metrics (T3 https://ohc.network/impact, snapshot 3 Dec 2026): 16 live deployments; 3,456 facilities; 193M people in the coverage area; 4.7M patient-care records; 1.9M patients registered; 20,375 care-team users. By deployment: Kerala Palliative Care Grid, 2.8M records and 537K patients across 1,300+ primary care centres and 1,300+ NGOs; HMIS in Kerala, Karnataka, Jharkhand, Assam and Manipur, 100+ hospitals; TeleICU, 7 deployments across 7 states and 120+ hospitals; COVID-19 response from 8 Mar 2020, since retired, 334K patients across 465 facilities. Independent corroboration: (a) Analytics India Magazine (T2, 23 Sep 2026) reports CARE supporting 206 10-bed ICUs across 10 states, and Kerala Care serving 341,836 patients with 1.6M home visits in its first nine months. (b) Think Global Health (T2, 24 Oct 2022) reports 10BedICU growing from 40 Telangana hospitals in 2021 to 200 hospitals in 8 states. CARE is the patient-management tool there, though the article does not name OHC. (c) OpenAI's 10BedICU case study (T2, undated) reports 200+ hospitals in 9 states, with Device Connect piloted in 43 Karnataka hospitals and Discharge Summary in 50. (d) In June 2020 the Kerala Chief Secretary ordered CoronaSafe implemented in every district under the SDMA (T2 https://www.geospatialworld.net/blogs/kerala-uses-open-source-public-utility-to-fight-covid-19/). (e) The DPG registry lists several state governments as users. Gap: no independent outcome evaluation was found; all figures are usage and reach metrics.",
+    "sources": [
+      "https://ohc.network/impact",
+      "https://analyticsindiamag.com/ai-features/forget-propreitary-llms-open-networks-can-unlock-health-ais-upi-moment",
+      "https://www.thinkglobalhealth.org/article/10-bed-icu-brings-intensive-care-units-indias-rural-towns-and-villages",
+      "https://openai.com/index/10bedicu/",
+      "https://www.geospatialworld.net/blogs/kerala-uses-open-source-public-utility-to-fight-covid-19/",
+      "https://www.digitalpublicgoods.net/r/care"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Pass",
+    "finding": "It uses AI: CARE Scribe ('Filly', built on Whisper and GPT-4), Discharge Summary (GPT-4), Device Connect (GPT-4 Vision) and drug-safety alerts. Public responsible-AI evidence: (1) The governance page says AI-related clinical changes need review paths that protect safety, auditability and human accountability, and commits to 'human-in-the-loop AI' (T3 https://ohc.network/foundation/governance). (2) The site describes CARE AI as 'assistive, human-reviewed' (T3 https://ohc.network/). (3) Analytics India Magazine (T2, 23 Sep 2026) independently reports that scribe entries need clinician approval, that the workflow is auditable, that OHCN holds no state's health data (governments own the data), and that models are treated as interchangeable plug-ins; OHCN has not built its own LLM. (4) OpenAI's case study (T2) says new features go through closed feedback loops with states and hospitals and are rolled out slowly, and that no personally identifying information is collected for those features. (5) The code is open source (MIT) and a verified DPG. Its privacy and data-protection claims are self-reported to the DPGA. Gaps: no standalone published AI-principles document, bias or safety evaluation, or dedicated privacy policy was found on ohc.network. The DPG refresher submitted 30 Jun 2026 was still under review in the registry log.",
+    "sources": [
+      "https://ohc.network/foundation/governance",
+      "https://ohc.network/",
+      "https://analyticsindiamag.com/ai-features/forget-propreitary-llms-open-networks-can-unlock-health-ais-upi-moment",
+      "https://openai.com/index/10bedicu/",
+      "https://www.digitalpublicgoods.net/r/care"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): the open-source CARE platform it builds and maintains is its delivery mechanism, and CARE is a verified DPG. Tested Pass: 16 live government and partner deployments, 3,456 facilities, 1.9M patients, and 200+ TeleICU hospitals across 7-10 states, with independent T2 corroboration. Responsible AI Pass: human-in-the-loop clinician approval, auditable workflows, state ownership of data and open source, all evidenced on its own site and in independent coverage. However, there is no formal AI-principles or bias-evaluation document.",
+  "founders": [
+    {
+      "name": "Bodhish Thomas",
+      "role": "Co-founder; creator and architect of CARE/OHC; CEO and Director (DIN 09342824) of the Foundation",
+      "linkedin": "https://in.linkedin.com/in/bodhish",
+      "background": "Software engineer and open-source leader. His GitHub Stars profile calls him the creator and architect of Open Healthcare Network, a Digital Public Good used in several Indian states, and lists him as a GitHub Star, a FOSS United board member, a recipient of one of GitHub's first Open Source Grants in India, and a NASSCOM Makers Award 2026 winner. His other projects include MediSpeak, MyTemplate and AfterFlood, and he contributed to Pupilfirst LMS. A FOSS United profile lists him as 'Head of DPG Team at Pupilfirst' (undated). Search results credit him with overseeing development of the CoronaSafe Network in 2020. Education: not found.",
+      "full_time": "Likely",
+      "full_time_evidence": "His LinkedIn snippet headline is 'CEO of the Open Healthcare Network Foundation'. He is listed as CEO on the Foundation Team page, which names only two staff, and as a director in MCA data. His earlier Pupilfirst DPG-team role may be stale or may overlap; the full LinkedIn profile could not be read.",
+      "sources": [
+        "https://ohc.network/about/team/foundation",
+        "https://in.linkedin.com/in/bodhish",
+        "https://stars.github.com/profiles/bodhish",
+        "https://fossunited.org/u/bodhish_thomas",
+        "https://qorpiq.com/company/open-healthcare-network-foundation/U88100KL2025NPL098818"
+      ]
+    },
+    {
+      "name": "Sanjay Vijayakumar (MCA: Sanjay Vijaya Kumar)",
+      "role": "Co-founder of the CoronaSafe Network (per Asia Society); Director (DIN 00595475) and 'Director, Strategic Operations' of the Foundation",
+      "linkedin": "Not found in search snippets",
+      "background": "Serial entrepreneur from Kerala. Co-founder (and per Wellfound, CEO) of MobME Wireless Solutions, a mobile value-added-services company now under liquidation per Zauba. His MobME directorship ended in 2017 per Zauba. Asia Society India Leaders Class of 2015. Asia Society says that early in the pandemic he approached the Kerala Chief Minister's Office and assembled a 300+ person interdisciplinary team to build the CoronaSafe Network. He is one of only two full Directors in MCA data (the other six are Additional Directors), which suggests he was a founding subscriber. Education: not verified, because the Asia Society page returned HTTP 402.",
+      "full_time": "Unclear",
+      "full_time_evidence": "He is listed as a board member and director, not on the two-person Foundation Team (staff) page. No statement of a full-time commitment was found.",
+      "sources": [
+        "https://ohc.network/about/team",
+        "https://qorpiq.com/company/open-healthcare-network-foundation/U88100KL2025NPL098818",
+        "https://asiasociety.org/india/sanjay-vijaykumar-class-2015",
+        "https://wellfound.com/company/mobme/people",
+        "https://www.zaubacorp.com/MOBME-WIRELESS-SOLUTIONS-LIMITED-U64203KL2006PLC020093"
+      ]
+    },
+    {
+      "name": "Gigin Chandy George",
+      "role": "Co-founding engineer of OHC and creator of CARE (per OpenUK); Additional Director (DIN 09342825); listed as 'CTO, eGov Healthcare'",
+      "linkedin": "Not found in search snippets",
+      "background": "OpenUK describes him as a Co-Founding Engineer of Open Healthcare Network and creator of CARE. His current listed role is CTO, eGov Healthcare (eGovernments Foundation), which is linked to 10BedICU. His DIN directly follows Bodhish Thomas's (09342824/09342825), which suggests they registered as directors together around 2021. Education: not found.",
+      "full_time": "No",
+      "full_time_evidence": "The Board page lists his primary role as CTO, eGov Healthcare, so OHC is not his main employer.",
+      "sources": [
+        "https://ohc.network/about/team",
+        "https://openuk.uk/?p=72539",
+        "https://qorpiq.com/company/open-healthcare-network-foundation/U88100KL2025NPL098818"
+      ]
+    },
+    {
+      "name": "Vignesh Hari",
+      "role": "Chief Technology Officer; Additional Director (DIN 11527244). Senior leadership, not confirmed as a founder.",
+      "linkedin": "https://www.linkedin.com/in/vigneshhari",
+      "background": "Named CTO on the Foundation Team page. No independent background information was found.",
+      "full_time": "Likely",
+      "full_time_evidence": "He is one of only two named Foundation staff, alongside the CEO. No other current role was found.",
+      "sources": [
+        "https://ohc.network/about/team/foundation",
+        "https://qorpiq.com/company/open-healthcare-network-foundation/U88100KL2025NPL098818"
+      ]
+    }
+  ],
+  "contact": "support@ohc.network (general), finance@ohc.network (grants and sponsorship, per funding.json), and the 'Talk to us' form at https://ohc.network/contact. Also the CEO Bodhish Thomas, https://in.linkedin.com/in/bodhish",
+  "funding_backers": "No grant amounts are disclosed; funding.json shows zero amounts. The website's supporter logos include AICTE, eGov Foundation, ACT, Michael & Susan Dell Foundation, IMA Kochi, Kerala Startup Mission, Saturn Global and Swasth (T3 https://ohc.network/). Its founder received one of GitHub's first Open Source Grants in India (T3 https://stars.github.com/profiles/bodhish). Through 10BedICU, the work is linked to the eGovernments Foundation and private donors (T2 Think Global Health), and an ACT Grants board member (Sandeep Singhal) sits on its board. The CB Insights 'Open Health Network' $200K seed round from Quake Capital is a namesake (a US company led by Tatyana Kanzaveli) and is NOT this organization.",
+  "team_size": "Small core: the Foundation Team page lists 2 staff (CEO and CTO) and the careers page calls the team 'small'. There are 8 board directors (MCA data), plus a large open-source community: 1,491 contributors over six years and 35+ on the CARE 3.1 release. Three open roles as of Dec 2026: an engineering internship, a Junior Product Manager in Trivandrum, and a documentation internship.",
+  "recent_activity": "Metrics snapshot dated 3 Dec 2026 (https://ohc.network/impact). Blog posts dated 31 Jul 2026, 27 May 2026 ('why open healthcare needs a foundation') and 20 May 2026. Analytics India Magazine feature, 23 Sep 2026. NASSCOM Makers Award 2026 for its CEO. DPG refresher application submitted 30 Jun 2026. Section 8 company incorporated 2 Dec 2025 (MCA name approval Sept 2025).",
+  "reach_metrics": "As of 3 Dec 2026 (self-reported): 193M people in the coverage area, 16 live deployments, 3,456 facilities, 4.7M patient-care records, 1.9M patients and 20,375 care-team users. Reported presence across 11 states (Telangana, Karnataka, Andhra Pradesh, Kerala, Puducherry, Jharkhand, Assam, Sikkim, Nagaland, Manipur, Meghalaya). TeleICU: 206 10-bed ICUs across 10 states (AIM, Sep 2026).",
+  "red_flags": [
+    "L2.age caveat: the Section 8 entity is new (2 Dec 2025), but CARE has been built since March 2020, first as the volunteer CoronaSafe Network. Before incorporation, CARE was likely hosted or co-developed with other organizations: Pupilfirst (a company, per its founder's 'Head of DPG Team at Pupilfirst' title) and/or the eGovernments Foundation (an older Indian non-profit whose 10BedICU initiative uses CARE). Under the L2.age rule, if an older Indian non-profit was the legal host, its date would count. No evidence was found that any non-profit legally hosted OHC before 2025. Check this with the team.",
+    "The entity is new, so 12A/80G/FCRA/CSR-1 registrations were not found and may still be pending. This could limit near-term grant eligibility.",
+    "Founder attribution is inconsistent across sources: Asia Society credits Sanjay Vijayakumar with setting up CoronaSafe, news coverage credits Bodhish Thomas with overseeing its development, and OpenUK calls Gigin Chandy George the creator of CARE. OHC's own site names no founders.",
+    "Reach figures are self-reported deployment metrics. No independent outcome evaluation was found, and the TeleICU numbers overlap with 10BedICU, a separate eGov/Nadhamuni-led initiative.",
+    "The DPG listing's 1 Jul 2025 review had a valid-until date of 1 Jul 2026. The refresher application was still under review as of July 2026, and the registry still shows 'Open Healthcare Network' as a 'Private' owner with a gmail contact.",
+    "The Pupilfirst affiliation listed for the CEO raises a question about overlapping commitments; this could not be confirmed from the full LinkedIn profile."
+  ],
+  "insights": [
+    "This is a 'graduation to foundation' moment. The project is six years old and runs at state scale, but the legal non-profit is only a year old, and its May 2026 blog frames the foundation as a neutral steward that needs a long-term funding strategy for the shared core. An incubator offer focused on institution-building (12A/80G, fundraising, governance, a core team beyond two staff) fits this need better than product help.",
+    "Its board connects to the peer funder network: Sandeep Singhal (ACT Grants board) and Srikanth Nadhamuni (founding CTO of Aadhaar, chair of 10BedICU) are directors, and ACT appears among the supporter logos. A warm introduction through the ACT/10BedICU network is likely more effective than cold outreach; Bodhish Thomas (CEO) is the operational contact.",
+    "Its AI stance makes it a good responsible-AI exemplar: model-agnostic, with the state owning the data, clinician-approved scribe entries, and no in-house LLM. Pinaki Krishna (Director, Resources & Partnerships) speaks publicly on this and is the natural partnerships contact. The publication gap (no formal AI principles or bias evaluation) is a concrete area where help could add value."
+  ]
+}
