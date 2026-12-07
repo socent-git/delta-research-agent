@@ -1,0 +1,364 @@
+{
+  "funders": [
+    {
+      "name": "Rohini Nilekani Philanthropies",
+      "website": "https://rohininilekaniphilanthropies.org",
+      "hq": "Bengaluru, India",
+      "type": "Indian private philanthropy (grant-making Section 8 company)",
+      "portfolio_url": "https://rohininilekaniphilanthropies.org/grantees/",
+      "portfolio_public": "Yes. A filterable grantees page (by field, SDG, status); 12 current grantees were visible, and the page may be paginated.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "A grant-making organisation; its FY2025-26 figures show 19 grantees and about INR 153 crore in grant value. It also gave INR 100 crore to NIMHANS and NCBS (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/resources/press-release-rnp-grants-inr-100-cr-to-nimhans-ncbs-to-accelerate-research-treatment-of-5-major-mental-health-disorders/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Funds only in India, e.g. RMI India, PRAYAS, KRAPAVIS and the Centre for Mental Health Law & Policy (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/grantees/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "The visible grantees are not tech-first. The Nilekanis' tech-for-good work runs separately through EkStep (fully funded by the Nilekanis), not through RNP's grants portfolio (T2/T3).",
+          "source": "https://yourstory.com/2023/10/ekstep-foundation-harnesses-power-networks"
+        },
+        {
+          "attribute": "4 Early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "The GROW Fund strengthens 100 grassroots organisations over 24 months. Grantees range from grassroots groups to established institutions, and there is no explicit young-organisation focus (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/approach/"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Addresses scale through Co-Impact, a collaborative tackling 'big social challenges at a systemic level'. RNP prioritises samaaj (civil society) agency over measured outcomes (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/approach/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Funds access to justice, active citizenship, climate and environment, arts and culture, mental health and ecosystem building (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/fields-of-work/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "The GROW Fund builds 'capabilities, resilience, and future readiness of grassroots organisations'. RNP also builds ecosystems such as the India Climate Collaborative (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/approach/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "Public, filterable grantees page (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/grantees/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Has 'embraced unrestricted, organisational support grants' under a trust-based approach, with 'more capital … risk and patience for long-term change' (T3).",
+          "source": "https://rohininilekaniphilanthropies.org/approach/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0.5,
+          "evidence": "The approach page champions open public resources and 'digital public goods' and calls for open, non-proprietary standards. The Nilekani family backs EkStep and AI4Bharat, but those are family-level links, not RNP grants (T3/T2).",
+          "source": "https://rohininilekaniphilanthropies.org/approach/"
+        }
+      ],
+      "total": 8.0,
+      "summary": "The closest match in this batch. It is a large Indian philanthropy that makes unrestricted, trust-based grants, runs the GROW Fund for capacity building and publishes a grantees list. Its own portfolio leans to civil society, justice, climate and mental health rather than tech-first or AI organisations, so attributes 3 and 10 score as partial. The tech4good coalition claim in the candidate input was not verified."
+    },
+    {
+      "name": "Mariwala Health Initiative",
+      "website": "https://mhi.org.in",
+      "hq": "Mumbai, India",
+      "type": "Indian family philanthropy (mental-health grant-maker)",
+      "portfolio_url": "https://mhi.org.in/partners/",
+      "portfolio_public": "Yes. The partners page lists 83 partner organisations with descriptions, though not every entry says MHI funds it.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Describes itself as 'a funding agency for innovative mental health initiatives'. Grant types include programme development, operating support, continuing support and capacity building (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Funds only within India and prefers organisations in marginalised or low-resource regions outside Maharashtra, West Bengal and Karnataka. Reports reach of 4.6 lakh people in India (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "Not mentioned. The grants page asks for 'innovative methodologies' but says nothing about technology. Partners are community and rights-based groups, and the only tech-adjacent ones are phone or email helplines such as iCall and Kashmir Lifeline (T3).",
+          "source": "https://mhi.org.in/partners/"
+        },
+        {
+          "attribute": "4 Early/growth-stage young orgs",
+          "score": 1,
+          "evidence": "Prefers organisations 'without any existing foreign or domestic institutional funder', led by people from marginalised communities. That points to early or under-funded organisations (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Asks for quarterly or six-monthly progress reports and publishes reach figures. Its framing is rights-based and intersectional, not centred on scale or rigorous evidence (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Funds mental health, a health sub-sector, through advocacy, law and policy, human rights and research (T3).",
+          "source": "https://mhi.org.in"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Capacity-building grants are listed as a grant type, and MHI also convenes and runs its ReFrame knowledge platform (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "The partners page lists 83 organisations (T3).",
+          "source": "https://mhi.org.in/partners/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "'Operating Support' and 'Continuing Support' grant types suggest core or multi-year funding, but no terms are stated. Applications are closed until January 2027 (T3).",
+          "source": "https://mhi.org.in/grants/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "No engagement with responsible AI, digital public goods or tech-for-good found on the site (T3).",
+          "source": "https://mhi.org.in"
+        }
+      ],
+      "total": 7.0,
+      "summary": "A strong Indian grant-maker for early and under-funded mental-health organisations, with capacity-building grants and a public list of 83 partners. Its rights-based, grassroots focus differs from the tech-first, scale-oriented reference set. Applications are closed until 8 January 2027, with an exception for indigenous community-led proposals."
+    },
+    {
+      "name": "HT Parekh Foundation",
+      "website": "https://www.htparekhfoundation.com",
+      "hq": "Mumbai, India",
+      "type": "Independent domestic philanthropy since 2024-25 (formerly HDFC Ltd's CSR arm, est. 2012)",
+      "portfolio_url": "",
+      "portfolio_public": "No. The site has no grantee or partners page; its 'Portfolio' link covers certified buildings and advisory projects.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Self-described grant-making foundation with 'trust-based relationships with its partners'. It invested close to INR 800 crore over ten years as HDFC's CSR arm (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Mumbai-based, with programmes in Mumbai and Maharashtra and, historically, across rural and urban India (T3 / T4 give.do).",
+          "source": "https://give.do/discover/19WD/ht-parekh-foundation/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "No tech or digital grant-making emphasis. The only tech link is a promoted assistive-technology summit (collaborATe 2026), and the site does not state the foundation's role in it (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "4 Early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Supports 'innovative projects' in education, but its partners are described as 'experienced partners'. No focus on young organisations (T4 give.do).",
+          "source": "https://give.do/discover/19WD/ht-parekh-foundation/"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Has built a Monitoring, Evaluation & Learning framework and aims for 'ecosystem-level impact'. Scale is not stated as a goal (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Its current portfolios are Revive (urban heat resilience), Doorbeen (libraries) and an Inclusion Portfolio. It has historically funded health, education, WASH and disability (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0.5,
+          "evidence": "Has stood by partners to sustain operations (e.g. during the pandemic) and does advisory work, but has no structured capacity-building offer (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0,
+          "evidence": "No public grantee list on the site. HDFC Bank's CSR partner list is a different entity (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Describes itself as a 'long-term partner'. No multi-year or unrestricted policy is stated (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "None found (T3).",
+          "source": "https://www.htparekhfoundation.com/"
+        }
+      ],
+      "total": 5.0,
+      "summary": "Formerly HDFC's CSR arm and now an independent Indian philanthropy (2024-25), with a trust-based, long-term partner approach. Its current focus is urban heat resilience, libraries and inclusion. It has no tech, early-stage or public-portfolio features, so it is a partial match. The website listed in the candidate input (.org) does not resolve; the live site is htparekhfoundation.com, which shows inconsistent grant totals ('1Cr+' vs about INR 800 crore)."
+    },
+    {
+      "name": "Pirojsha Godrej Foundation",
+      "website": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation",
+      "hq": "Mumbai, India",
+      "type": "Indian family charitable trust (est. 1972), funded by Godrej & Boyce dividends",
+      "portfolio_url": "",
+      "portfolio_public": "No. There is no grantee list, only testimonials and named examples. pirojshagodrejfoundation.org did not resolve; the foundation's page sits on godrejenterprises.com.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Gives grants in education, medical care, environment and poverty alleviation. Named recipients include Magic Bus, WWF, Bal Ashram, Pratham, CEEW and Kailash Satyarthi Children's Foundation (T3; search snippet of the foundation's grant pages).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "A Mumbai trust funding Indian organisations, e.g. COVID-19 ration kits for 1,243 Mumbai families through Magic Bus (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "No tech, digital or AI emphasis on the foundation's page (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "4 Early/growth-stage young orgs",
+          "score": 0,
+          "evidence": "Recipients are mostly established institutions (ISB, Pratham, WWF, CII Foundation, Foundation for Medical Research). No early-stage focus is stated (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0,
+          "evidence": "No impact-measurement or scale framing. The grants are framed as charitable aid, scholarships and relief (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Funds education, health, environment and climate, and poverty alleviation (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0,
+          "evidence": "No capacity building or other non-financial support mentioned (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0,
+          "evidence": "No public grantee list (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "It has funded the Foundation for Medical Research since 2008, according to the search summary of the foundation's pages. That shows long-term support, but no multi-year or unrestricted policy is stated.",
+          "source": "https://godrejenterprises.com/pirojsha-godrej-foundation/medical-grants"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "None found (T3).",
+          "source": "https://www.godrejenterprises.com/about-us/our-foundations/the-pirojsha-godrej-foundation"
+        }
+      ],
+      "total": 3.5,
+      "summary": "A long-standing traditional Godrej family trust giving charitable grants, scholarships and relief to mostly established Indian institutions. It has no tech, early-stage, capacity-building or public-portfolio features, so it is a weak match to ACT, DRK, Gates or Koita. Note that the 'why' claim of a 'portfolio of young non-profits' is not supported. Its listed domain does not resolve."
+    },
+    {
+      "name": "Lal Family Foundation",
+      "website": "https://www.lalfamilyfoundation.org",
+      "hq": "Unknown",
+      "type": "Unverified: no independent record found",
+      "portfolio_url": "",
+      "portfolio_public": "Unknown. The website did not resolve from this session and no portfolio page was found.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 0,
+          "evidence": "Not verified. lalfamilyfoundation.org did not resolve (DNS failure), and web searches found no Indian 'Lal Family Foundation' giving grants. The closest match is the US-based 'Asha & Lal Sani Family Foundation' (Form 990 grants to Children's Hope India LLC), a possible namesake that should not be conflated (T4).",
+          "source": "https://grantable.co/nonprofits/children-s-hope-india-llc-morg_0d80697e97994fa9b550ef59907ab41f"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "4 Early/growth-stage young orgs",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "Not verified: no source found.",
+          "source": "https://www.lalfamilyfoundation.org"
+        }
+      ],
+      "total": 0,
+      "summary": "Could not verify that this candidate exists. Its domain did not resolve and searches returned no matching Indian funder, only a US namesake (Asha & Lal Sani Family Foundation). Every attribute is scored 0 as unknown, not as false. The total of 0/10 reflects missing evidence, not a confirmed mismatch. To re-check, allow the domain in network settings or supply the correct website."
+    }
+  ]
+}

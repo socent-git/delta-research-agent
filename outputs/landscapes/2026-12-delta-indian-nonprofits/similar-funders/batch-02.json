@@ -1,0 +1,114 @@
+{
+  "funders": [
+    {
+      "name": "Fast Forward",
+      "website": "https://www.ffwd.org",
+      "hq": "San Francisco, USA (no India office)",
+      "type": "Non-profit accelerator and funder for tech non-profits (501(c)(3))",
+      "portfolio_url": "https://www.ffwd.org/directory?portfolio=true",
+      "portfolio_public": "Yes. Filterable FFWD Portfolio directory (102 results), searchable by issue area, region (including India) and technology.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "Accelerator gives '$25K+ in unrestricted funding' to tech non-profits. Applicants must be registered non-profits; B-corps and for-profits are excluded (T3, plus T2 listing).", "source": "https://www.ffwd.org/accelerator"},
+        {"attribute": "2 Active in India", "score": 0.5, "evidence": "Has no India office, but eligibility is worldwide and the portfolio includes Adalat AI (regions: India, Ghana). Past cohorts are reported to include Indian teams. India is not a focus geography.", "source": "https://www.ffwd.org/directory?portfolio=true"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "Describes itself as 'the first and only' accelerator 'dedicated to tech and AI-powered nonprofits' (T3).", "source": "https://www.ffwd.org/accelerator"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "Designed for 'early-stage tech and AI-powered nonprofits' that have at least an MVP (T3).", "source": "https://www.ffwd.org/accelerator"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "Reports that its portfolio has impacted 415M lives and raised $1.4B in follow-on funding, and publishes an Impact Report (T3, self-reported).", "source": "https://www.ffwd.org"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Portfolio issue areas include health, human rights, education, and public service and civic engagement (e.g. Adalat AI in justice) (T3).", "source": "https://www.ffwd.org/directory?portfolio=true"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Provides expert mentorship, a pitch bootcamp, a founder community, and ongoing Portfolio Services (peer circles, 1:1 advising) (T3).", "source": "https://www.ffwd.org/accelerator"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Public, filterable FFWD Portfolio directory (T3).", "source": "https://www.ffwd.org/directory?portfolio=true"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "The grant is explicitly unrestricted ('$25K unrestricted grant') and catalytic seed capital, though small and one-time rather than multi-year (T3).", "source": "https://www.ffwd.org/accelerator"},
+        {"attribute": "10 Responsible AI/DPG/tech-for-good ecosystem", "score": 1, "evidence": "Runs an AI for Social Impact programme, publishes the 2026 AI for Humanity Report, and offers a Nonprofit AI Policy Builder and an AI Proposal Assessment Tool for grantmakers (T3).", "source": "https://www.ffwd.org/ai-for-humanity"}
+      ],
+      "total": 9.5,
+      "summary": "Very strong match (9.5/10). It is the closest global analogue to DRK for early-stage, tech and AI non-profits, with unrestricted grants, a public portfolio and a responsible-AI agenda. Its only weak point is India: there is no office, though it has Indian alumni such as Adalat AI. Its portfolio is a good harvest source for Indian tech non-profits."
+    },
+    {
+      "name": "Mulago Foundation",
+      "website": "https://www.mulagofoundation.org",
+      "hq": "San Francisco, USA (no geographic restriction)",
+      "type": "Private venture-philanthropy foundation (grants, plus some debt/equity); entry via the Rainer Arnhold fellowship",
+      "portfolio_url": "https://www.mulagofoundation.org/portfolio",
+      "portfolio_public": "Yes. About 100 portfolio organizations, filterable by structure, sector and geography, each with Mulago's write-up.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "Funds non-profits and for-profits 'mostly with grants'. Most of the portfolio is tagged Nonprofit (T3).", "source": "https://www.mulagofoundation.org/portfolio"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "Portfolio includes many India non-profits: Rocket Learning, Educate Girls, Noora Health, SaveLIFE Foundation, Kheyti, Medha, Peepul, Suvita, Intelehealth, Labhya, Farmers for Forests, FES (T3, tagged Asia). There is no India office.", "source": "https://www.mulagofoundation.org/portfolio"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 0.5, "evidence": "Its thesis is impact-first, not tech-first. Its portfolio still includes tech-enabled organizations (Rocket Learning, Digital Green, Karya, Turn.io, Intelehealth, Nexleaf) (T3).", "source": "https://www.mulagofoundation.org/portfolio"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "'We typically invest in early-stage organizations.' The fellowship seeks 'founders, mostly early stage' (T3).", "source": "https://mulagofoundation.org/how-we-fund"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "Every grant is 'a bet on... exponential impact'. The evidence bar requires 'consequential effect sizes, high-quality evidence'. Portfolio organizations are expected to 'achieve rigorous evidence of impact, and scale it up' (T3).", "source": "https://mulagofoundation.org/how-we-fund"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Funds education, environment, health, livelihoods, and water and sanitation (T3).", "source": "https://www.mulagofoundation.org/portfolio"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Fellows get 'an intense year of learning bookended by two week-long retreats' on design for impact and strategy for scale (T3).", "source": "https://mulagofoundation.org/how-we-fund"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Public portfolio page with filters and per-organization write-ups (T3).", "source": "https://www.mulagofoundation.org/portfolio"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "'Unrestricted funding drives innovation and growth.' Support continues 'up to ten years+'. The fellowship gives $100K (T3).", "source": "https://mulagofoundation.org/how-we-fund"},
+        {"attribute": "10 Responsible AI/DPG/tech-for-good ecosystem", "score": 0.5, "evidence": "Backs tech-for-good organizations (Digital Green, Turn.io, Karya's ethical AI data work), but I found no explicit responsible-AI or DPG programme (T3).", "source": "https://www.mulagofoundation.org/portfolio"}
+      ],
+      "total": 9,
+      "summary": "Very strong match (9/10). Its approach mirrors DRK: unrestricted, long-term funding for early-stage, evidence-driven organizations headed to scale. It has a large, public India non-profit portfolio. It is not explicitly tech-first, and it does not take proposals (the fellowship is the only route in). Its portfolio is a high-quality harvest list."
+    },
+    {
+      "name": "Social Alpha",
+      "website": "https://www.socialalpha.org",
+      "hq": "Bengaluru/Mumbai, India",
+      "type": "Tata Trusts-sponsored innovation curation and venture platform (run by the Foundation for Innovation and Social Entrepreneurship), with incubation, catalytic grants and seed investment",
+      "portfolio_url": "https://www.socialalpha.org/our-portfolio/",
+      "portfolio_public": "Yes. Portfolio page filterable by Climate & Sustainability, Health & Wellness, and Livelihoods & Prosperity, but it is mostly start-ups and for-profits.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 0.5, "evidence": "Has awarded 400+ catalytic grants (T3). Tata Trusts describes it as nurturing 'non-profits and for-profit social enterprises' (T2). In practice most grantees are science and tech start-ups, such as the Quest for Assistive Technologies grants of up to INR 50 lakh (T2).", "source": "https://horizons.tatatrusts.org/2024/august/foundation-innovation-social-enterprise.html"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "Indian platform sponsored by Tata Trusts, with India-based labs and programmes (Bengaluru, Clean Energy International Incubation Centre) (T2).", "source": "https://www.tatatrusts.org/media/press-releases/birac-social-alpha-and-mphasis-select-top-14-indian-assistive-technology"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "Backs 'science- and technology-led innovations' from lab to market (T3).", "source": "https://www.socialalpha.org"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "Runs lab-to-market incubation and Techtonic R&D, Pilot and Scale-Up tracks, and has supported 450+ start-ups (T3).", "source": "https://www.socialalpha.org"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 0.5, "evidence": "Emphasises scale-up, deployment partnerships and market access. Its framing is commercial and technological rather than evidence-of-impact (T3).", "source": "https://www.socialalpha.org"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Covers health, agriculture and rural livelihoods, climate and energy, and assistive tech (T3).", "source": "https://www.socialalpha.org/our-portfolio/"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Provides innovation labs, test beds and pilots, technical and regulatory support, market access and procurement pathways (T3).", "source": "https://www.socialalpha.org"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Public portfolio listing (e.g. Aarna Biomedical, Hasiru Dala, DOTO Health), updated as recently as Dec 2026 (T3).", "source": "https://www.socialalpha.org/our-portfolio/"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "Offers explicitly catalytic grants and 'early risk capital' alongside 100+ seed investments (T3). Terms (multi-year or unrestricted) are not published.", "source": "https://www.socialalpha.org"},
+        {"attribute": "10 Responsible AI/DPG/tech-for-good ecosystem", "score": 0.5, "evidence": "Is a core part of India's tech-for-social-good ecosystem (e.g. with BIRAC, DST, SBI Foundation), but the site mentions no responsible-AI or DPG work (T3/T2).", "source": "https://www.tatatrusts.org/media/press-releases/social-alpha-launches-techtonic-innovations-in-clean-energy"}
+      ],
+      "total": 8.5,
+      "summary": "Strong match (8.5/10). It is India-based, tech-first, early-stage and gives catalytic grants with deep incubation support. However, its portfolio is mostly for-profit deep-tech start-ups, not non-profits, so it is a weaker source of non-profit candidates than its score suggests."
+    },
+    {
+      "name": "Project Tech4Dev",
+      "website": "https://projecttech4dev.org",
+      "hq": "India",
+      "type": "Tech-enablement non-profit platform (incubated with Dasra and Chintu Gudiya Foundation). Builds open-source tools and runs AI cohorts and accelerators for NGOs. Not primarily a cash grantmaker.",
+      "portfolio_url": "https://projecttech4dev.org/team/",
+      "portfolio_public": "Partly. Testimonials and partner logos name NGOs such as Sewa Rural, Calcutta Kids, Indus Action and The Apprentice Project, but there is no complete grantee list. The homepage NGO-partner counters did not render.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 0.5, "evidence": "Mainly provides tech, talent and tools rather than cash. It co-delivers OpenAI's India accelerator (INR 1.28 cr in API grants to 11 Indian non-profits) with The Agency Fund and Turn.io, and its AI cohorts expand NGOs' capacity 'through both funding and resources' (T2 media).", "source": "https://analyticsindiamag.com/ai-news-updates/openai-selects-11-indian-non-profits-for-its-accelerator-program-allocates-inr-1-28-cr-worth-api-grants-1"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "India-based. Partner NGOs are Indian (Sewa Rural, Calcutta Kids, Vasudha Foundation, Indus Action) (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "Builds open-source platforms (Glific, Avni, Dalgo) and runs AI and LLM programmes and chatbot accelerators for non-profits (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 0.5, "evidence": "Works with NGOs of mixed age and stage. Its offerings (2-day Glific Launchpad, bootcamps) are open to many NGOs, and it does not explicitly target young organizations (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "Aims to help NGOs use technology and data 'for measurable, scalable social change'. Dalgo exists to ingest and analyse impact data (T2/T3).", "source": "https://idronline.org/partner/project-tech4dev/"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Partners work in health (Sewa Rural, Calcutta Kids), climate (Vasudha), social protection (Indus Action) and education (The Apprentice Project) (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Core offer is non-financial: open-source platforms, Fractional CxO tech advisory, data-protection (DPDP Navigator) training, and a community of practice (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "8 Public portfolio", "score": 0.5, "evidence": "Names some partner NGOs in testimonials and AI cohort posts, but no full scannable list was found (T3).", "source": "https://projecttech4dev.org/team/"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 0, "evidence": "I found no evidence that it gives multi-year, unrestricted or catalytic cash funding. Its support is in-kind tech and capacity (T3).", "source": "https://projecttech4dev.org"},
+        {"attribute": "10 Responsible AI/DPG/tech-for-good ecosystem", "score": 1, "evidence": "Glific, owned by Project Tech4Dev, is a verified Digital Public Good in the DPGA registry (origin India, AGPL-3.0, evaluated Jan 2024) (T1-equivalent registry).", "source": "https://digitalpublicgoods.net/r/glific"}
+      ],
+      "total": 7.5,
+      "summary": "Good match (7.5/10). It is the most tech-for-good and DPG-aligned Indian actor in this batch, and it partners deeply with Indian NGOs. It is an enabler, not a grantmaker: it gives little direct cash and publishes no full grantee list. Its AI cohort and OpenAI accelerator rosters are still useful lists of Indian tech-forward NGOs."
+    },
+    {
+      "name": "Azim Premji Philanthropic Initiatives (Azim Premji Foundation grants)",
+      "website": "https://azimpremjifoundation.org",
+      "hq": "Bengaluru, India",
+      "type": "Large Indian foundation. Its Philanthropy unit (set up in 2014) makes multi-year and corpus grants to NPOs.",
+      "portfolio_url": "",
+      "portfolio_public": "Unclear. I found no public, scannable grantee list. The site blocked automated fetches (HTTP 403 Cloudflare), and partner names may appear only in annual reports or returns (https://azimpremjifoundation.org/annual-returns, not verified).",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "The foundation's own pages say its Philanthropy unit is 'a grants organization which provides financial support through multi-year grants to not-for-profit organizations' (T3, via search snippet).", "source": "https://azimpremjifoundation.org/apply-for-a-grant/"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "Supports 'over 550 other not-for-profit organisations across the country' with multi-year and corpus grants (T3 homepage snippet). Give.do's figure of 1,550 is a T4 directory and not used.", "source": "https://azimpremjifoundation.org/node/3"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 0, "evidence": "Grants target grassroots work with vulnerable communities. I found no tech, digital or AI emphasis.", "source": "https://azimpremjifoundation.org/apply-for-a-grant/"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 0.5, "evidence": "Has a separate small-grants call for early-stage organizations (2023 call: under 3 years since registration). Most grants go to established grassroots NPOs (T3).", "source": "https://azimpremjifoundation.org/all-recruitment-events"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 0.5, "evidence": "Focus is systemic, long-term change at large scale. Its grant pages do not stress measurable, evidence-backed impact or scaling models (T3/T2; Business Standard 2019 on scaling up grants).", "source": "https://business-standard.com/amp/article/companies/azim-premji-foundation-to-scale-up-fieldwork-increase-grants-119031401358_1.html"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Funds work with the most vulnerable in areas including gender justice, education, health, livelihoods and water (e.g. a 2026 Grants 'Manager Programs - Water' role) (T3).", "source": "https://pathways.azimpremjifoundation.org/jobs/grants/manager-programs-water-apf-opnf-2026-0075"},
+        {"attribute": "7 Non-financial support", "score": 0.5, "evidence": "It runs large field operations and a university, but I could not verify structured capacity-building for grantees on its grant pages.", "source": "https://azimpremjifoundation.org/apply-for-a-grant/"},
+        {"attribute": "8 Public portfolio", "score": 0.5, "evidence": "No scannable grantee page was found. Status is unclear because the site blocks automated access, so this is not counted as a confirmed absence.", "source": "https://azimpremjifoundation.org/annual-returns"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "Gives 'multi-year financial and corpus grants' (T3).", "source": "https://azimpremjifoundation.org/node/3"},
+        {"attribute": "10 Responsible AI/DPG/tech-for-good ecosystem", "score": 0, "evidence": "I found no evidence of responsible-AI, DPG or tech-for-good engagement.", "source": "https://azimpremjifoundation.org"}
+      ],
+      "total": 6,
+      "summary": "Partial match (6/10, below the 70% threshold). It is India's largest multi-year and corpus grantmaker to NPOs (550+ grantees) across core social sectors, but it has no tech-first, AI or DPG orientation and no verifiable public grantee list. It resembles Gates and Koita in scale and India focus, not in tech thesis. Scores rely partly on search snippets because the site returned HTTP 403."
+    }
+  ]
+}

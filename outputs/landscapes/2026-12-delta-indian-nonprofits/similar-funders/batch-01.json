@@ -70,7 +70,7 @@
         }
       ],
       "total": 8.0,
-      "summary": "Strongest match in this batch, at 8/10. It is a Gates-like, data-driven funder in India with a public grants database, and it co-leads the EdTech and AI ShikshaNext initiative. Weaker points: its large grants go mostly to established NGOs, it does not give unrestricted funding, and its early-stage support is mainly through equity."
+      "summary": "8/10, tied for the top of this batch. It is a Gates-like, data-driven funder in India with a public grants database, and it co-leads the EdTech and AI ShikshaNext initiative. Weaker points: its large grants go mostly to established NGOs, it does not give unrestricted funding, and its early-stage support is mainly through equity."
     },
     {
       "name": "Rohini Nilekani Philanthropies",
@@ -101,7 +101,7 @@
         {
           "attribute": "4 Backs early/growth-stage young orgs",
           "score": 0.5,
-          "evidence": "Gives smaller 'learning grants' to first-time grantees. Most current grantees are established civil-society organisations, and no explicit young-org focus was found.",
+          "evidence": "RNP gives smaller 'learning grants' to first-time grantees (Bridgespan, T2), but nothing shows a focus on young or early-stage organisations. In FY2025-26 it reports about 19 grantees and roughly INR 56 cr in grants (RNP 2026 presentation, T3).",
           "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rohini-nilekani-philanthropies"
         },
         {
@@ -131,26 +131,26 @@
         {
           "attribute": "9 Multi-year/unrestricted/catalytic",
           "score": 1,
-          "evidence": "Most grants are unrestricted and typically run 3 years, with corpus grants for long-term partners (Bridgespan PWIT profile, T2).",
+          "evidence": "Bridgespan's 2024 profile says RNP typically gives 3-year grants, lets partners use part of unrestricted grants for organisational development and reserves, and gives corpus grants to long-term partners (T2).",
           "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rohini-nilekani-philanthropies"
         },
         {
           "attribute": "10 Responsible AI/DPG/tech-for-good ecosystem",
-          "score": 0.5,
-          "evidence": "Indirect links to the tech-for-good ecosystem through the Nilekani family's EkStep and Societal Platform work. Not an explicit RNP grant theme.",
-          "source": "https://www.wikipedia.org/wiki/Rohini_Nilekani"
+          "score": 1,
+          "evidence": "Rohini Nilekani co-founded EkStep Foundation (2015), which builds the Sunbird digital public goods (powering DIKSHA) and joined the Digital Public Goods Alliance (T2). RNP publishes her addresses on open digital ecosystems and societal platforms (T3).",
+          "source": "https://digitalpublicgoods.net/blog/ekstep-foundation-joins-the-dpga"
         }
       ],
-      "total": 7.5,
-      "summary": "7/10. Matches ACT and Koita on unrestricted, multi-year Indian grantmaking and a public grantee list. It is weak on a tech-first thesis and on an explicit young-org focus. Flagged on tech, but not removed."
+      "total": 8.0,
+      "summary": "8/10, tied for the top of this batch. Matches ACT and Koita on Indian grantmaking that is typically 3-year and largely unrestricted, and it publishes a grantee list. It is linked to the digital public goods ecosystem through Rohini Nilekani's co-founding of EkStep (Sunbird/DIKSHA). Weak points: its own grant thesis is samaaj-led rather than tech-first, and it has no explicit focus on young organisations (only small 'learning grants' to first-time grantees)."
     },
     {
       "name": "EdelGive Foundation",
       "website": "https://www.edelgive.org",
       "hq": "Mumbai, India",
       "type": "Indian grant-maker and philanthropy intermediary (Edelweiss group)",
-      "portfolio_url": "https://www.edelgive.org",
-      "portfolio_public": "Partial. Partner logos and annual reports are published, but there is no standalone grantee list. Its GROW cohort of 100 NGOs was announced publicly.",
+      "portfolio_url": "https://cdn1.edelweissfin.com/wp-content/uploads/sites/3/2021/02/EdelGive-NGO-Diary-2020.pdf",
+      "portfolio_public": "Partial. Partner logos on the homepage; named grantees only in annual reports and the NGO Diary (2020).",
       "scores": [
         {
           "attribute": "1 Grants to non-profits",
@@ -173,8 +173,8 @@
         {
           "attribute": "4 Backs early/growth-stage young orgs",
           "score": 0.5,
-          "evidence": "Began with small grants to young NGOs. GROW targets small and mid-sized grassroots NGOs, but does not explicitly target early-stage ones.",
-          "source": "https://idronline.org/partner/the-grow-fund/"
+          "evidence": "EdelGive's site says it 'began with giving small grants to young NGOs across India' (T3, historical). The GROW Fund supports small grassroots NGOs (T2). No current requirement on how old an organisation is.",
+          "source": "https://www.edelgive.org/"
         },
         {
           "attribute": "5 Scale & evidence-backed impact",
@@ -197,7 +197,7 @@
         {
           "attribute": "8 Public portfolio/grantee list",
           "score": 0.5,
-          "evidence": "Partner logos and annual reports are public, but there is no scannable grantee page.",
+          "evidence": "The homepage shows partner logos only ('300+ grassroots NGOs supported') and there is no portfolio page. Grantee lists appear only in annual reports and the 2020 NGO Diary (T3, dated).",
           "source": "https://cdn1.edelweissfin.com/wp-content/uploads/sites/3/2022/10/grow_EdelGive-Foundation_AR_2021-2022.pdf"
         },
         {

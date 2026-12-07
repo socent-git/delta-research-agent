@@ -166,7 +166,8 @@ async function gate(batch, label) {
   const res = await agent(`${gatePrompt(src)}
 Save your structured result to ${OUT}/gate/${label}.json (create directories), then return it.`,
     { label: `gate:${label}`, phase: 'Gate', schema: GATE_SCHEMA })
-  return res ? res.results : []
+  if (!res) throw new Error(`gate ${label} returned no result`)
+  return res.results
 }
 
 async function verify(survivors, label) {
@@ -180,7 +181,8 @@ FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
 ${WEB} ${RULES}
 Save your structured result to ${OUT}/verify/${label}.json (create directories), then return it.`,
     { label: `verify:${label}`, phase: 'Verify', schema: VERIFY_SCHEMA })
-  return res ? res.reviews : []
+  if (!res) throw new Error(`verify ${label} returned no result; not treating survivors as verified`)
+  return res.reviews
 }
 
 async function deep(org) {

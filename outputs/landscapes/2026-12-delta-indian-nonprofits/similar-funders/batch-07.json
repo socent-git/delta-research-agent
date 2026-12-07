@@ -1,0 +1,364 @@
+{
+  "funders": [
+    {
+      "name": "Mozilla Foundation (Responsible AI / Data Futures)",
+      "website": "https://foundation.mozilla.org",
+      "type": "Non-profit foundation (grantmaker + advocacy)",
+      "hq": "San Francisco, USA",
+      "portfolio_public": "yes",
+      "portfolio_url": "https://www.mozillafoundation.org/sw/what-we-fund/programs/mozilla-technology-fund-mtf/previous-awards/",
+      "scores": [
+        {
+          "attribute": "Grant capital to non-profits",
+          "score": 1,
+          "evidence": "Grants to organisations and builders through Mozilla Technology Fund, Data Futures Lab and the Incubator (e.g., Democracy x AI cohort, $50k grants).",
+          "source": "https://www.mozillafoundation.org/de/what-we-do/grantmaking/incubator/democracy-ai-cohort/"
+        },
+        {
+          "attribute": "Actively funds orgs in India",
+          "score": 0.5,
+          "evidence": "Past India grantees: Tattle (Data Futures Lab 2023), nine Indian universities (Responsible Computing Challenge 2024), 2017 Rs 1 crore India open-source fund. No India office, and no current India portfolio confirmed.",
+          "source": "https://www.mozillafoundation.org/sw/blog/mozilla-welcomes-2023-data-futures-lab-cohort"
+        },
+        {
+          "attribute": "Tech-first / digital / AI emphasis",
+          "score": 1,
+          "evidence": "All programmes fund trustworthy AI, open-source and data technologies.",
+          "source": "https://www.mozillafoundation.org/de/meet-mozilla/press-center/mozilla-foundation-opens-funding-call-for-ai-built-around-communities/"
+        },
+        {
+          "attribute": "Early/growth-stage young orgs",
+          "score": 1,
+          "evidence": "The Incubator funds early builders; the community-AI call funds up to $500k without taking equity.",
+          "source": "https://www.mozillafoundation.org/de/meet-mozilla/press-center/mozilla-foundation-opens-funding-call-for-ai-built-around-communities/"
+        },
+        {
+          "attribute": "Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Focus is on accountability and alternatives to closed AI rather than measured, evidence-backed social impact at scale.",
+          "source": "https://www.mozillafoundation.org/de/meet-mozilla/press-center/mozilla-foundation-opens-funding-call-for-ai-built-around-communities/"
+        },
+        {
+          "attribute": "Social sectors",
+          "score": 0.5,
+          "evidence": "Democracy and governance, information ecosystems, environmental justice; health, education and livelihoods are not core.",
+          "source": "https://www.mozillafoundation.org/sw/what-we-fund/programs/mozilla-technology-fund-mtf/previous-awards/"
+        },
+        {
+          "attribute": "Non-financial support",
+          "score": 1,
+          "evidence": "Community-AI call includes expert coaching and access to Mozilla's global network; the fund runs in cohorts.",
+          "source": "https://www.mozillafoundation.org/de/meet-mozilla/press-center/mozilla-foundation-opens-funding-call-for-ai-built-around-communities/"
+        },
+        {
+          "attribute": "Public portfolio/grantee list",
+          "score": 1,
+          "evidence": "Public pages of previous Mozilla Technology Fund awards and Data Futures Lab projects.",
+          "source": "https://www.mozillafoundation.org/en/data-futures-lab/projects/"
+        },
+        {
+          "attribute": "Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Community-AI call (Oct 2026): up to $500k each over three years, equity-free (catalytic, multi-year).",
+          "source": "https://www.mozillafoundation.org/de/meet-mozilla/press-center/mozilla-foundation-opens-funding-call-for-ai-built-around-communities/"
+        },
+        {
+          "attribute": "Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Trustworthy-AI agenda; MTF funds AI transparency and accountability tools.",
+          "source": "https://www.mozillafoundation.org/sw/what-we-fund/programs/mozilla-technology-fund-mtf/previous-awards/"
+        }
+      ],
+      "total": 8.5,
+      "summary": "Strong match on AI, catalytic multi-year funding, support beyond money and public award lists. Weak spots: India presence is past and limited (Tattle 2023, RCC universities 2024), and sectors lean to democracy and information rather than health, education or livelihoods."
+    },
+    {
+      "name": "Patrick J. McGovern Foundation",
+      "website": "https://www.mcgovern.org",
+      "type": "Private foundation",
+      "hq": "Boston, USA",
+      "portfolio_public": "yes",
+      "portfolio_url": "https://www.mcgovern.org/grants/",
+      "scores": [
+        {
+          "attribute": "Grant capital to non-profits",
+          "score": 1,
+          "evidence": "Grants database lists awards to nonprofits, universities and fiscally sponsored projects; $75.8M across 149 grants in 2025 round.",
+          "source": "https://www.mcgovern.org/grants/"
+        },
+        {
+          "attribute": "Actively funds orgs in India",
+          "score": 1,
+          "evidence": "India grantees in database: Khushi Baby ($400k 2023 and 2025, AI maternal/child health in India), MakerGhat Mumbai ($52.5k 2025 AI literacy), Amrita Institute, Indiaspora; OCP IDS-DRR piloted in Assam. No India office.",
+          "source": "https://www.mcgovern.org/grants/"
+        },
+        {
+          "attribute": "Tech-first / digital / AI emphasis",
+          "score": 1,
+          "evidence": "Foundation funds AI and data for public purpose exclusively.",
+          "source": "https://www.businesswire.com/news/home/20251215074811/en/"
+        },
+        {
+          "attribute": "Early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Mix of young and established grantees (e.g., MakerGhat pilot vs Common Sense Media, AP); Data Practice Accelerator grants up to $125k to nonprofits building AI readiness (third-party listing).",
+          "source": "https://grantedai.com/grants/ai-for-humanity-grants-patrick-j-mcgovern-foundation-327d0d7e"
+        },
+        {
+          "attribute": "Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Devex: grants prioritise institutional capacity over breakthroughs; no explicit evidence/RCT standard found.",
+          "source": "https://www.devex.com/news/mcgovern-foundation-s-ai-grants-prioritize-institutions-over-breakthroughs-111581"
+        },
+        {
+          "attribute": "Social sectors",
+          "score": 1,
+          "evidence": "Grant categories include Health, AI Fluency, climate, journalism, human rights.",
+          "source": "https://www.mcgovern.org/grants/"
+        },
+        {
+          "attribute": "Non-financial support",
+          "score": 0.5,
+          "evidence": "Has a Data Practice Accelerator and Learning Hub; the Data Practice page returned 404 so in-house technical support could not be confirmed on the site.",
+          "source": "https://grantedai.com/grants/ai-for-humanity-grants-patrick-j-mcgovern-foundation-327d0d7e"
+        },
+        {
+          "attribute": "Public portfolio/grantee list",
+          "score": 1,
+          "evidence": "Searchable grants database since July 2017, updated weekly, CSV download.",
+          "source": "https://www.mcgovern.org/grants/"
+        },
+        {
+          "attribute": "Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Grants shown as single-year amounts; some restricted (e.g., 12-month IT support). Multi-year/unrestricted terms not confirmed; repeat grants to Khushi Baby/Amrita suggest ongoing relationships.",
+          "source": "https://www.mcgovern.org/grants/"
+        },
+        {
+          "attribute": "Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Core mission is responsible, human-centred AI for public purpose; $500M over the past decade.",
+          "source": "https://www.businesswire.com/news/home/20251215074811/en/"
+        }
+      ],
+      "total": 8.0,
+      "summary": "AI-for-public-purpose grantmaker with a public, downloadable grants database and several India grantees (Khushi Baby, MakerGhat). Multi-year, unrestricted and capacity-support terms could not be confirmed on its site. Karya was named in the candidate's 'why' note, but it is not a confirmed grantee."
+    },
+    {
+      "name": "Atlassian Foundation",
+      "website": "https://www.atlassian.com/company/atlassian-foundation",
+      "type": "Corporate foundation",
+      "hq": "Sydney, Australia",
+      "portfolio_public": "partial",
+      "portfolio_url": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026",
+      "scores": [
+        {
+          "attribute": "Grant capital to non-profits",
+          "score": 1,
+          "evidence": "Grants to registered nonprofits worldwide; US$8M deployed over two years in the 2026 call.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Actively funds orgs in India",
+          "score": 1,
+          "evidence": "India partners: Mantra4Change (Collective for Future Readiness, AI literacy in government schools in two states); search snippets also name American India Foundation (Digital Equalizer) and Ananya.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Tech-first / digital / AI emphasis",
+          "score": 0.5,
+          "evidence": "Focus is 'evolving education in the AI era'; AI should be used deliberately, not for its own sake. Tech-enabled, but not tech-first.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Partners include large established organisations (Teach For All, CareerVillage, AIF) and Mantra4Change. No focus on young organisations.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Collective action model with shared goals and learning; scale examples (AIF reaching 1M students) come from a search snippet. No explicit evidence standard.",
+          "source": "https://www.atlassian.com/foundation/how-we-work"
+        },
+        {
+          "attribute": "Social sectors",
+          "score": 1,
+          "evidence": "Education and job-ready skills for disadvantaged youth; also crisis response.",
+          "source": "https://www.atlassian.com/foundation/how-we-work"
+        },
+        {
+          "attribute": "Non-financial support",
+          "score": 1,
+          "evidence": "Learning cohort for peer exchange, plus free Atlassian tools and teamwork expertise.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Public portfolio/grantee list",
+          "score": 0.5,
+          "evidence": "Partners are named in blog posts; the partners page URL returned 404, so there is no stable list that can be scanned.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Up to US$1M per partnership over two years.",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "Responsible AI / DPG / tech-for-good",
+          "score": 0.5,
+          "evidence": "Tech-for-good through Pledge 1% and tools for 12,500+ nonprofits; AI-safeguards language. Little engagement with DPG or responsible AI.",
+          "source": "https://www.atlassian.com/foundation/how-we-work"
+        }
+      ],
+      "total": 7.5,
+      "summary": "Funds education nonprofits globally, including in India (Mantra4Change). Grants are two-year, up to $1M, with a learning cohort and tools. Its AI stance is cautious, and it favours established collective-action coalitions over young organisations."
+    },
+    {
+      "name": "Nilekani / Societal Platform (Societal Thinking)",
+      "website": "https://societalplatform.org",
+      "type": "Knowledge / framework initiative (EkStep-linked), not a grantmaker",
+      "hq": "Bengaluru, India",
+      "portfolio_public": "no",
+      "portfolio_url": "",
+      "scores": [
+        {
+          "attribute": "Grant capital to non-profits",
+          "score": 0,
+          "evidence": "societalplatform.org now 301-redirects to societalthinking.org, a framework/knowledge initiative (book series, course, design wiki). No grants or funding described.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Actively funds orgs in India",
+          "score": 0.5,
+          "evidence": "India-rooted (EkStep initiative; features Indian projects such as INREM Foundation, ECHO, NUIS), but funding of Indian orgs not evidenced.",
+          "source": "https://give.do/discover/17LE/societal-platform/"
+        },
+        {
+          "attribute": "Tech-first / digital / AI emphasis",
+          "score": 0.5,
+          "evidence": "Promotes open digital infrastructure and platform approaches; not a funder.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Early/growth-stage young orgs",
+          "score": 0,
+          "evidence": "No funding of organisations found.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Frames itself around 'exponential' population-scale change; no evidence-based funding criteria.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Social sectors",
+          "score": 0.5,
+          "evidence": "Societal missions in education (ShikshaLokam on Sunbird), health and water, through knowledge rather than funding.",
+          "source": "https://shikshalokam.org/shikshalokam-a-societal-platform/"
+        },
+        {
+          "attribute": "Non-financial support",
+          "score": 1,
+          "evidence": "Offers co-creation know-how, Udemy course, Think book series and design wiki to practitioners.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Public portfolio/grantee list",
+          "score": 0,
+          "evidence": "No portfolio or grantee list; only featured projects and endorsements.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Multi-year/unrestricted/catalytic",
+          "score": 0,
+          "evidence": "No funding.",
+          "source": "https://societalthinking.org/"
+        },
+        {
+          "attribute": "Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Built around open infrastructure / digital public goods (Sunbird, co-creation ecosystems).",
+          "source": "https://give.do/discover/17LE/societal-platform/"
+        }
+      ],
+      "total": 4.0,
+      "summary": "Not a funder. societalplatform.org redirects to Societal Thinking, a framework and knowledge initiative. It is relevant to the DPG theme, but it neither makes grants nor publishes a portfolio. The Nilekani funding vehicles (EkStep, Rohini Nilekani Philanthropies) are separate entities."
+    },
+    {
+      "name": "Wadhwani Foundation / Wadhwani AI",
+      "website": "https://wadhwaniai.org",
+      "type": "Implementing non-profit (AI unit of LEHS)",
+      "hq": "New Delhi / Mumbai, India",
+      "portfolio_public": "no",
+      "portfolio_url": "",
+      "scores": [
+        {
+          "attribute": "Grant capital to non-profits",
+          "score": 0,
+          "evidence": "Wadhwani AI is an implementing nonprofit (a program of the AI Unit of Lords Education and Health Society) that builds and deploys AI; no grantmaking found.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Actively funds orgs in India",
+          "score": 0,
+          "evidence": "Operates in India with government and implementation partners (Rocket Learning, Room to Read, PATH, Jhpiego), but does not fund them as a grantmaker.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Tech-first / digital / AI emphasis",
+          "score": 0.5,
+          "evidence": "Fully AI-focused as an organisation, but it is not a funder, so this is not a funding emphasis.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Early/growth-stage young orgs",
+          "score": 0,
+          "evidence": "No funding of other organisations found.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Deploys at national scale with ministries (e.g., TB programme, eSanjeevani); this is its own delivery, not a funding criterion.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Social sectors",
+          "score": 0.5,
+          "evidence": "Works in health, education and agriculture as an implementer.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Non-financial support",
+          "score": 0.5,
+          "evidence": "Provides AI solutions/technical partnership to government and NGOs; not a support programme for grantees.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Public portfolio/grantee list",
+          "score": 0,
+          "evidence": "Lists its donors (Gates, Google.org, Salesforce, Genpact) and partners; no grantee list.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Multi-year/unrestricted/catalytic",
+          "score": 0,
+          "evidence": "Not a funder.",
+          "source": "https://wadhwaniai.org"
+        },
+        {
+          "attribute": "Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Central actor in India's AI-for-social-good ecosystem.",
+          "source": "https://wadhwaniai.org"
+        }
+      ],
+      "total": 3.0,
+      "summary": "An implementing AI-for-social-good nonprofit, not a grantmaker. Gates, Google.org and others fund it. It is a possible ecosystem partner, not a peer funder. The broader Wadhwani Foundation was not assessed here (namesake caution)."
+    }
+  ]
+}
