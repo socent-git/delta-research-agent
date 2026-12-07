@@ -1,0 +1,33 @@
+{
+  "batch": "resume-002",
+  "verified_on": "2026-12-07",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "reviews": [
+    {
+      "name": "Health Systems Transformation Platform",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company (Forum for Health Systems Design and Transformation), CIN U74999MH2018NPL309807",
+      "L1_note": "Its own annual report says it is 'a company registered under section 8 of the Companies Act, 2013'. The CIN has the NPL class. It is not a government body, university or foreign entity. Tata Trusts incubated it as a separate legal entity.",
+      "L1_source": "https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2021-22.pdf (T3); https://www.tofler.in/forum-for-health-systems-design-and-transformation/company/U74999MH2018NPL309807 (T1)",
+      "L2": "Pass",
+      "L2_founded": "Incorporated 23 May 2018. The FY2023-24 annual report says 'Since 2016, we have been committed to...', which suggests pre-incorporation work under Tata Trusts in 2016. That date is still on or after 1 Jan 2016.",
+      "L2_note": "Age passes: the earliest date found is 2016, not earlier. Not an incubator: it does its own research, technical support and capacity building. Schedule VII (i) passes with a BORDERLINE flag. Its stated mandate is 'to generate evidence for policy-making and planning and to build the capacity to generate and use such evidence', which reads like a think tank, and the criteria file excludes think-tank work. It is kept because a substantial core strand is embedded technical support to public health-care delivery. It has supported Odisha's Biju Swasthya Kalyan Yojana health insurance scheme since Nov 2018, including helping set up the anti-fraud unit (SAFU), and it works on urban primary health care in Bhopal and Mysuru, NCD screening with MoHFW, and medicine access at PHCs in Odisha. All of this is health care under item (i). It runs no clinics itself. A human reviewer should confirm whether health-systems technical assistance counts.",
+      "L2_source": "https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2023-24.pdf (T3); https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2022-23.pdf (T3); https://www.tofler.in/forum-for-health-systems-design-and-transformation/company/U74999MH2018NPL309807 (T1)",
+      "reason": "Upheld with a flag. It is a registered Section 8 company, its earliest date is 2016 (incorporated 2018), and it is not an incubator. It passes Schedule VII (i) because its technical support is embedded in state health insurance and primary-care delivery. Borderline, because its self-described mandate is evidence for policy, close to the criteria's think-tank exclusion."
+    },
+    {
+      "name": "ISEG Foundation",
+      "upheld": false,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8-style company limited by guarantee (CIN U88900DL2023NPL416391, NPL class, NIC 88), New Delhi",
+      "L1_note": "An NPL CIN, guarantee structure and nil share capital per MCA data (via Qorpiq/Paperli) point to a not-for-profit licence company. The Gates committed-grants database lists 'ISEG Foundation, New Delhi' as grantee. No Section 8 licence document was seen, but the NPL class is registry evidence.",
+      "L1_source": "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391 (T1 aggregator); https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026 (T1)",
+      "L2": "Fail",
+      "L2_founded": "Operations from Dec 2022 per a bio; incorporated 30 June 2023",
+      "L2_note": "Age passes (Dec 2022) and it is not an incubator. It FAILS L2.schedule_vii, borderline. Every description of ISEG's actual work is strategy and policy advisory, with no on-the-ground programme. Per the Convergence Foundation newsletter (T2), it is 'supporting NITI Aayog and respective states in developing inclusive economic growth and employment, livelihood creation, and skilling strategies' for three city regions (Mumbai, Varanasi, Visakhapatnam). Its signed engagement with the Government of Karnataka is an 'Economic Master Plan for the Bengaluru Metropolitan Region', covering 'economic growth, infrastructure, liveability, and sustainability'. That is regional economic planning, not a livelihood enhancement project. The Gates grant (INV-088026, July 2025, $4.9M) states a livelihoods aim, but Gates files it under 'Global Health and Development Public Awareness and Analysis', which is an analysis grant. ISEG has no website and no implemented livelihood, skilling or inequality programme was found. Under the criteria file, think-tank and policy-planning work falls outside Schedule VII, and no core program substantially falls under items (i)-(iii). Flag for human review: if the program team counts employment-strategy advisory as 'livelihood enhancement' (ii), this would become a pass.",
+      "L2_source": "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals (T2); https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026 (T1); https://www.namtech.ac/?p=4574 (T3/T4)",
+      "reason": "Not upheld. L1 passes (NPL company), age passes (Dec 2022) and it is not an incubator. It fails Schedule VII (i)-(iii): its work is economic-growth and employment strategy advisory and master-planning for NITI Aayog and state governments, which is think-tank or policy work. No direct livelihood, skilling or inequality programme was found and it has no website. Borderline: human review could reverse this if employment-strategy advisory counts under item (ii)."
+    }
+  ]
+}

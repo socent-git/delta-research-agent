@@ -47,7 +47,7 @@ def load(p: Path):
 
 def files(sub: str):
     d = root / sub
-    return sorted(d.glob("*.json")) if d.exists() else []
+    return sorted(d.glob("*.json"), key=lambda p: p.stat().st_mtime) if d.exists() else []  # later runs override earlier ones
 
 
 STOP = re.compile(r"\b(the|foundation|india|trust|society|org|pvt|ltd|limited|inc|association)\b")

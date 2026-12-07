@@ -53,6 +53,10 @@ levels:
         notes: >
           The program team wrote "Companies Act 2007"; Schedule VII (CSR activities) belongs to the Companies Act, 2013, so that is applied.
           If items (i)-(iii) are a significant secondary area rather than the primary one, the organization passes with a flag naming the item.
+          CALIBRATION (program team, 2026-12-07): read (i)-(iii) by who benefits and how, not by headline sector. Current-cohort organizations
+          such as Farmers for Forests and Adalat AI PASS. Justice, civic and public-service tech that reduces inequalities for disadvantaged people counts under (iii);
+          environmental work that raises farmer or community incomes counts under (i)/(ii); environmental health such as air pollution counts as preventive health care (i).
+          Fail only with no plausible direct link to (i)-(iii) beneficiaries; borderline cases pass with a flag.
 
   - level: 3
     name: "Tech-first, tested solution, responsible AI"

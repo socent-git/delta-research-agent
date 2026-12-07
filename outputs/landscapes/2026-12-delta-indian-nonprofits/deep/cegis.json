@@ -1,0 +1,108 @@
+{
+  "name": "CEGIS (Centre for Effective Governance of Indian States / CEGIS Foundation)",
+  "website": "https://www.cegis.org/",
+  "one_liner": "Section 8 non-profit that places analytics and implementation-support teams inside Indian state governments. It works on outcome measurement, personnel management, strategic public finance and state-market interfaces, with sector work in education, health and nutrition.",
+  "sector": "Governance and state capacity; sector work in education, health and nutrition (Schedule VII (i)/(ii) is a flagged secondary area)",
+  "hq": "New Delhi (office: 51, Second Floor, Okhla Industrial Estate Phase 3; registered office: 12 Amrita Shergill Marg, per Tofler)",
+  "product": "Embedded government teams, not a software product. It sets up Financial Analytics Units, Data Analytics Units and Human Resource Units inside state governments. It also runs citizen KPI surveys and high-frequency measurement, administrative-data-quality work, competency-based recruitment, learning management and performance management, and process re-engineering. Its stated model is 'think-demonstrate-document-transfer'. The Telangana team says it has built apps and dashboards for personnel management. A new JPEG Observatory, a factor-market intelligence system for states, is being built, with KKRDB as its first deployment.",
+  "tech_first": {
+    "status": "Tech-enabled only (borderline: light state-specific apps and dashboards; no maintained product found)",
+    "finding": "CEGIS delivers through analytics and advisory work, not through technology it builds and maintains. Signals for some tech building: (a) a 'Lead, Technology' (Sumit Arora: ex-Cadence and Samsung, ran his own software company for 5 years, former tech lead at Janaagraha) and a 4-person 'Technology' team led by a 'Senior Program Manager, Technology and Digital Enablement'; (b) the Telangana page says the state team 'developed various process tools such as apps and dashboards that aid in personnel management'; (c) the Tamil Nadu education work includes 'development of intuitively useful dashboards'; (d) the JPEG Observatory is called a 'state-anchored intelligence system', but its own job ad says 'It is not a dashboard project' and that 'technical partnerships' are external. Signals against: no named app, platform or digital public good; none of the 26 open roles (checked 2026-12-07) is an engineering role, and data roles ask for STATA/R; intangible assets were only INR 6.96 lakh at 31 Mar 2024; the Odisha Decision Support System MoU (Aug 2025) describes CEGIS as giving 'technical and analytical support', not building the system; IDR (Dec 2024) describes app-based supervision and call centres as approaches used with partners, not CEGIS-built tech. GitHub could not be checked: the API was rate-limited and page fetches blocked. Namesakes on GitHub (CEGIS Bangladesh, an environmental GIS institute) were not confused with this org.",
+    "sources": [
+      "https://cegis.org/leads?team=tech (T3)",
+      "https://cegis.org/sumit-arora (T3)",
+      "https://cegis.org/telangana (T3)",
+      "https://api.cegis.org/node/9?page=1 (T3, Tamil Nadu education dashboards)",
+      "https://careers-page.com/cegis/job/X9YRW5YR (T3, JPEG Observatory)",
+      "https://careers-page.com/cegis (T3, 26 open roles, none engineering)",
+      "https://careers-page.com/cegis/job/4R46833V (T3, ECD-DSS role: STATA/R, dashboards)",
+      "https://www.cegis.org/sites/default/files/financial-reports/CEGIS_Signed_FY_2023-24.pdf (T1-equivalent audited statement: intangibles INR 6.96 lakh)",
+      "https://www.orissapost.com/odisha-signs-mou-with-cegis-to-launch-data‑driven-decision-support-system (T2, 14 Aug 2025)",
+      "https://idronline.org/article/advocacy-government/why-nonprofits-should-work-with-state-governments/ (T2, 18 Dec 2024)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The governance-support model has been tested at large scale through government adoption. There are multi-year MoUs with Telangana (since 2019; 5-year MoU renewed Feb 2025), Karnataka (Nov 2022, 5 years), Tamil Nadu (2022, 5 years), Chhattisgarh (Feb 2025, with TRI), Maharashtra CMO (Jun 2025, 5 years) and Odisha (Aug 2025, 5 years, non-financial), plus Uttar Pradesh, Assam/BTR and Delhi. The site lists 10 state or region pages; the 2026 job ads say 'nine Indian states'. It works with 5 Government of India institutions (MoSPI, NITI Aayog, Capacity Building Commission, Karmayogi Bharat, IP Office). Karnataka work clarified roles for two frontline-worker cadres of about 24,000 workers. Telangana: a statewide household-level outcome survey covering education, health and nutrition. Team of 150+. Gaps: no independent evaluation and no beneficiary-level outcome figures were found. Reach is measured in government partnerships, not end users.",
+    "sources": [
+      "https://cegis.org/telangana (T3)",
+      "https://cegis.org/karnataka (T3)",
+      "https://cegis.org/tamil-nadu (T3)",
+      "https://api.theconvergencefoundation.org/uploads/medias/1771326998888-telangana-renews-mou-with-cegis-to-improve-public-expenditure-efficiency-the-hindu.pdf (T2, The Hindu clipping)",
+      "https://www.lokmattimes.com/national/maharashtra-govt-signs-mou-with-cegis-to-boost-social-governance/amp (T2)",
+      "https://odishabytes.com/odisha-govt-partners-with-cegis-to-provide-data-driven-governance/amp (T2)",
+      "https://www.orissapost.com/odisha-signs-mou-with-cegis-to-launch-data‑driven-decision-support-system (T2)",
+      "https://api.theconvergencefoundation.org/uploads/medias/1771326959016-cg-govt-and-cegis-tri-ink-mou-to-enhance-governance-_-raipur-news-the-times-of-india.pdf (T2, Times of India clipping)",
+      "https://idronline.org/article/advocacy-government/why-nonprofits-should-work-with-state-governments/ (T2)",
+      "https://cegis.org/working-at-cegis (T3)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No AI is used in its delivered solutions. The only AI mentions are internal: a Knowledge Creation & Management job ad asks for use of AI tools for synthesis and drafting 'with fact validation of AI outputs', and a Personnel Management ad mentions plans to experiment with AI in applicant-tracking systems. No AI principles or policy were found. Not penalised under the criteria.",
+    "sources": [
+      "https://careers-page.com/cegis/job/RY9Y596R (T3)",
+      "https://careers-page.com/cegis (T3)"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "Tested at scale through government adoption (9-10 states with multi-year MoUs, 5 central institutions, 150+ staff), but technology is not how it delivers. It is an embedded analytics and advisory organization with a small tech team and some state-specific apps and dashboards; no product, platform, open-source code or engineering hiring was found. Under the rule, tech-enabled only = Weak. If a reviewer counts the Telangana apps or the JPEG Observatory as substantial in-house tech, it would move to Good or Strong; human review recommended. A separate fit concern: it is a large, well-funded organization (INR 18.8 crore in restricted funds at FY24) co-founded by a major philanthropist, so it is unlikely to need incubation.",
+  "founders": [
+    {
+      "name": "Ashish Dhawan",
+      "role": "Co-founder; director of CEGIS Foundation (per MCA aggregators)",
+      "linkedin": "Not found in search snippets (no verified public LinkedIn URL)",
+      "background": "Yale (BA) and Harvard Business School (MBA). Founded and ran the private equity firm ChrysCapital. Founder-CEO of The Convergence Foundation (since May 2021, per a third-party profile; TCF's own page also says Founder-Chairperson). Founding chairperson of Ashoka University and Central Square Foundation. Gates Foundation board member. Provides CEGIS's 'strategic philanthropic support'.",
+      "full_time": "No",
+      "full_time_evidence": "His primary current role is Founder-CEO of The Convergence Foundation, and he holds several board roles. CEGIS describes his role as philanthropic support. Day-to-day leadership sits with a President & COO.",
+      "sources": [
+        "https://cegis.org/ (T3)",
+        "https://www.gatesfoundation.org/about/leadership/ashish-dhawan (T2)",
+        "https://en.wikipedia.org/wiki/Ashish_Dhawan (T4 context)",
+        "https://www.tofler.in/cegis-foundation/company/U85300DL2019NPL354371 (T1)"
+      ]
+    },
+    {
+      "name": "Karthik Muralidharan",
+      "role": "Co-founder and Scientific Director; director of CEGIS Foundation (per MCA aggregators)",
+      "linkedin": "Not found in search snippets (no verified public LinkedIn URL); academic page: https://econweb.ucsd.edu/~kamurali/",
+      "background": "Tata Chancellor's Professor of Economics at UC San Diego and NBER Research Associate. Has led large research projects in Indian education, health and welfare for about two decades. Author of 'Accelerating India's Development: A State-Led Roadmap for Effective Governance', which is the basis of CEGIS's theory of change. His CV lists him as 'Founder and Scientific Director, CEGIS'.",
+      "full_time": "No",
+      "full_time_evidence": "He holds a full-time professorship at UC San Diego; the CEGIS role is scientific direction.",
+      "sources": [
+        "https://www.cegis.org/index.php/node/18 (T3)",
+        "https://econweb.ucsd.edu/~kamurali/pdfs/karthik_muralidharan_cv.pdf (T3)",
+        "https://en.wikipedia.org/wiki/Karthik_Muralidharan (T4 context)",
+        "https://www.tofler.in/cegis-foundation/company/U85300DL2019NPL354371 (T1)"
+      ]
+    }
+  ],
+  "contact": "info@cegis.org; +91-11-43888300 (organization line); https://cegis.org (contact details in footer). Operational lead: Shankar Narayanan, President & COO (https://cegis.org/shankar-narayanan).",
+  "funding_backers": "Founding philanthropy from Ashish Dhawan (described as 'strategic philanthropic support'; he is also founder of The Convergence Foundation). Gates Foundation: INV-064849 (Oct 2023, USD 305,339, NITI Aayog Aspirational Blocks PMU), plus a 2021 grant for an outcome-based performance management system and one other entry (amounts not verified). Restricted funds of INR 1,880 lakh at 31 Mar 2024; has an FCRA account (FC financials published). Policy: takes no government funding beyond in-kind office space and staff. Listed on Give.do.",
+  "team_size": "150+ (careers page and a 2026 job ad: '150+ members working across nine Indian states')",
+  "reach_metrics": "9-10 states or regions (Telangana, Karnataka, Tamil Nadu, Odisha, Maharashtra, Chhattisgarh, Uttar Pradesh, Assam/BTR, Delhi); 5 Government of India institutions; about 24,000 frontline workers in the Karnataka role-clarity work; Telangana statewide household outcome survey; '15+ projects across 6 sectors' (older job ad).",
+  "recent_activity": "Active as of 2026-12-07: 26 open roles on careers-page.com, including a new JPEG Observatory build (Chennai). FY2025-26 financials are posted on the site. The Telangana MoU renewal clipping was posted by TCF in Feb 2026. Latest blog post 30 Oct 2025; latest event 28 Nov 2025.",
+  "red_flags": [
+    "Neither founder is full-time: one is a philanthropist and TCF CEO, the other a full-time UCSD professor. This is by design, with professional management (President & COO Shankar Narayanan). The Tamil Nadu page still names 'CEO Vijay Pingale', so leadership has changed.",
+    "L2 Schedule VII pass is borderline: the primary work is governance and think-tank support delivered through government, with education, health and nutrition as a secondary area (flag carried from L2).",
+    "Not a startup-stage organization: well funded, 150+ staff and backed by major philanthropy, so a weak fit for an incubator.",
+    "Namesake risk: CEGIS Bangladesh (Center for Environmental and Geographic Information Services) and 'CEGIS' (counterexample-guided inductive synthesis) in computer science. Checked and excluded."
+  ],
+  "insights": [
+    "CEGIS's policy of taking no government money is central to its standing with states. Any partnership pitch should respect that independence.",
+    "The new JPEG Observatory is being built from scratch and relies on external 'technical partnerships'. Delta tech cohorts working on data or GovTech could be implementation partners, and CEGIS is better approached as a channel or partner than as an incubatee.",
+    "Ashish Dhawan also co-founded ACT Grants (one of the source portfolios) and sits on the Gates board, so CEGIS sits at the centre of the Delta's funder network. The Lead, Technology (Sumit Arora, ex-Janaagraha) is the most relevant contact for tech-related conversations."
+  ],
+  "sources_registry": [
+    "https://www.tofler.in/cegis-foundation/company/U85300DL2019NPL354371 (T1: CIN U85300DL2019NPL354371, incorporated 28 Aug 2019, active, directors Ashish Dhawan and Karthik Muralidharan)",
+    "https://www.cegis.org/sites/default/files/financial-reports/CEGIS_Signed_FY_2023-24.pdf (Section 8 company, audited)",
+    "https://www.gatesfoundation.org/about/committed-grants/2023/10/inv-064849 (T1 Gates grants database)"
+  ],
+  "unverified": [
+    "GitHub presence (API rate-limited, pages blocked)",
+    "Founders' LinkedIn URLs",
+    "Amounts of the 2021 Gates grant and the third Gates grant",
+    "Who builds the Odisha DSS software"
+  ],
+  "assessed_on": "2026-12-07"
+}

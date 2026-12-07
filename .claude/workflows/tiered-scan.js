@@ -23,6 +23,7 @@ export const meta = {
 //   survivors?: object[]        – RESUME MODE: gate results of orgs that passed L1 + L2.age in an earlier run;
 //                                 skips similar funders, harvest and gate, and runs Level 2+ -> Verify -> Deep on them
 //   survivorBatch?: number      – orgs per Level 2+ / verify agent in resume mode (default 4)
+//   labelPrefix?: string        – file-name prefix for resume-mode groups (default 'resume'); use a new one for a re-check run
 // }
 // Every agent writes its own result file under outputs/landscapes/<scanId>/ so the run is auditable
 // and tools/build_excel.py can assemble the workbook.
@@ -35,6 +36,12 @@ const WEB = 'Load WebSearch/WebFetch with ToolSearch "select:WebSearch,WebFetch"
 const RULES = `Today is ${A.today}. Evidence standard (docs/methodology.md): record a URL for every finding; tier sources T1 (registry: MCA via Zauba Corp/Tofler/thecompanycheck, NGO Darpan, Gates grants database), T2 (funder portfolio page, reputable media), T3 (the organization's own site or LinkedIn), T4 (weak directories, which never decide anything). Never guess or invent; prefer the most authoritative and most recent source; watch for namesakes.`
 const CRIT = `Read the criteria file ${A.criteriaPath} first. Apply its definitions and [INTERPRETATION] notes exactly.`
 
+const SCHEDULE_CALIBRATION = `CALIBRATION FOR SCHEDULE VII (set by the program team): read items (i)-(iii) by WHO BENEFITS and HOW, not by the headline sector.
+Organizations in the program team's current cohort, e.g. Farmers for Forests (forest restoration that pays smallholder farmers) and Adalat AI (court tech that
+speeds justice for undertrials and poor litigants), PASS. So: work whose end beneficiaries are socially or economically disadvantaged people and which reduces
+inequalities they face (access to justice, citizen voice in welfare schemes, digital public goods for public services) counts under (iii); environmental work whose
+core mechanism raises farmer or community incomes counts under (i)/(ii); air-pollution and environmental-health work counts as preventive health care under (i).
+FAIL only when there is no plausible, direct link to beneficiaries under (i)-(iii) (for example pure philanthropy infrastructure). If it is borderline, PASS with a flag explaining the link.`
 const STATUS = { type: 'string', enum: ['Pass', 'Fail', 'Unclear', 'Not checked'] }
 const GATE_SCHEMA = {
   type: 'object',
@@ -181,7 +188,7 @@ in a first screen (operating since 2016 or later, and every other Level 2 check 
 Schedule VII items (i)-(iii)). Try hard to REFUTE those passes. ${CRIT}
 - L1: confirm an Indian non-profit entity actually exists (registry, registration numbers, legal page, funder statement). Is it really a for-profit, a program of an older org, a foreign entity, or a government body?
 - L2 age: search for an EARLIER start: "since 20xx", "founded in", older registration (Zauba/Tofler/thecompanycheck/NGO Darpan), predecessor organization, earliest news coverage, older domain.
-- L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii), or only under other items?
+- L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii)? ${SCHEDULE_CALIBRATION}
 upheld = true only if L1 and every L2 check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
 FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
 ${A.survivorsFile ? `Full first-screen evidence (L1/L2 age) is in ${A.survivorsFile} (repository path).` : ''}
@@ -248,6 +255,7 @@ Now apply EVERY OTHER Level 2 check in the criteria file (all checks of Level 2 
   FAIL if the work is only under other items (environment/agroforestry/water conservation (iv), heritage (v), research & incubators (ix), rural development (x), etc.)
   or outside Schedule VII (philanthropy infrastructure, think-tank only). Use "Pass (flagged: secondary area)" when (i)-(iii) is a significant but secondary area.
   Name the exact item(s) in schedule_items (e.g. "(i) preventive health care; (iii) inequalities") and justify from what the organization actually does.
+${SCHEDULE_CALIBRATION}
 Understand each organization's actual programs from its website and reliable sources; do not keyword-match. outcome = "Advance" only if ALL these checks pass
 (a flagged secondary-area pass counts as a pass); otherwise "Eliminated at L2" with the reason. "Unclear" on any check also means eliminated, flagged in the reason.
 ORGANIZATIONS: ${JSON.stringify(orgs)}
@@ -285,7 +293,7 @@ async function afterGate(ageOk, label, screenedCount) {
 // ---------------- Run ----------------
 if (A.survivors) {
   const sb = A.survivorBatch || 4
-  const groups = chunk(A.survivors, sb).map((orgs, i) => ({ orgs, label: `resume-${pad(i + 1)}` }))
+  const groups = chunk(A.survivors, sb).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'resume'}-${pad(i + 1)}` }))
   log(`Resume mode: ${A.survivors.length} organizations that passed L1 + L2 age, in ${groups.length} groups`)
   const res = await pipeline(groups, g => afterGate(g.orgs, g.label, g.orgs.length))
   const ok = res.filter(Boolean)
