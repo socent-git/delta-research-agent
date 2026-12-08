@@ -1,0 +1,738 @@
+{
+  "funder": "NVIDIA Foundation (incl. Nvidia Graphics Pvt Ltd India CSR)",
+  "source_urls": [
+    "https://www.nvidia.com/en-us/foundation/",
+    "https://www.nvidia.com/en-in/csr-india/",
+    "https://www.nvidia.com/en-in/about-nvidia/csr-india/",
+    "https://blogs.nvidia.com/blog/sustainability-investments-india/",
+    "https://www.nvidia.com/en-us/foundation/reports/",
+    "https://www.nvidia.com/en-us/foundation/archives/",
+    "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+    "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+    "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+    "https://www.nvidia.com/en-us/foundation/archives/reports-24/",
+    "https://www.nvidia.com/en-us/foundation/archives/reports-25/",
+    "https://www.nvidia.com/en-us/foundation/skills-based-volunteerism/",
+    "https://www.nvidia.com/en-us/foundation/employee-giving-stories/",
+    "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2018-NVIDIA-CSR-Social-Responsibility.pdf",
+    "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2019-NVIDIA-CSR-Social-Responsibility.pdf",
+    "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+    "https://images.nvidia.com/aem-dam/Solutions/documents/FY2021-NVIDIA-CSR-Social-Responsibility.pdf",
+    "https://images.nvidia.com/aem-dam/Solutions/documents/FY2022-NVIDIA-Corporate-Responsibility.pdf",
+    "https://images.nvidia.com/aem-dam/Solutions/documents/FY2023-NVIDIA-Corporate-Responsibility-Report-1.pdf",
+    "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2025.pdf",
+    "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+    "https://www.nvidia.com/content/dam/en-zz/en-in/solutions/csr/Nvidia-Graphics-Pvt-Ltd-(India)-CSR-Policy-2.pdf"
+  ],
+  "complete": false,
+  "coverage_note": "NVIDIA Foundation does not publish a full grantee list. It is mainly an employee-giving vehicle (Inspire 365: matching gifts, $25 new-hire grants), reporting 'more than 11,000 nonprofits in 70+ countries' in FY26 with no names. What exists and was harvested: (1) India CSR (Nvidia Graphics Pvt Ltd) partner lists on two NVIDIA India pages (en-in/csr-india, current; en-in/about-nvidia/csr-india, FY23-era) plus the Aug 2022 blog -> 16 Indian NGO implementing partners, all described by NVIDIA as 'nonprofit partners'; years are mostly not stated on the page (blocks labelled latest/earlier). (2) 'Top 20 organizations receiving support' lists in FY20 (CSR report PDF), FY21, FY22, FY23 Foundation annual reports; FY24, FY25, FY26 reports give no named recipients. These lists mix matched employee gifts and company grants and include universities and US charities; Indian names on them (Navkshitij, Ashray Akruti, Sukrupa, Society for Door Step Schools, U&I Trust, Asha for Education, PM CARES Fund, Give Foundation, Goonj, Sewa International, United Way Bengaluru, Saahas, FES, Naandi, Energy Harvest) are included with india_presence 'unclear' unless the NVIDIA page itself places them in India. (3) Compute the Cure (cancer program, ended c. FY19/FY20): only FY18 CSR report names grantees (Ludwig, U Toronto); the four $50K nonprofit grants each year (incl. an India eye-cancer treatment program and India/Nepal screening camps) are NOT named; the old compute-the-cure page now 404s. (4) India CSR FY17-FY19 women's computer-training partners are not named in any report. The India CSR 'Purulia and Bankura agricultural sustainability' video project partner is not named. Gaps: the Indian MCA CSR-2 annual filings / Nvidia Graphics Pvt Ltd board report (which would name all implementing agencies and amounts) were not retrievable here; Wayback Machine was unreachable for older CSR page versions; web search budget was exhausted mid-run, so Compute the Cure grantee announcements and pre-2020 India partners could not be searched. Websites are only filled where NVIDIA links them. Doctors Without Borders and recurring US recipients are deduplicated to one entry.",
+  "orgs": [
+    {
+      "name": "Biome Environmental Trust",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block on en-in/csr-india (year not stated, c. FY26)",
+      "sector": "Environment / water (lake and watershed restoration)",
+      "location": "Kolar, Karnataka, India",
+      "description": "Restores water tanks, ponds and open wells in Kolar with communities; integrated lake and watershed model to create 60 million litres of storage.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "CII Foundation",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block (year not stated)",
+      "sector": "Environment / air quality (crop residue management)",
+      "location": "Sant Kabir Nagar, Uttar Pradesh, India",
+      "description": "Mitigates stubble burning through in-situ crop residue management; business models for biomass value chain (straw banks, green fertilizers).",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Central Himalayan Rural Action Group",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block (year not stated)",
+      "sector": "Environment / water security (spring-shed management)",
+      "location": "Almora, Uttarakhand, India",
+      "description": "Spring-shed development and management, reviving natural springs and rainwater harvesting structures in Almora.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Efficient Ecosystem Protection Association",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, listed in both latest and earlier project blocks (two cycles; years not stated)",
+      "sector": "Environment / urban biodiversity",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "Setting up a biodiversity park in Bengaluru with 25,000 native plants, water recharge structures, bird habitats and waste-management awareness.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Gram Vikas",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block (year not stated)",
+      "sector": "Water security / watershed",
+      "location": "Mayurbhanj, Odisha, India",
+      "description": "Building water-secure villages: plantation and watershed model on 40 acres covering 53 villages.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "website": "http://grow-trees.com",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block; earlier success story (Singhbhum, Jharkhand) also on CSR pages",
+      "sector": "Environment / reforestation",
+      "location": "Uttarkashi, Uttarakhand; earlier Singhbhum, Jharkhand, India",
+      "description": "Restoring degraded high-altitude forests in Uttarkashi (80,000+ native saplings); earlier planted 127,000 trees in Singhbhum to increase forest cover and tribal livelihoods.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "International Centre for Clean Water",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest project block (year not stated)",
+      "sector": "Safe drinking water / water tech",
+      "location": "Bankura, West Bengal, India",
+      "description": "Five water kiosks with emerging tech in 5 villages of Bankura for iron/arsenic/fluoride-free water for 3,500 villagers; recharge structures and IoT monitoring.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Prarambha",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest and earlier project blocks (two cycles; years not stated)",
+      "sector": "Agriculture / regenerative farming, water efficiency",
+      "location": "Raichur, Karnataka, India",
+      "description": "Farmer Field Schools for 1,500 farmers in Non-Pesticide Management and field irrigation channels; earlier cycle transitioned 1,500 acres to better farming/irrigation.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Seven Sisters Development Assistance",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, latest and earlier project blocks (two cycles; years not stated)",
+      "sector": "Agroforestry / climate resilience / women farmers",
+      "location": "Karbi Anglong and Morigaon, Assam, India",
+      "description": "Agroforestry on degraded lands (40,000+ saplings), water harvesting; trains women farmers in community-based regenerative agriculture.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "S M Sehgal Foundation",
+      "website": "https://www.smsfoundation.org/",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR, multiple cycles: FY23 page (about-nvidia/csr-india), earlier and latest blocks on en-in/csr-india",
+      "sector": "Water conservation / agriculture",
+      "location": "Kolar, Karnataka, India",
+      "description": "Water tank rejuvenation, farm ponds and water harvesting structures (up to 160 million litres) and drinking-water kiosks in Kolar; 8 tanks rejuvenated creating ~220 million litres.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Sustainable Environment and Ecological Development Society (SEEDS)",
+      "website": "https://www.seedsindia.org/",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR: FY23 (2022 blog) and later cycles on en-in/csr-india",
+      "sector": "Climate resilience / mangrove restoration / disaster response",
+      "location": "Sundarbans, West Bengal, India",
+      "description": "Mangrove restoration and nature-based coastal protection in the Sundarbans; trains communities in disaster response (1,125 members in FY23 project).",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Udyogini",
+      "website": "https://udyogini.org/",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR: FY23 (2022 blog) and multiple later cycles",
+      "sector": "Women's economic empowerment / conservation of medicinal & aromatic plants",
+      "location": "Chamoli and other Himalayan villages, Uttarakhand, India",
+      "description": "Restores fallow land and trains villagers, especially women, in sustainable cultivation, harvest and monitoring of endangered medicinal and aromatic plants; micro-nurseries for livelihoods.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Naandi Foundation",
+      "website": "https://www.naandi.org/",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR: multi-year (FY22 report era, FY23 2022 blog, earlier block on en-in/csr-india); also FY23 Foundation top-20 recipient",
+      "sector": "Agriculture / tribal livelihoods (regenerative coffee and pepper)",
+      "location": "Araku valley, Andhra Pradesh, India",
+      "description": "Farmer Field Schools training 3,000 tribal farmers in organic regenerative coffee and pepper cultivation across 115 villages.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Energy Harvest Charitable Trust",
+      "website": "https://energyharvesttrust.com/",
+      "profile_url": "https://www.nvidia.com/en-in/about-nvidia/csr-india/",
+      "cohort_or_year": "India CSR FY22-FY23 (two years); FY22 Foundation top-20 recipient",
+      "sector": "Environment / air pollution (paddy straw, biomass)",
+      "location": "Rajpura, Punjab, India",
+      "description": "Prevents open-field biomass burning on 300 acres; fire-detection model; farmer-to-biofuel-buyer platform; village-level entrepreneurship in paddy straw value chain.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Foundation for Ecological Security",
+      "website": "https://fes.org.in/",
+      "profile_url": "https://www.nvidia.com/en-in/about-nvidia/csr-india/",
+      "cohort_or_year": "India CSR FY22-FY23; Foundation top-20 recipient FY22 and FY23",
+      "sector": "Forest restoration / natural farming / tribal livelihoods",
+      "location": "Koraput, Odisha, India",
+      "description": "Restores and conserves degraded forests and promotes natural farming on ~500 acres covering 50 villages / 2,500 tribal households; irrigation and water-harvesting structures.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Saahas",
+      "profile_url": "https://www.nvidia.com/en-in/csr-india/",
+      "cohort_or_year": "India CSR earlier success story (year not stated); FY21 Foundation top-20 recipient",
+      "sector": "Solid waste management",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "Solid-waste management project benefiting 5,200 low-income households in Bengaluru; prevented 60 tons dry waste and 140 tons wet waste from landfill.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "yes"
+    },
+    {
+      "name": "Navkshitij",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among NVIDIA's top 20 organizations receiving support in FY20 (funding range $20,000 to >$2M). No description given by the funder.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "not stated"
+    },
+    {
+      "name": "Ashray Akruti",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among NVIDIA's top 20 organizations receiving support in FY20 (funding range $20,000 to >$2M). No description given by the funder.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "not stated"
+    },
+    {
+      "name": "Sukrupa",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among NVIDIA's top 20 organizations receiving support in FY20 (funding range $20,000 to >$2M). No description given by the funder.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "not stated"
+    },
+    {
+      "name": "The Society for Door Step Schools",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among NVIDIA's top 20 organizations receiving support in FY20 (funding range $20,000 to >$2M). No description given by the funder.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "not stated"
+    },
+    {
+      "name": "U&I Trust",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among NVIDIA's top 20 organizations receiving support in FY20 (funding range $20,000 to >$2M). No description given by the funder.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "not stated"
+    },
+    {
+      "name": "Abode Services",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "American Cancer Society",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Orphan Outreach",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "PTA California",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "China Women's Development Fund",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Huaiji Zhennan Primary School",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Law Foundation of Silicon Valley",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "LifeMoves",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Movember Foundation",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "National Merit Scholarship",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Technovation",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "YWCA Silicon Valley",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Doctors Without Borders USA",
+      "profile_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY20 Top 20 organizations receiving support (NVIDIA 2020 CSR report)",
+      "description": "Listed among top 20 organizations receiving NVIDIA support in FY20; no further detail.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Asha for Education",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20 (funding $145K to >$2M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "PM CARES Fund",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Indian government relief fund listed in FY21 top 20 (COVID response).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "yes",
+      "location": "India"
+    },
+    {
+      "name": "Alameda County Community Food Bank",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Central Texas Food Bank",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Child Welfare League Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Entertainment Industry Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Feeding America",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Food Bank of Central & Eastern North Carolina",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Meals on Wheels America",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "SF-Marin Food Bank",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Silicon Valley Community Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Telluride Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "UN Foundation / World Health Organization",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "World Food Program USA",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Wuhan University",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2021/",
+      "cohort_or_year": "FY21 Top 20 organizations receiving support",
+      "description": "Listed in FY21 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Give Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20 (funding $105K to >$2M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Goonj",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Sewa International",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "United Way Bengaluru",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "yes",
+      "location": "Bengaluru, India (per name)"
+    },
+    {
+      "name": "ETH Zurich",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "GiveWell",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Marine Toys for Tots Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Mercy Corps",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Mozilla Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Northeastern University",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Rice University",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "University of Texas at Austin",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Valley Humane Society",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "FY22 Top 20 organizations receiving support",
+      "description": "Listed in FY22 Foundation annual report top 20.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "American National Red Cross",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Chapman University",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Common Impact",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M). Also named on FY24 Skills for Impact page as NVIDIA's skills-based volunteering partner ('Nonprofit Common Impact').",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "GlobalGiving Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "HIAS",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "International Medical Corps",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "International Rescue Committee",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Kalamazoo College Fund",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Nova Ukraine",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Save the Children Federation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Ukrainian American Coordinating Council",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "UNICEF USA",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "US Association for UNHCR",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "World Central Kitchen",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "FY23 Top 20 organizations receiving support",
+      "description": "Listed in FY23 Foundation annual report top 20 (funding $165K to >$1M).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Second Harvest of Silicon Valley",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "Top 20 recipient FY20, FY21, FY22, FY23",
+      "description": "Food bank; repeatedly in top-20 lists.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "Silicon Valley, CA, USA"
+    },
+    {
+      "name": "Stanford University",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-2022/",
+      "cohort_or_year": "Top 20 recipient FY20, FY21, FY22",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear",
+      "location": "USA"
+    },
+    {
+      "name": "China Women's Development Foundation",
+      "profile_url": "https://www.nvidia.com/en-us/foundation/archives/reports-23/",
+      "cohort_or_year": "Top 20 recipient FY21, FY22, FY23 (FY20 as 'China Women's Development Fund')",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "no",
+      "location": "China"
+    },
+    {
+      "name": "Iridescent (Technovation)",
+      "profile_url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2018-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "FY18-FY20 education partner (Techsplorer, AI Family Challenge)",
+      "sector": "STEM / AI education",
+      "description": "Global education nonprofit; partner for NVIDIA Techsplorer program and AI Family Challenge.",
+      "funder_says_nonprofit": "yes",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "Ludwig Cancer Research Institute",
+      "profile_url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2018-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "Compute the Cure FY18 ($200,000 research grant)",
+      "sector": "Cancer research",
+      "description": "Compute the Cure research grant for GPU/deep-learning cancer genomics work.",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "unclear"
+    },
+    {
+      "name": "University of Toronto",
+      "profile_url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2018-NVIDIA-CSR-Social-Responsibility.pdf",
+      "cohort_or_year": "Compute the Cure FY18 ($200,000 research grant)",
+      "sector": "Cancer research",
+      "description": "Compute the Cure research grant (GPUs and deep learning to explore genetic pathways for cancer treatment).",
+      "funder_says_nonprofit": "not stated",
+      "india_presence": "no",
+      "location": "Canada"
+    }
+  ]
+}

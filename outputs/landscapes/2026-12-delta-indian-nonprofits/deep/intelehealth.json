@@ -1,0 +1,92 @@
+{
+ "name": "Intelehealth",
+ "legal_name_note": "Indian entity: Telehealth Innovations Foundation (Section 8), CIN U74999MH2018NPL317388, incorporated 2018-11-26 (T1, from L2 record; registry pages returned 403 on this pass, so directors not re-verified). Parent: Intelehealth, Inc., US 501(c)(3) (T3).",
+ "website": "https://www.intelehealth.org/",
+ "one_liner": "Open-source telemedicine platform (Android health-worker app + doctor web app on OpenMRS, with the 'Ayu' clinical decision-support assistant) that lets frontline health workers deliver primary care with remote doctors in underserved India, Kyrgyzstan and the Philippines.",
+ "sector": "Health: primary care via telemedicine / digital health (Schedule VII (i))",
+ "hq": "India operations Maharashtra-registered (CIN MH); fully remote organization; CEO listed under USA on team page (T3)",
+ "product": "Intelehealth platform: Android app for frontline health workers/patients, web app for doctors, cloud EHR on OpenMRS, HL7/FHIR APIs, Superset dashboards; channels: provider-to-provider, direct-to-patient video app, helpline. Ayu 2.0 clinical decision support (250+ protocols, AI differential-diagnosis and treatment suggestions, early speech transcription). 55 public GitHub repos, MPL-2.0.",
+ "tech_first": {
+  "status": "Tech-first (core): its own open-source telemedicine platform is the delivery mechanism for all programs",
+  "finding": "Intelehealth builds and maintains its own platform. The GitHub organization github.com/Intelehealth has 55 repositories, mostly MPL-2.0: intelehealth-fhw-mobileapp (Java), intelehealth-doctor-webapp (TypeScript), intelehealth-backend-service, intelehealth-cmp-tsi (Python) and an annotation frontend. Several were pushed on 2026-12-07/08. The team page lists a large in-house tech team: VP Technology Neeraja Reddy Karna, Director of Engineering and System Architect, Chief Health AI Officer, 4 product managers, roughly 20 developers and DevOps staff, QA engineers, and a data architect who is also the Data Protection Officer. The Technology page describes an OpenMRS-based EHR, HL7/FHIR APIs and alignment with ABDM. A 2026-07-29 post reports app upgrades: a web health-worker portal, WebRTC teleconsult, crash-free users up from 68% to 96%, FHIR R4 capture, and added Tamil and Telugu. Program partners (NHM Jharkhand eSanjeevani, MoH Kyrgyzstan TeleMed KG, NGOs) deploy this platform. The DPG-registry recognition named on the homepage could not be confirmed on the DPGA registry in this pass.",
+  "sources": [
+   "https://github.com/Intelehealth",
+   "https://www.intelehealth.org/technology/",
+   "https://www.intelehealth.org/team/",
+   "https://intelehealth.org/all-the-upgrades-for-our-intelehealth-app/",
+   "https://www.mulagofoundation.org/portfolio/intelehealth"
+  ]
+ },
+ "tested": {
+  "status": "Pass",
+  "finding": "The platform runs in live government and NGO deployments at large scale, though most reach figures are self-reported. Homepage (T3, 2026): 12.66M+ teleconsultations enabled, 18,625 health workers and 10,404 doctors supported. About page (T3): growth from 127,000 people served in 2021-22 to 8.7M consultations across 3 countries in the most recent year. These two figures use different bases and are not reconciled. Mulago Foundation (T2, funder since 2019) independently says it works in 3 Indian states that are moving to government ownership, is active in about one fifth of all health facilities in Kyrgyzstan, and is a technical collaborator to WHO SEARO. Named deployments (T3 impact page): eSanjeevani with NHM Jharkhand; Hand in Hand India (Bihar, Tamil Nadu, Jharkhand); CSK Odisha tribal villages (50,000+ people, 44+ villages); Morbi district, Gujarat; Nashik, Maharashtra; SVHM Uttarakhand; national helplines including USAID-backed NISHTHA Swasthya Sampark; TeleMed KG with MoH Kyrgyzstan and UNICEF; and the Philippines. Evaluations published on its site include a Client Health Outcome evaluation (2025-03), Odisha eSanjeevani client acceptability and facility-readiness studies (2025-05), and a Jharkhand eSanjeevani impact report (2022). The Ayu 2.0 Nashik study reports a 12% gain in diagnostic accuracy and the correct diagnosis in the top-5 differentials 93% of the time, but gives no published methodology or sample size. No independent (third-party-authored) evaluation was found in this pass.",
+  "sources": [
+   "https://www.intelehealth.org/",
+   "https://www.intelehealth.org/about-us/",
+   "https://www.intelehealth.org/impact/",
+   "https://www.mulagofoundation.org/portfolio/intelehealth",
+   "https://intelehealth.org/wp-content/uploads/2025/07/Report_Client-Health-Outcome_NAS-Eval_V1_28-03-2025.pdf",
+   "https://intelehealth.org/ayu-2-0-ai-for-clinical-care-assistance/"
+  ]
+ },
+ "responsible_ai": {
+  "status": "Pass",
+  "finding": "It uses AI: Ayu 2.0 suggests differential diagnoses and treatments, it has a Chief Health AI Officer and AI medical consultants, and it is working on speech transcription. A 2026-10-21 post, 'When 97% accurate AI is too risky to deploy', sets out its SHIFT-AI framework (Scope, Human cadre, Intelligence autonomy L0-L5 with an oversight loop, Fallback, Trust/evidence tier). The post says Intelehealth uses SHIFT-AI as its AI procurement policy: no tool enters clinical use until a committee approves a completed canvas, and the policy is reviewed quarterly. Monitoring includes daily random sampling and an in-app flag for doctors to report problems. Design is human-in-the-loop: the remote doctor makes the clinical decision. The platform is open source (MPL-2.0). It has a designated Data Protection Officer. Its privacy policy covers explicit consent for sensitive data, consent withdrawal and anonymization, but dates from 2021 and does not mention AI or India's DPDP Act. It names no bias-evaluation method, and the Ayu validation methodology is not published. All of this evidence is self-published (T3).",
+  "sources": [
+   "https://intelehealth.org/when-97-accurate-ai-is-too-risky-to-deploy-understanding-shift-ai/",
+   "https://intelehealth.org/ayu-2-0-ai-for-clinical-care-assistance/",
+   "https://www.intelehealth.org/privacy-policy/",
+   "https://www.intelehealth.org/team/",
+   "https://github.com/Intelehealth"
+  ]
+ },
+ "L3_rating": "Strong",
+ "L3_reason": "Tech-first (core): it builds its own open-source platform, with 55 MPL-2.0 repos active in Dec 2026 and a 30+ person tech and product team. Tested Pass: millions of teleconsultations, government deployments in Jharkhand and Kyrgyzstan, and a T2 funder confirming 3 Indian states and about 20% of Kyrgyz facilities. Responsible AI Pass: the published SHIFT-AI governance policy, human-in-the-loop design and openness. Caveat: the reach and AI evidence is mostly self-reported (T3).",
+ "founders": [
+  {
+   "name": "Dr. Neha Verma",
+   "role": "CEO and Co-Founder",
+   "linkedin": "https://www.linkedin.com/in/neha-verma-2b71b448/",
+   "background": "Co-founder from the Johns Hopkins student proof of concept (West Bengal rural health kiosk). Mulago Foundation lists her as a Mulago Fellow. Her own note on the About page says her work was shaped by seeing rural women's limited access to health care and by personal experience of abuse. Her education and prior roles were not verified in this pass because the web-search budget was exhausted. Check the LinkedIn profile.",
+   "full_time": "Yes",
+   "full_time_evidence": "Listed as CEO & Co-founder at the top of the leadership team and under the USA section of the team page, and named CEO and Co-Founder on the About page (T3). Mulago names her as its Fellow for Intelehealth (T2).",
+   "sources": ["https://www.intelehealth.org/team/", "https://www.intelehealth.org/about-us/", "https://www.mulagofoundation.org/portfolio/intelehealth"]
+  },
+  {
+   "name": "Dr. Soumyadipta Acharya",
+   "role": "Co-Founder; Board President",
+   "linkedin": "",
+   "background": "Graduate Program Director, Johns Hopkins Center for Bioengineering Innovation and Design (CBID), and Assistant Research Professor of Biomedical Engineering at JHU. Develops maternal and neonatal health technologies for low-resource settings, several funded by USAID.",
+   "full_time": "No",
+   "full_time_evidence": "Holds a full faculty role at Johns Hopkins; his Intelehealth role is board-level (board page bio).",
+   "sources": ["https://www.intelehealth.org/board/"]
+  },
+  {
+   "name": "Amal Afroz Alam",
+   "role": "Co-Founder; now Advisor (Product Strategy and Digital Health Innovation)",
+   "linkedin": "",
+   "background": "MS Biomedical Engineering, Johns Hopkins; BE Biomedical Engineering, City College of New York. Now Senior Product Manager, Platform at Cedar (US health fintech); previously in product leadership at Klaviyo and Ordergroove.",
+   "full_time": "No",
+   "full_time_evidence": "His board-page bio gives his current full-time job as Senior PM at Cedar; he is on Intelehealth's Advisory Board.",
+   "sources": ["https://www.intelehealth.org/board/"]
+  }
+ ],
+ "contact": "contact@intelehealth.org (also support@intelehealth.org); https://www.intelehealth.org/contact-us/",
+ "funding_backers": "Mulago Foundation: $2.35M total since 2019, plus a Mulago Fellowship (T2). FastForward accelerated the incorporation of Intelehealth, Inc. (T3). Schmidt Futures supports the technology (T3 homepage). The/Nudge Institute invested (T3 testimonial; not confirmed on The/Nudge's own homepage). A Grand Challenges grant funded the Syria NCD pilot. USAID backed the NISHTHA Swasthya Sampark helpline. Early innovation grants funded the MVP (T3 about page). It takes CSR donations through its India entity.",
+ "team_size": "About 95 people are listed on the team page (2026-12), including 30+ in technology, product, QA and data (T3).",
+ "reach_metrics": "12.66M+ teleconsultations, 18,625 health workers and 10,404 doctors supported (homepage, T3). 8.7M consultations across 3 countries in the latest year (about page, T3). 3 Indian states and about 20% of Kyrgyz health facilities (Mulago, T2).",
+ "recent_activity": "GitHub repos pushed on 2026-12-07/08 (intelehealth-fhw-mobileapp, doctor-webapp, backend-service). SHIFT-AI post on 2026-10-21, presented at a UNGA81 side-event. eSanjeevani policy brief uploaded 2026-09. Ayu 2.0 and app-upgrade posts on 2026-07-29/30.",
+ "red_flags": [
+  "The two self-reported reach figures conflict (12.66M+ teleconsultations on the homepage vs 8.7M consultations in the latest year on the About page). Reach is not independently audited beyond Mulago's qualitative description.",
+  "Its structure spans two countries: the US 501(c)(3) Intelehealth, Inc. is the original entity, and the CEO is listed under the USA. The Delta should confirm that the Indian Section 8 entity (incorporated 2018) is the applicant and check its directors. Tofler and Zauba returned 403 on this pass.",
+  "The privacy policy dates from 2021 and does not cover AI use or DPDP Act compliance. The Ayu 2.0 accuracy claims have no published methodology.",
+  "It is a mature organization (US work since about 2016, Mulago-funded since 2019, about 95 staff), so it may be beyond incubator stage."
+ ],
+ "insights": [
+  "The SHIFT-AI post (2026-10-21) names the^delta among the contributors and partners for the framework, so a relationship with The Delta may already exist. Check internally before cold outreach.",
+  "Intelehealth is now positioning itself as an AI-governance thought leader (SHIFT-AI, UNGA81 side-event, Chief Health AI Officer, AI medical consultants). An offer of responsible-AI evaluation support or evidence-building for Ayu 2.0 would likely land well.",
+  "Its India strategy is to hand programs to government (eSanjeevani/NHM Jharkhand, and Mulago notes 3 states moving to government ownership), with a policy brief on improving eSanjeevani. Support with government scale-up and CSR fundraising for the Section 8 entity is the clearest value-add."
+ ],
+ "research_notes": "The web-search budget for this run was exhausted, so independent coverage is thinner than the methodology target: only 1 T2 media or funder source (Mulago) plus GitHub. Neha Verma's education and prior roles, LinkedIn URLs for the other co-founders, DPG registry status, and The/Nudge's investment are unverified. Re-run the searches to close these gaps.",
+ "assessed_on": "2026-12-07"
+}

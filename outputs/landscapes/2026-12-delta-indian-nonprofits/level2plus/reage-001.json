@@ -1,0 +1,31 @@
+{"results": [
+ {"name": "Intelehealth",
+  "not_incubator": "Pass",
+  "incubator_note": "Intelehealth builds and runs an open-source telemedicine platform: a digital assistant with 80+ care protocols, plus training, implementation support and M&E for governments, NGOs and hospitals. Its site does not describe incubating, accelerating or investing in other ventures. The only investment it mentions runs the other way: The/Nudge invested in Intelehealth (T3).",
+  "schedule_vii": "Pass",
+  "schedule_items": "(i) promoting health care, including preventive health care (primary care through telemedicine for hard-to-reach and underserved communities)",
+  "schedule_note": "Its core program delivers primary healthcare to hard-to-reach populations through frontline health workers and remote doctors. The site reports 12.66M+ teleconsultations, 18,625 health workers and 10,404 doctors supported (T3, self-reported). This falls directly under item (i), health care.",
+  "outcome": "Advance",
+  "reason": "Not an incubator: it delivers its own telemedicine platform and implementation support. Its core program is primary health care for underserved communities, which is Schedule VII item (i). L2.age passed separately: Indian Section 8 entity Telehealth Innovations Foundation, CIN U74999MH2018NPL317388, incorporated 2018-11-26 (T1).",
+  "other_checks": "L2.age: Pass (registered 2018-11-26, T1 MCA aggregators; the 2014 Johns Hopkins student project and the US 501(c)(3) parent do not count). Program evidence for this check is T3 (own site). A T2 confirmation of the program would strengthen the record at L3.",
+  "sources": [
+   "https://www.intelehealth.org/ (T3)",
+   "https://www.zaubacorp.com/company/TELEHEALTH-INNOVATIONS-FOUNDATION/U74999MH2018NPL317388 (T1)",
+   "https://www.tofler.in/telehealth-innovations-foundation/company/U74999MH2018NPL317388 (T1)"
+  ]},
+ {"name": "ISEG Foundation",
+  "not_incubator": "Pass",
+  "incubator_note": "No source describes ISEG as incubating, accelerating or investing in ventures. Its Gates grant (T1) funds livelihood creation for marginalised communities. The Convergence Foundation (T2) describes it as supporting NITI Aayog and state governments on inclusive growth, employment, livelihood and skilling strategies.",
+  "schedule_vii": "Pass (flagged: secondary area)",
+  "schedule_items": "(ii) livelihood enhancement projects and employment-enhancing skilling; (iii) reducing inequalities faced by socially and economically backward (marginalised) groups",
+  "schedule_note": "Calibrated reading, applied by who benefits and how. Gates grant INV-088026 (USD 4,908,432, July 2025, T1) has the purpose 'To create sustainable and inclusive livelihoods targeted towards marginalized communities across sectors including agriculture, health, manufacturing, and services.' The end beneficiaries are marginalised communities, and the mechanism is livelihood creation, which gives a plausible, direct link to (ii) and (iii). Flag: ISEG works through government strategy and planning support (NITI Aayog, state capitals, a Karnataka Statement of Intent on the Bengaluru Metropolitan Region Economic Master Plan) rather than running direct livelihood programs on the ground. Part of its work (economic master plans, the net-zero transition) leans toward (x) rural or regional development, (iv) environment or think-tank work. Under the old strict 'think-tank only' reading this could fail. Under the calibrated rule a borderline case passes with a flag. It has no website.",
+  "outcome": "Advance",
+  "reason": "Not an incubator. Its funded mandate (T1 Gates grant) is inclusive livelihoods for marginalised communities, which is Schedule VII (ii) and (iii) under the calibrated reading. It passes with a flag because it delivers through government policy and planning support, with no direct program or website found. Confirm the actual program delivery in L3 or deep assessment.",
+  "other_checks": "L2.age: Pass (CIN U88900DL2023NPL416391, incorporated 2023-06-30, T1). No fresh web search was possible in this pass because the session's search budget was used up. The verdict rests on evidence already gathered (a T1 Gates record, a T2 newsletter).",
+  "sources": [
+   "https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026 (T1)",
+   "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals (T2)",
+   "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391 (T1 aggregator)",
+   "https://www.namtech.ac/?p=4574 (T4)"
+  ]}
+]}

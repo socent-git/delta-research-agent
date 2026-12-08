@@ -1,0 +1,104 @@
+{
+  "batch": "reage-006",
+  "checked_on": "2026-12-07",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity must be on or after 2016-01-01 (criteria/delta-incubator-indian-nonprofits-2026.yaml)",
+  "notes": "The web search budget ran out before the FMCH check was finished. FMCH's exact registration date is not confirmed from a registry.",
+  "results": [
+    {
+      "name": "Simple Education Foundation (SEF)",
+      "website": "https://www.simpleeducationfoundation.org/",
+      "entity_name": "Simple Education Foundation",
+      "entity_type": "Public charitable trust (Delhi)",
+      "registration_date": "2013-12-16",
+      "L2": "Fail",
+      "tier": "T1",
+      "evidence": "SEF's own Supplementary Deed of Trust (01.08.2022), linked from its Financials page as 'SEF TRUST DEED', says the Principal Deed was registered as Trust Deed No. 1573, Book No. 4, Vol. 13314, pp. 176-189, on 16.12.2013 before the Sub-Registrar, New Delhi. Give.do independently lists registration number 1573, PAN AANTS6089G and 'Since 2013'. The current 12A/80G orders (Form 10AD, 05/03/2026) are re-registrations and do not change the date.",
+      "source": "https://www.simpleeducationfoundation.org/financials ; https://drive.google.com/file/d/1ovR3MFUO_0KgsBnHE_j2XCGHfJ5yb2Ow ; https://give.do/discover/M83/simple-education-foundation/",
+      "earlier_operations_note": "Started in 2013 with one community learning centre in Delhi. Registration and start of operations are both in 2013."
+    },
+    {
+      "name": "VigyanShaala",
+      "website": "https://vigyanshaala.com/",
+      "entity_name": "VigyanShaala International (charitable trust, Delhi)",
+      "entity_type": "Trust",
+      "registration_date": "2019 (exact day not found)",
+      "L2": "Pass",
+      "tier": "T3 + T4 corroboration",
+      "evidence": "The organisation's site says: '2019 A registered trust ... Darshana and Vijay ... formally registered VigyanShaala International as a charitable trust in Delhi.' Give.do lists it as a trust, registration no. 491/Book No. 4/Vol. no 2110, PAN AADTV0336R, 'Since 2019 ... formal establishment in 2019'. The 12A/80G numbers (AADTV0336R25DL01/02) are 2025-series re-registrations. No older Indian host entity was found.",
+      "source": "https://vigyanshaala.com/ ; https://give.do/discover/1AEP/vigyanshaala-international/",
+      "earlier_operations_note": "Before registration it was an informal volunteer group running hands-on science workshops (undated, before 2019). Under the rule, these volunteer phases do not count."
+    },
+    {
+      "name": "Antarang Foundation",
+      "website": "https://antarangfoundation.org/",
+      "entity_name": "Antarang Foundation",
+      "entity_type": "Public trust under the Bombay Public Trusts Act, 1950 (Reg. No. E-29807, Mumbai)",
+      "registration_date": "Before FY 2013-14 ended (exact day not found; founded 2012-2013)",
+      "L2": "Fail",
+      "tier": "T3 (statutory trust accounts) + T4",
+      "evidence": "Antarang's Annual Report 2014-15 contains the trust's statutory accounts (Schedules VIII and IX under the Bombay Public Trusts Act) headed 'Registration No. E-29807', with comparative figures for FY 2013-14 and FY 2014-15. So the trust was registered and filing accounts by FY 2013-14. HelpYourNGO lists it as 'Registered Under: The Bombay Public Trust Act, 1950'. Give.do lists trust reg. E-29807, 'Since 2013'. The founder bio in the same report says Priya Agrawal 'founded Antarang in 2013'.",
+      "source": "https://antarangfoundation.org/wp-content/uploads/2026/01/Antarang-Annual-Report-2014-15.pdf ; https://antarangfoundation.org/reports-and-financials/ ; https://www.helpyourngo.com/ngo/3459/livelihood/antarang-foundation ; https://discover.give.do/17IR/antarang-foundation/",
+      "earlier_operations_note": "Some profiles (Mount Holyoke, Ashoka) date the founding to 2012. Either way, it is well before 2016."
+    },
+    {
+      "name": "Avanti Fellows",
+      "website": "https://www.avantifellows.org/",
+      "entity_name": "Avanti Fellows (Trust registered under the Registration Act, 1908, New Delhi)",
+      "entity_type": "Trust",
+      "registration_date": "By FY 2011-12 at the latest (exact deed date not found)",
+      "L2": "Fail",
+      "tier": "T3 (audited financials) + T4",
+      "evidence": "Audited financial statements for the year ended 31 March 2015 (Sunil Goel & Associates, dated 30 Sep 2015, on avantifellows.org) are addressed to the trustees of 'Avanti Fellows (A Trust Registered under Registrations Act, 1908)' and include comparative figures for 31.03.2014. Give.do lists trust reg. no. 6238 and an 80G approval reference 'DIT(E)2011-12/A-3009/513', which means 80G was granted in FY 2011-12. The FCRA renewal of reg. 231661538 dated 19-07-2024 is also on the site. Avanti Learning Centres Pvt Ltd (2012, PTC) is a for-profit namesake and was not used.",
+      "source": "https://cdn.prod.website-files.com/6863aabbf1c33a11e813dc06/68d26c884a871c75a8351c94_Audited%2BFinancials%2B-%2B2014%2Bto%2B2015.pdf ; https://give.do/discover/17GA/avanti-fellows/ ; https://www.avantifellows.org/donate",
+      "earlier_operations_note": "Founded in March 2010 by IIT Bombay alumni (Wikipedia, YourStory 2012)."
+    },
+    {
+      "name": "Educate Girls",
+      "website": "https://www.educategirls.ngo/",
+      "entity_name": "Foundation to Educate Girls Globally",
+      "entity_type": "Section 8 (formerly Section 25) company",
+      "registration_date": "2007-12-05",
+      "L2": "Fail",
+      "tier": "T1",
+      "evidence": "Tofler shows CIN U80900DL2007NPL171093, incorporated 05 December 2007, not-for-profit company, website www.educategirls.ngo. Qorpiq and Paperli give the same CIN and date.",
+      "source": "https://tofler.in/foundation-to-educate-girls-globally/company/U80900DL2007NPL171093 ; https://qorpiq.com/company/foundation-to-educate-girls-globally/U80900DL2007NPL171093 ; https://paperli.ai/company/foundation-to-educate-girls-globally-U80900DL2007NPL171093",
+      "earlier_operations_note": "Educate Girls (UK charity) is a separate foreign entity and does not count."
+    },
+    {
+      "name": "Foundation for Mother and Child Health (FMCH)",
+      "website": "https://www.fmch-india.org/",
+      "entity_name": "Foundation for Mother and Child Health (Mumbai)",
+      "entity_type": "Public trust registered with the Maharashtra Charity Commissioner (Reg. F-31760; PAN AAATF2058H, trust-type PAN)",
+      "registration_date": "Exact date not found in a registry; the Indian entity had a Board of Trustees by 2013 and has operated since 2006",
+      "L2": "Fail",
+      "tier": "T3 + T2/T4 (no registry date)",
+      "evidence": "FMCH India's own About page says trustee Lakhan Jain 'has been associated with FMCH since 2008. In 2013, he joined the Board of Trustees ... as Treasurer and Trustee, he looks after the financials and taxation'. So the Indian trust existed in 2013. Give.do lists registration F-31760, PAN AAATF2058H, FCRA 083781280 and 'Since 2006'. ENN Field Exchange 63 says FMCH was 'founded in 2006' and reports programme data from 2013-2016. This is good indirect evidence but not a registry record with the exact registration date. Re-check against the Charity Commissioner record if the verdict is contested.",
+      "source": "https://fmch-india.org/about-us/ ; https://give.do/discover/TP8/foundation-for-mother-and-child-health/ ; https://ennonline.net/fex/63/motherinfantprogrammeindia",
+      "earlier_operations_note": "The UK sister charity (no. 1117795, incorporated 3 Apr 2006, registered 2 Feb 2007) is a foreign entity and is not counted. The pre-2016 verdict rests on the Indian trust only."
+    },
+    {
+      "name": "i-Saksham Education and Learning Foundation",
+      "website": "https://i-saksham.org/",
+      "entity_name": "I-Saksham Education and Learning Foundation",
+      "entity_type": "Section 8 company",
+      "registration_date": "2015-03-24",
+      "L2": "Fail",
+      "tier": "T1",
+      "evidence": "Tofler shows CIN U74999DL2015NPL278318, incorporated 24 March 2015, not-for-profit company, company email @i-saksham.org. Infyner and Qorpiq give the same CIN and date. The website footer names 'i-Saksham Education and Learning Foundation', registered office in Lajpat Nagar, New Delhi.",
+      "source": "https://www.tofler.in/i-saksham-education-and-learning-foundation/company/U74999DL2015NPL278318 ; https://www.infyner.com/company/isaksham/U74999DL2015NPL278318 ; https://i-saksham.org/",
+      "earlier_operations_note": "Incorporated about 9 months before the 1 Jan 2016 cutoff."
+    },
+    {
+      "name": "Leadership For Equity",
+      "website": "https://www.leadershipforequity.org/",
+      "entity_name": "Leadership for Skilled Education Foundation (brand: Leadership For Equity)",
+      "entity_type": "Section 8 company",
+      "registration_date": "2017-06-13",
+      "L2": "Pass",
+      "tier": "T1",
+      "evidence": "CIN U85300PN2017NPL170952 (Pune), incorporated 13-Jun-2017 (InsiderBiz). Tofler shows the same CIN, incorporated 2017, with company email info@leadershipforequity.org. Give.do's Leadership For Equity profile lists Section 8 and registration U85300PN2017NPL170952, 'Since 2017'. A Delhi namesake, Leading Innovation for Equity Foundation (U85300DL2017NPL318334), was excluded.",
+      "source": "https://www.insiderbiz.in/company/LEADERSHIP-FOR-SKILLED-EDUCATION-FOUNDATION ; https://www.tofler.in/leadership-for-skilled-education-foundation/company/U85300PN2017NPL170952 ; https://give.do/discover/1BEK/leadership-for-equity/",
+      "earlier_operations_note": "Operations began around 2015, when the work was incubated under Pune City Connect (per the earlier screen). The work is now carried out by its own 2017 entity, so the earlier hosted phase does not count. Flag: if the program team treats the Pune City Connect phase as an older legal host, re-check."
+    }
+  ]
+}
