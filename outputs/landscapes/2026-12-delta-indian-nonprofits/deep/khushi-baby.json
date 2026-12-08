@@ -1,0 +1,121 @@
+{
+  "name": "Khushi Baby",
+  "legal_name_note": "Indian entity: Khushi Baby Association, Section 8 company, CIN U85100RJ2016NPL055967, incorporated 2016-09-14, RoC Jaipur, status Active (T1 via Tofler/RegistrationWala search snippets; Tofler page itself returned 403 on this pass). Directors per registry snippets: Mohammed Shahnawaz, Vijendra Banshiwal, Ajay Sharma. FCRA 125690131 (16-09-2023 to 15-09-2028, own site). US partner: Khushi Baby Inc., EIN 46-5767894. Program origin in 2014 (Yale class project) predates the Indian entity; under the L2 rule the 2016 registration date counts.",
+  "website": "https://www.khushibaby.org/",
+  "one_liner": "Builds and runs CHIP (Community Health Integrated Platform), the government-owned digital health census, frontline-worker app and dashboard system used by 75,000-85,000 ASHAs/ANMs in Rajasthan, Maharashtra and Karnataka, plus Health Action Centers embedded in district health departments and AI tools (MAHILA anemia screening, ASHABot/LLM assistants, SanketAI, Sangam AI call centre).",
+  "sector": "Health: maternal, child and community primary health care, digital public health (Schedule VII (i))",
+  "hq": "Registered office Udaipur, Rajasthan; offices in Jaipur, Udaipur, Delhi, Bengaluru (careers listings)",
+  "product": "CHIP: offline-ready mobile apps for ASHA, ANM and Medical Officer on one longitudinal record, digital health census (60M records), dashboards with 800+ indicators, Spark Action tool, 11 state/central portal integrations, automated calls. Frontier innovations: MAHILA (smartphone inner-eyelid anemia ML model, under review at BMC Digital Health), ASHABot LLM chatbot for CHWs (with Microsoft Research, 2025), AI roleplay training for CHWs, SanketAI (plain-language Q&A over data for officials), Sangam AI call centre, geospatial vulnerability maps (TB, heat, malnutrition). Health Action Centers: embedded government units (e.g. Nandurbar, since Oct 2025). Original product: NFC pendant health record (2014).",
+  "tech_first": {
+    "status": "Tech-first (core): its own CHIP platform is the delivery mechanism for all government programs",
+    "finding": "Khushi Baby builds and maintains CHIP in-house: the CHIP page describes the ASHA/ANM/MO app, the dashboard on officials' desks, 60M longitudinal records, 85,000 health workers on one interface and 11 state and central portal integrations (T3). Leadership includes a CTO (Arulsrinivaasan), a Chief Data Scientist, a Product Architect and an R&D lead; a founding CTO (Tanooj Luthra, now at OpenAI) sits on the board (T3 About page). Engineering hiring in 2026: Lead Android Developer (Jaipur, posted May 2026, INR 20-25 lakh, also on FFWD job board), Senior Ruby on Rails full-stack developer, Lead Data Engineer, Senior Embedded IoT Engineer. Yale Institute for Global Health (T2, Aug 2025) describes 100+ full-time staff across public health, policy, engineering and data science, and tech partners Microsoft, Google and OpenAI. Gavi (T2, Sep 2023) describes CHIP as offline-ready apps with AI- and GIS-based dashboards tracking 800+ indicators at about US$0.07 per beneficiary. Peer-reviewed and in-review publications cover the platform, a Google AI data-quality model and ASHABot. No public GitHub organization was found (GitHub search showed only hiring-assignment repos by candidates, e.g. 'KhushiBabyAssignment'); the platform data is owned by government departments, so the code does not appear to be open source.",
+    "sources": [
+      "https://www.khushibaby.org/chip",
+      "https://www.khushibaby.org/about",
+      "https://www.khushibaby.org/publications",
+      "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/",
+      "https://www.gavi.org/vaccineswork/revolutionising-immunisation-through-digital-healthcare-rajasthan-india",
+      "https://jobs.ffwd.org/companies/khushi-baby/jobs/77744559-lead-android-developer",
+      "https://khushibaby.org/lead-android-developer",
+      "https://www.khushibaby.org/jd-for-lead-data-engineer"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Government-scale deployment with independent evaluation. Gavi (T2, 2023-09-05): 70,000 ASHAs used CHIP to track 40M beneficiaries; Khushi Baby is technical support partner to the Government of Rajasthan under a non-financial agreement; the Government of India sanctioned US$13M to scale CHIP in Rajasthan; Gavi INFUSE support since 2017 and US$1M for zero-dose work. Yale IGH (T2, 2025-08-27, updated 2026-02-12): 75,000+ CHWs across 48,000 villages, 50M+ people tracked, 10M+ vulnerable individuals identified, 6,700+ unvaccinated infants targeted and 390,000+ presumptive TB cases identified in Rajasthan, government investment over US$20M, agreements with Karnataka and Maharashtra to 2030. Own site (T3, 2026): 60M records, 85,000 health workers, US$20.5M government co-financing; Nandurbar HAC (since Oct 2025) 10,000+ follow-up calls, CHIP census covering 87.7% of 1.8M residents; 8x improvement in presumptive TB detection with vulnerability-targeted screening. Evaluation: 3ie-funded cluster RCT in Udaipur (Impact Evaluation Report 129, 2020; 3,000+ mothers over two years) found full immunisation up by a factor of 1.66 after adjustment; an earlier 2015-16 cluster RCT found the NFC necklace did not improve DTP3 timeliness (both T2). Government recognition: e-Aarogya Dhamni (Zilla Parishad Nandurbar, Khushi Baby technical partner) won a National e-Governance Award 2026 (Gold, district category) per Deccan Chronicle and Khushi Baby; ICONIQ Impact named it among 18 Child Survival Portfolio grantees (PR Newswire, 2026-06-25). Caveat: the own-site Impact page shows inconsistent figures (62.8K CHWs vs 85,000 on the homepage, and repeated placeholder-looking values such as 62, 602, 62,000).",
+    "sources": [
+      "https://www.gavi.org/vaccineswork/revolutionising-immunisation-through-digital-healthcare-rajasthan-india",
+      "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/",
+      "https://www.3ieimpact.org/sites/default/files/2020-10/IE129-TW10.1078-Khushi-Baby-maternal-child-health-Udaipur-India.pdf",
+      "https://3ieimpact.org/evidence-hub/Evidence-impact-summaries/improving-government-health-services-and-data-collection",
+      "https://deccanchronicle.com/nation/maharashtra-wins-2-gold-awards-at-national-e-governance-awards-1963566",
+      "https://www.prnewswire.com/news-releases/iconiq-impact-announces-child-survival-portfolio-directing-100-million-to-locally-led-organizations-in-sub-saharan-africa-and-south-asia-302810717.html",
+      "https://www.khushibaby.org/chip",
+      "https://www.khushibaby.org/health-action-center",
+      "https://www.khushibaby.org/blank"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "It uses AI substantially: MAHILA anemia ML model (prospective study of 3,021 women; AUC 0.83-0.92 for severe anemia across 6,000+ women, under review at BMC Digital Health), ASHABot LLM chatbot (2025 paper with Microsoft Research) plus a twelve-month deployment study (internal, 2026), AI roleplay training for CHWs (ACM, in publication), SanketAI and Sangam AI call centre. Evidence of responsible practice: the homepage says Sangam AI escalates cases to humans and the site describes testing AI 'with guardrails, real denominators, and a human on every escalation' (human-in-the-loop); AI work is published or submitted for peer review with validation data; the 2021-22 annual report describes beneficiary OTP-based consent in app modules; Nandurbar HAC reports 95%+ family consent to follow-up; platform data is owned by government departments under separate agreements. Gaps: no published AI or ethics principles, no bias or safety evaluation framework, no open-source code found; the website privacy policy is marked 'Draft - pending legal review' with a 'Last updated: July 2027 (draft)' date and explicitly excludes platform health data. Mostly self-published (T3); the ASHABot paper is co-authored with Microsoft Research.",
+    "sources": [
+      "https://www.khushibaby.org/",
+      "https://www.khushibaby.org/publications",
+      "https://www.microsoft.com/en-us/research/?p=1141120",
+      "https://www.khushibaby.org/KhushiBaby_2021_22_Annual_Report.pdf",
+      "https://www.khushibaby.org/donate-1-1",
+      "https://www.khushibaby.org/health-action-center",
+      "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): CHIP is its own platform, built by an in-house tech, data and product team with active 2026 engineering hiring, and it is the delivery mechanism inside state governments. Tested Pass: 70,000-85,000 CHWs and 40-60M people tracked across Rajasthan, Maharashtra and Karnataka; US$13-20M+ government co-financing (T2 Gavi, Yale); a 3ie-funded cluster RCT; and a National e-Governance Award 2026 for the Nandurbar deployment. Responsible AI Partial: human-in-the-loop escalation, peer-reviewed validation and consent mechanisms, but no published AI principles or bias evaluation, and the privacy policy is still a draft. Caveats: the org is a mature (2014 origin, 100-175 staff) scale-stage player; it is a past The/Nudge Incubator portfolio company.",
+  "founders": [
+    {
+      "name": "Dr. Ruchit Nagar",
+      "role": "CEO and Co-founder",
+      "linkedin": "",
+      "background": "Started Khushi Baby as a Yale undergraduate in the Spring 2014 'Appropriate Technology for the Developing World' course; MD and MPH (Yale School of Public Health MPH dissertation 2016). Completed Yale Internal Medicine-Pediatrics residency in 2025; now Yale Pediatric Critical Care (PICU) Fellow. Forbes 30 Under 30 (Health Care), WISH Young Innovator, Yale SPH distinguished young alumnus; data.org profile. Lead author of the Khushi Baby RCTs and the MAHILA paper. Not listed as a director of the Indian entity in registry snippets (likely leads via Khushi Baby Inc.). No LinkedIn URL surfaced in search snippets.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Holds the CEO title (About page 2026; Yale IGH Aug 2025), but both sources say he is concurrently a Yale Pediatric Critical Care Fellow, a full-time clinical training role. He therefore appears to lead part-time or alongside medical training; the COO runs India operations.",
+      "sources": [
+        "https://www.khushibaby.org/about",
+        "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/",
+        "https://data.org/people/ruchit-nagar-md/",
+        "https://khushibaby.org/team-single.html"
+      ]
+    },
+    {
+      "name": "Mohammed Shahnawaz",
+      "role": "COO and Co-founder; director of Khushi Baby Association",
+      "linkedin": "",
+      "background": "10+ years in Indian public health, including UNICEF (intern 2009-10) and work with the National Health Mission; previously at IIHMR University, Jaipur (Dec 2011 to Jul 2016, Fellow and Co-Principal Investigator) per an executive-profile aggregator (T4, not decisive). Director of the Indian Section 8 entity per MCA registry snippets.",
+      "full_time": "Likely",
+      "full_time_evidence": "Listed as COO & Co-founder on the About page (2026) and Yale IGH (2025); the aggregator shows COO since July 2014 with no other current role after IIHMR ended in 2016; he is a director of the Indian entity. No interview statement found.",
+      "sources": [
+        "https://www.khushibaby.org/about",
+        "https://khushibaby.org/team-single3.html",
+        "https://www.affluense.ai/profile/mohammed-shahnawaz-khushi-baby-fc7a78",
+        "https://www.tofler.in/khushi-baby-association/company/U85100RJ2016NPL055967",
+        "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/"
+      ]
+    },
+    {
+      "name": "Tanooj Luthra",
+      "role": "Founding CTO (founding team member, not titled co-founder); now board member",
+      "linkedin": "",
+      "background": "Founding CTO of Khushi Baby; currently Member of Technical Staff at OpenAI (About page board listing).",
+      "full_time": "No",
+      "full_time_evidence": "Board role only; his current full-time job is at OpenAI per the About page.",
+      "sources": [
+        "https://www.khushibaby.org/about",
+        "https://theorg.com/org/khushi-baby/org-chart/tanooj-luthra"
+      ]
+    }
+  ],
+  "contact": "engage@khushibaby.org (general); careers@khushibaby.org; admin@khushibaby.org (policy). Registered address: 123, Kharol Colony, Gali No. 5, Fatehpura, Udaipur, Rajasthan 313001.",
+  "funding_backers": "Over US$8M philanthropic investment to date (Yale IGH, 2025). Government co-financing US$13M (Gavi 2023) rising to US$20M+ (Yale 2025; own site US$20.5M). ICONIQ Impact Child Survival Portfolio grantee (2026-06-25, one of 18 sharing a 3-year US$100M commitment; amount not disclosed). Gavi INFUSE (since 2017; US$1M zero-dose). Patrick J. McGovern Foundation (2021, ML for maternal and child health). Fondation Pierre Fabre, MIT Solve (2019), Grand Challenges, Seed Alliance, LSE 100x Impact Accelerator 2025/26. Site logos (unverified): Skoll, LGT, Google, Gates, Infosys, AWS, WHO, UNICEF, UNFPA. Tech partners Microsoft, Google, OpenAI.",
+  "team_size": "100+ full-time (Yale IGH, Aug 2025); 175-member team (own About page, 2026); 75 (older data.org bio). Figures conflict; 100-175 range.",
+  "reach_metrics": "75,000-85,000 CHWs; 48,000 villages; 40-60M people with longitudinal digital records; 800+ indicators; 3 states (Rajasthan, Maharashtra, Karnataka); US$20M+ government co-financing; Nandurbar census covering 87.7% of 1.8M residents.",
+  "recent_activity": "2026-06-25 ICONIQ Impact Child Survival Portfolio grant announced; July 2026 National e-Governance Award (Gold) for Nandurbar e-Aarogya Dhamni with Khushi Baby as technical partner; May 2026 Lead Android Developer posting; 2026 publications (TB active case-finding, Rajasthan primary care data use); website relaunched in 2026.",
+  "red_flags": [
+    "Not an early-stage organization: program dates from 2014, Indian entity from 2016, 100-175 staff, US$8M+ philanthropy and US$20M+ government co-financing. It passes the L2 age rule only on the Indian registration date, and may be beyond an incubator's sweet spot.",
+    "Already a The/Nudge Incubator portfolio company (cohort 'N/t2' on The Nudge's portfolio page). Check program rules on re-entry before outreach.",
+    "CEO is concurrently a full-time Yale PICU fellow; full-time leadership in India rests with the COO.",
+    "Website data quality issues: the Impact page shows inconsistent and placeholder-looking numbers (62.8K vs 85,000 CHWs; repeated '62', '602', '62,000'); the privacy policy and terms are marked 'Draft - pending legal review' and dated 'July 2027'.",
+    "No open-source code found; platform data is owned by governments, so the tech is not a public DPG in the open-source sense.",
+    "Mixed RCT evidence: the 3ie trial found immunisation gains, but the earlier 2015-16 trial found no effect of the NFC necklace on DTP3 timeliness."
+  ],
+  "insights": [
+    "Khushi Baby is a past The/Nudge Incubator company (N/t2), so The Delta has an existing relationship. Frame outreach around its 'second decade' AI frontier (MAHILA, ASHABot, Sangam AI) rather than core-platform incubation.",
+    "The CEO publicly says the second decade needs people who are 'humble, creative, and resilient' and is pushing LLM/agent tools. The responsible-AI gap (no published AI principles; privacy policy still a draft) is a concrete area where an incubator can add value.",
+    "India operations are run by COO Mohammed Shahnawaz and Chief Partnerships & Strategy Officer Pranav Savanur (Yale MPH '23). For India-based engagement they are likely more reachable than the US-based CEO. Use engage@khushibaby.org."
+  ],
+  "sources_checked": [
+    "https://www.khushibaby.org/ (T3)", "https://www.khushibaby.org/about (T3)", "https://www.khushibaby.org/chip (T3)", "https://www.khushibaby.org/health-action-center (T3)", "https://www.khushibaby.org/blank (T3 impact)", "https://www.khushibaby.org/publications (T3)", "https://www.khushibaby.org/financials (T3)", "https://www.khushibaby.org/donate-1-1 (T3 privacy policy)", "https://www.khushibaby.org/careers (T3)",
+    "https://www.tofler.in/khushi-baby-association/company/U85100RJ2016NPL055967 (T1, via search snippet; page 403)", "https://www.registrationwala.com/company/khushi-baby-association/U85100RJ2016NPL055967 (T4)",
+    "https://www.gavi.org/vaccineswork/revolutionising-immunisation-through-digital-healthcare-rajasthan-india (T2)", "https://medicine.yale.edu/yigh/news-article/khushi-baby-looks-ahead-after-a-decade-of-impact-in-india/ (T2)", "https://www.3ieimpact.org/sites/default/files/2020-10/IE129-TW10.1078-Khushi-Baby-maternal-child-health-Udaipur-India.pdf (T2)", "https://www.prnewswire.com/news-releases/iconiq-impact-announces-child-survival-portfolio-directing-100-million-to-locally-led-organizations-in-sub-saharan-africa-and-south-asia-302810717.html (T2)", "https://deccanchronicle.com/nation/maharashtra-wins-2-gold-awards-at-national-e-governance-awards-1963566 (T2)", "https://metapragati.thenudge.org/portfolio/khushi-baby (T2)", "https://data.org/people/ruchit-nagar-md/ (T2)"
+  ],
+  "not_verified": "LinkedIn URLs for the founders (no profile surfaced in search snippets); the audited FY2024-25 financials PDF (scanned, no text layer) so budget is unknown; PIB press release page (403); Devex article (403); exact ICONIQ grant amount.",
+  "assessed_on": "2026-12-08"
+}

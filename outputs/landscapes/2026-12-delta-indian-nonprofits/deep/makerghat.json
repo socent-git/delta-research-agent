@@ -1,0 +1,114 @@
+{
+  "name": "MakerGhat (legal entity: Jagritresearch Foundation, Section 8 company)",
+  "website": "https://makerghat.org/",
+  "one_liner": "Education non-profit that builds low-cost makerspaces, maker-mindset and entrepreneurial curricula, teacher training and AI-literacy programs with state and district governments, mainly in government schools; it also runs an in-house WhatsApp LLM chatbot, MakerDost, for teacher support and M&E.",
+  "hq": "Powai, Mumbai, Maharashtra (registered office per MCA via Tofler). Programs run in Odisha, Tamil Nadu, Maharashtra, Karnataka, Kerala, Punjab, Andhra Pradesh, Delhi and Rajasthan.",
+  "sector": "Education: STEM/maker education, 21st-century and entrepreneurial skills, teacher training, AI literacy (Schedule VII (ii))",
+  "registry": {
+    "cin": "U73200MH2018NPL318240",
+    "legal_name": "JAGRITRESEARCH FOUNDATION",
+    "incorporated": "2018-12-13",
+    "type": "Not-for-profit (NPL) private company, Section 8; status Active",
+    "directors_per_registry": ["Ujwal Madhusudan Thakar", "Aditya Vishwanath", "Azra Ismail"],
+    "registered_email": "makerghat@gmail.com",
+    "age_check": "PASS: incorporated 13 Dec 2018, which is on or after 1 Jan 2016. The CIN segment 2018 and the NPL type agree with Give.do's 'Since 2018, Section 8' listing and the org's own 'Founded in 2018 in Powai'. Tofler is a T1-type registry mirror and a single registry record meets the standard. Zauba and thecompanycheck were blocked by bot protection.",
+    "sources": ["https://www.tofler.in/makerghat-foundation/company/U73200MH2018NPL318240", "https://discover.give.do/19P1/makerghat/"]
+  },
+  "tech_first": {
+    "status": "Tech-building: an in-house AI/data layer (MakerDost WhatsApp LLM chatbot, mobile M&E app, real-time impact dashboard, and an AI classroom-audio analytics system in development) sits alongside a delivery model that is mainly physical (makerspaces, kits, curriculum, teacher training). Tech is not the core delivery mechanism.",
+    "finding": "The org builds and maintains these tools itself. (1) MakerDost: an LLM-based WhatsApp chatbot for teachers and youth that serves activities, skill evaluations and customised lesson plans, captures classroom observations and teacher feedback in vernacular languages, and feeds the public 'real-time' dashboard at makerghat.org/evidence/dashboard. The site calls it an 'in-house AI Platform'. It won MIT Solve's 2024 Global Learning Challenge with the GM Prize (T2), and the 2025-26 annual report calls it 'MIT Solve award-winning'. (2) A current AI/ML intern posting, 'Voice Analytics for Education', describes an AI classroom-audio system that integrates with the 'existing MakerGhat mobile app'. It would do Indic speech-to-text (Whisper/Indic ASR), measure teacher vs student talk-time, and feed a dashboard, with backend work in FastAPI, PostgreSQL/Mongo and React. (3) Assessment tools: Storyscope (story-led baseline) and the Skill-Lens Rubric. The tech is thin on staff. The 15-person team page has no CTO or engineers; the nearest roles are a 'Sr. Technical Program Manager' and an 'MnE Lead'. Credits for the website, dashboard, MakerDost app and chatbot go to volunteers and interns (e.g. 'Zihan Liang: dashboard, MakerDost App'; 'Rayvant: Chatbot, internal dashboard for MnE'). The 2025-26 annual report also says field observation was moved onto 'streamlined Google Forms'. No public GitHub repository was found; the GitHub MCP connection failed, so this rests on web search only.",
+    "sources": [
+      "https://makerghat.org/ (JS bundle main.b9ca5219.js: 'Implement MakerDost (in-house AI Platform) for educators'; 'Our AI platform: MakerDost'; AI/ML Intern posting; team and contributor lists)",
+      "https://makerghat.org/evidence/dashboard",
+      "https://makerghat.org/get-involved/careers",
+      "https://solve.mit.edu/solutions/89808",
+      "https://makerghat-pdfs.s3.ap-south-1.amazonaws.com/aea0d898-ca72-4160-90d5-eb67ba504eaa.pdf"
+    ]
+  },
+  "tested": {
+    "status": "Pass for the program at scale (self-reported, with government deployments). Partial for the tech itself: MakerDost reach figures conflict.",
+    "finding": "The 2025-26 annual report (T3) gives cumulative reach since 2018 as 1.59M+ young makers, 24,800+ teachers trained, 9 states, 25+ makerspaces and 2,000+ schools. The website headline says 1.4M+ youth and 20,000+ teachers. Dashboard data in the site code gives yearly student reach: 2022 ≈ 258k, 2023 ≈ 623k, 2024 ≈ 1.40M, 2025 ≈ 1.405M. Government deployments: the 2025-26 Odisha district STEM program with district administrations and education departments covered 791 schools in 6 districts. The Punjab State Education Board ran it in Adarsh schools (900 students). It covered 600+ Atal Tinkering Labs, and MakerGhat developed Atal Innovation Mission's ATL Tinkering Curriculum (orissadiary). The Andhra Pradesh EMDP entrepreneurship program reached 35,000+ students (devdiscourse). There are 12 makerspaces and AI & Robotics MakerLabs in Nashik with the district CEO, and AI Samarth (with Central Square Foundation and IIT Madras's Wadhwani School of Data Science and AI) has run in 7 districts of Maharashtra and Odisha since July 2025. Evaluation: in-house baseline/endline and qualitative studies (6,000 students assessed in Balasore; a Jajpur study; Namma School: 1,500+ students in 50 schools, '63% academic improvement'). No independent third-party evaluation was found. The figures conflict and are self-reported: MIT Solve c.2022 gave ~50,000 youth in 400 schools, and Ashoka/Stanford bios give 1.8M youth or 6,000+ schools. For MakerDost alone, an earlier Solve snippet says 100 teachers reaching 5,000 students, while the 2024 GLC page (last updated Jul 2026) says '25,000 teachers have been onboarded'.",
+    "sources": [
+      "https://makerghat-pdfs.s3.ap-south-1.amazonaws.com/aea0d898-ca72-4160-90d5-eb67ba504eaa.pdf",
+      "https://makerghat.org/evidence/dashboard",
+      "https://makerghat.org/evidence/reports",
+      "https://solve.mit.edu/solutions/89808",
+      "https://solve.mit.edu/solutions/74338",
+      "https://orissadiary.com/atal-innovation-mission-launches-three-innovative-resources-to-empower-indias-young-minds/",
+      "https://www.devdiscourse.com/article/business/2430006-students-grassroot-innovations-and-social-projects-steal-the-show-at-the-ap-entrepreneurial-mindset-development-program-ex",
+      "https://www.newindianexpress.com/amp/story/good-news/2022/oct/16/odisha-vijeta-helps-students-of-bargarh-schools-focus-on-their-talents-2508733.html"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "The org uses AI: MakerDost is an LLM chatbot, and the classroom-audio speech-to-text system is in development. Evidence of responsible use is indirect. (a) Its AI Samarth program teaches 'safe, ethical' AI use and 'ethical use, risk awareness and responsible decision-making' to teachers and students (2025-26 AR). (b) The Shikshagraha collective it anchors 'emphasises responsible technology, open knowledge sharing'. (c) The AI-intern spec requires 'data privacy & role-based access'. (d) It publishes curricula and an 'open source framework' openly. No published AI or ethics principles, AI-specific privacy or consent policy, or bias or safety evaluation was found. This matters because the planned system records classroom audio of minors. MIT Solve's MakerDost page has no privacy statement. The co-founder Azra Ismail's academic work is on responsible AI chatbots for Indian women's health (Emory). That is relevant expertise but not an org policy.",
+    "sources": [
+      "https://makerghat-pdfs.s3.ap-south-1.amazonaws.com/aea0d898-ca72-4160-90d5-eb67ba504eaa.pdf",
+      "https://makerghat.org/programs/shikshagraha",
+      "https://makerghat.org/get-involved/careers",
+      "https://solve.mit.edu/solutions/89808",
+      "https://news.emory.edu/stories/2025/03/er_ai_chatbots_12-03-2025/story.html"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "There is real in-house tech (the MakerDost LLM WhatsApp chatbot, a mobile M&E app, a public dashboard, and AI audio analytics in development), so the org rates Tech-building. The core delivery, though, is physical makerspaces and teacher training, and the tech is built largely by volunteers and interns with no CTO. The program is tested at large, government-partnered scale (1.4-1.6M youth claimed, 9 states, 791 Odisha schools, AIM ATL curriculum), but the tech's own reach is conflicting (100 vs 25,000 teachers) and all figures are self-reported. Responsible-AI evidence is only partial (AI-ethics teaching, a privacy requirement in a job spec; no published AI policy) even though it plans audio capture of children. This is not Strong because the tech is not core and its tested reach is unverified.",
+  "founders": [
+    {
+      "name": "Azra Ismail",
+      "role": "Co-founder (listed as Co-founder & CEO on MIT Solve and Down To Earth; 'Co-Founder' on the current site); MCA director",
+      "linkedin": "Not confirmed via search snippets; academic site https://azraismail.github.io",
+      "background": "BS Computer Engineering and PhD Human-Centered Computing, Georgia Tech (research on gender equity and dignity of labour in the Global South). Assistant Professor of Biomedical Informatics at Emory University School of Medicine since about Sep 2023, where she directs the CARE Lab (AI chatbots for women's sexual and reproductive health in India). Forbes 30 Under 30 (Social Impact); The/Nudge 2021 awardee. Team lead on the 2024 MIT Solve MakerDost entry.",
+      "full_time": "No",
+      "full_time_evidence": "Holds a full-time faculty post at Emory (faculty page; MIT Solve 2024 lists her as 'Cofounder at MakerGhat and Assistant Professor at Emory University'). Georgia Tech news says MakerGhat started 'in her spare time'.",
+      "sources": ["https://azraismail.github.io", "https://solve.mit.edu/solutions/89808", "https://www.cc.gatech.edu/news/alumna-named-forbes-30-under-30-provides-makerspaces-youth-india", "https://www.downtoearth.org.in/author/azra-ismail", "https://www.tofler.in/makerghat-foundation/company/U73200MH2018NPL318240"]
+    },
+    {
+      "name": "Aditya Vishwanath",
+      "role": "Co-founder & Director (site); earlier COO (MIT Solve); MCA director",
+      "linkedin": "Handle reported as 'AdityaVishwanath' (MIT Solve snippet); profile URL not confirmed",
+      "background": "Georgia Tech alumnus. PhD in Learning Sciences and Technology Design, Stanford GSE (2023), Knight-Hennessy Scholar. Co-founder and CEO of Inspirit, a Palo Alto VR/AR STEM edtech; registry shows him also a director of Inspirit Learning Pvt Ltd (Tamil Nadu). Described elsewhere as a research scientist at Stanford GSE. Ashoka Fellow; Forbes 30 Under 30 (2022).",
+      "full_time": "No",
+      "full_time_evidence": "Bios (Knight-Hennessy, ASU+GSV, Ashoka) list him as CEO of Inspirit, a for-profit edtech, at the same time as MakerGhat. Tofler's director network shows a common director with Inspirit Learning Pvt Ltd.",
+      "sources": ["https://www.ashoka.org/en/fellow/aditya-vishwanath", "https://knight-hennessy.stanford.edu/people/aditya-vishwanath", "https://asugsvsummit.com/speakers/aditya-vishwanath", "https://gse-makery.stanford.edu/news/maker-voices-aditya", "https://www.tofler.in/makerghat-foundation/company/U73200MH2018NPL318240"]
+    },
+    {
+      "name": "Mithun Mathew",
+      "role": "Co-founder & Director, Partnerships (current website team list); signs the 2025-26 annual report as one of three 'Founders of MakerGhat'",
+      "linkedin": "Not found",
+      "background": "Unknown. No independent profile found. He is not among the three MCA directors shown on Tofler, and earlier sources (MIT Solve, Georgia Tech) name only Ismail and Vishwanath as founders, so he may be a later-added co-founder. Watch for namesakes; an unrelated 'Midhun Mathew' (engineer) appears in search.",
+      "full_time": "Likely",
+      "full_time_evidence": "He holds an operating title (Director, Partnerships) on the staff page and co-signs the latest annual report. No other concurrent role was found, but that is unverified.",
+      "sources": ["https://makerghat.org/ (team list in site bundle)", "https://makerghat-pdfs.s3.ap-south-1.amazonaws.com/aea0d898-ca72-4160-90d5-eb67ba504eaa.pdf"]
+    }
+  ],
+  "contact": "info@makerghat.org (website and 2025-26 annual report); registry email makerghat@gmail.com; LinkedIn https://www.linkedin.com/company/makerghat; partner form at https://makerghat.org/get-involved/partner",
+  "funding_backers": "The/Nudge Incubator Cohort 7 (2021; YourStory). MIT Solve 2024 Global Learning Challenge winner plus GM Prize. Ashoka Fellowship (Vishwanath). QRG Rising Star finalist 2022; PIR.org Org Impact Award finalist 2022. Program partners and funders named on the site and in reports: Piramal Foundation (Rajasthan), Amazon (AP EMDP expo), World Vision India (Tamil Nadu), CMCA (Karnataka libraries), Central Square Foundation with IIT Madras Wadhwani School (AI Samarth), VIDYA (Bangalore makerspaces), Atal Innovation Mission, Punjab State Education Board, Odisha district administrations, and IIT Madras (hosts the IGNITE incubator). Asha for Education project page. It takes 80G donations in India and US 501(c)(3)-deductible donations through an unnamed US vehicle. Financial amounts were not public (Tofler financials are paywalled).",
+  "team_size": "15 staff named on the website team page plus a fellowship cohort (District Fellows, Gandhi Fellows) and many volunteers and interns. Total headcount was not disclosed.",
+  "reach_metrics": "1.59M+ youth, 24,800+ teachers, 9 states, 25+ makerspaces, 2,000+ schools since 2018 (2025-26 AR); website: 1.4M+ youth and 20,000+ teachers. Odisha 2025-26: 791 schools in 6 districts. 600+ ATLs. MakerDost: 100 to 25,000 teachers (conflicting).",
+  "recent_activity": "Launched the Shikshagraha STEM Collective with 9 partners on 3 Sep 2025. AI Samarth started July 2025 in 7 districts. The 2025-26 annual report was published, the website careers page has current openings (Director Maharashtra, Director Tamil Nadu, AI/ML intern), and the MIT Solve page was updated 27 Jul 2026. Tofler showed the entity Active on 3 Dec 2026.",
+  "red_flags": [
+    "Neither registry-listed founder appears full-time. Ismail is an Emory assistant professor and Vishwanath is CEO of the for-profit edtech Inspirit. Day-to-day leadership seems to sit with Mithun Mathew and staff such as the Head of Operations.",
+    "It runs an 'IGNITE Incubator Program' (10 rural Tamil Nadu founders per cohort, seed funding up to INR 1 lakh each, hosted at IIT Madras). This is a side program, not the primary model, so L2 not-incubator still passes, but it should be flagged and contradicts the screen note that 'no incubation arm exists'.",
+    "It is already an alumnus of The/Nudge Incubator (Cohort 7, 2021). Check program eligibility rules on repeat incubation within the Nudge/Delta family.",
+    "Reach figures are self-reported and inconsistent across sources (50k youth in 2022 vs 1.4-1.8M now; MakerDost 100 vs 25,000 teachers). No independent evaluation was found.",
+    "Tofler records the last AGM as 30 Sep 2022, a possible MCA filing lag (unverified; financials paywalled).",
+    "Its AI system is planned to record and analyse classroom audio of minors, and no published privacy, consent or AI policy was found."
+  ],
+  "insights": [
+    "The legal entity is 'Jagritresearch Foundation' (CIN U73200MH2018NPL318240), not 'MakerGhat'. Search registries, FCRA and CSR databases under that name. A 'jagrit-labs' slug appears on The/Nudge's metapragati (Pragati: AI for impact) portfolio in search results, though the page now 404s, which suggests a prior Nudge/Pragati touchpoint worth checking internally.",
+    "The most Delta-relevant angle is MakerDost plus the planned AI classroom-audio analytics (Indic speech-to-text, teacher/student talk-time). It is built by interns and volunteers with no CTO, so outreach could centre on turning MakerDost into a robust government-scale M&E tool with responsible-AI guardrails for minors' data. Ismail's Emory work on responsible health chatbots is a natural anchor.",
+    "MakerGhat now positions itself as an ecosystem anchor (Shikshagraha STEM Collective: 250 districts, 5.4 crore youth goal), and its state-director hires suggest a move to government-system scale. Approach Mithun Mathew (partnerships) as the operating contact, and the registry founders for governance and strategy."
+  ],
+  "level2_recheck": {
+    "age": "Pass: incorporated 2018-12-13 (Tofler MCA record).",
+    "not_incubator": "Pass with flag: the IGNITE youth incubator is a small side program; the primary model is school STEM delivery.",
+    "schedule_vii": "Pass: (ii) education for children; also (iii), as girls are ~50% of reach and women's makerspace programs are noted."
+  },
+  "unverified": [
+    "Founder LinkedIn URLs: snippets did not surface confirmed profile URLs.",
+    "Mithun Mathew's background and full-time status.",
+    "Financials and current funders' grant amounts.",
+    "Independent evaluation of outcomes."
+  ],
+  "assessed_on": "2026-12-08"
+}

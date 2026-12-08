@@ -1,0 +1,130 @@
+{
+  "name": "Madhi Foundation",
+  "legal_name_note": "Public charitable trust, Chennai. Registration no. 44/2016/BK IV, PAN AAETM4607R, 12A AAETM4607RE20164, 80G AAETM4607RF20164, CSR-1 CSR00000363, no FCRA (give.do, T4/T2 aggregator). NGO Darpan ID AAETM4607R/05/16-17/T-1307 ('16-17' consistent with 2016 registration; seen as a search-result listing only, T1 not opened). Informal start 2015 (give.do 'since 2015'; The Better India); first 3-school pilot 2016 (own About page). Mulago's 'founded 2022' looks like a data error.",
+  "website": "https://www.madhifoundation.org/",
+  "one_liner": "Chennai trust that improves foundational literacy and numeracy at state scale. It is the Chief Management Partner for Tamil Nadu's Ennum Ezhuthum FLN Mission, works with parent communities, and builds its own apps (Ennum Ezhuthum/Palli Parvai monitoring apps, the Enjoy English AI bilingual app, and the VallamAI teacher-support app).",
+  "sector": "Education: foundational learning (FLN), government school system reform, parent engagement (Schedule VII (ii))",
+  "hq": "14/A, 1st Street, Thiruvalluvar Nagar, Kotturpuram, Chennai 600085, Tamil Nadu (own site, T3)",
+  "product": "Programmes: FLIP (government system reform: Tamil Nadu Ennum Ezhuthum, Meghalaya East Garo Hills); CEFL / Veedum Vizhippum (parent engagement); Enjoy English (AI bilingual app with speech-recognition pronunciation feedback, offline, teacher scheduling and tracking tools); VallamAI (bilingual AI teacher-support app that digitises assessments and observations, groups students by level, suggests remedial actions, and has a text/voice chatbot grounded in teacher handbooks); ICDS Anganwadi Supervision App; Ennum Ezhuthum and Palli Parvai apps (rolled out about 2022) for programme monitoring and classroom observation; earlier FLOW (FLN over WhatsApp, 2020).",
+  "tech_first": {
+    "status": "Tech-building: substantial in-house product and engineering team building several apps (two AI-powered) alongside a delivery model that is mainly government-system reform, teacher materials and training",
+    "finding": "Madhi's own team directory (About page) lists an in-house tech team: IT Solutions Architect (Ashwin M), Senior Product Manager (Gokul Kumar), Senior Developer AngularJS (Jayaraman S), Senior Developer (Praveenkumar), Android Developer specialist (Rajaguru), Full Stack Developer (Ram Kiran), Software Tester (Punith Kumar), a 'Director, TechFes' (Rahul Elipe), plus data analytics and EMIS staff. Products it built: the Palli Parvai and Ennum Ezhuthum apps (about 2022; co-founder Vijayalakshmi Mohan is credited with launching the Palli Parvaai App, per IDR); the Enjoy English AI bilingual app (MIT Solve entry, last updated 2025-06-26); the VallamAI teacher-support app (Madhi page; Siliconindia/aiunderstanding coverage 2026-09-07 names Madhi as builder); and an ICDS Supervision App. Limits: no public GitHub organisation found (GitHub search returned only two unrelated personal repos named after Madhi); no Play Store listing found under Madhi's name (apps may be government-branded or distributed privately); the careers page (Zoho Recruit) could not be read. Core delivery is still teacher handbooks, training, coaching and government programme management, so this is 'Tech-building', not 'Tech-first (core)'.",
+    "sources": [
+      "https://madhifoundation.org/about-us",
+      "https://www.madhifoundation.org/programmes",
+      "https://www.madhifoundation.org/programmes/in-the-works/vallam-ai",
+      "https://solve.mit.edu/solutions/102631",
+      "https://aiunderstanding.org/news/tamil-nadu-pilots-ai-platform-to-help-teachers-target-learning-gaps",
+      "https://idronline.org/contributor/vijayalakshmi-mohan/"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "System-level reach is large and government-backed. Madhi has been Chief Management Partner of Tamil Nadu's Ennum Ezhuthum FLN Mission since it began (announced in the 2021-22 revised budget with Rs 66.7 cr; The News Minute, 2021-08-19). Self-reported reach: 20 lakh students, 1 lakh teachers, 37,000 schools, 45,000 officers (homepage); give.do lists 36,700 schools, 80,000 teachers and 1.3M+ children across 37 TN districts. Homepage says ASER 2024 credits Ennum Ezhuthum with TN rising five ranks (attribution not independently verified here). Meghalaya: FLN pilot in 100 government primary schools in East Garo Hills with Smart Village Movement and the state government (smartvillagemovement.org). Gates Foundation grant INV-057088 (June 2024, USD 550,167, 34 months) to improve TN literacy and numeracy 'through innovation in the existing program' (T1). Tech-specific reach: the VallamAI pilot covers about 2,100 teachers, 150 coaches and 60,000 students across 7 TN districts (2026-09-07 coverage, no outcome data); Enjoy English reports self-measured gains (Grade 2: +302% writing, +142% reading; homepage: 7x English growth vs control), with no published method. Controlled comparisons are reported for CEFL (23% higher learning gains vs control) but by Madhi itself. No independent evaluation of the apps was found.",
+    "sources": [
+      "https://www.madhifoundation.org/",
+      "https://www.thenewsminute.com/article/how-tn-plans-tackle-learning-gap-young-kids-ennum-ezhuthum-mission-154115",
+      "https://give.do/discover/1874/madhi-foundation/",
+      "https://www.gatesfoundation.org/about/committed-grants/2024/06/inv-057088",
+      "https://smartvillagemovement.org/?p=6880",
+      "https://aiunderstanding.org/news/tamil-nadu-pilots-ai-platform-to-help-teachers-target-learning-gaps",
+      "https://solve.mit.edu/solutions/102631"
+    ]
+  },
+  "responsible_ai": {
+    "status": "No evidence",
+    "finding": "Madhi uses AI in two products: VallamAI (AI teacher-support, chatbot over teacher handbooks, assessment-gap insights) and Enjoy English (AI speech recognition for children aged 5-8). The only related signal is design framing: VallamAI is 'designed to complement teachers' expertise' and 'refined through teacher input', and teachers act on its suggestions. That is thin human-in-the-loop evidence. No AI or ethics principles, no consent policy for children's data, and no bias or safety evaluation were found. The site privacy policy covers only website forms and cookies, not app data or children's data. Coverage of the VallamAI pilot notes that no data-retention, consent or safeguards information has been disclosed. The 2026 Kalvi Kural symposium had a session on whether AI understands Indian classroom realities (DT Next, 2026-08-23), which shows interest, not a commitment.",
+    "sources": [
+      "https://www.madhifoundation.org/programmes/in-the-works/vallam-ai",
+      "https://www.madhifoundation.org/privacy-policy",
+      "https://solve.mit.edu/solutions/102631",
+      "https://aiunderstanding.org/news/tamil-nadu-pilots-ai-platform-to-help-teachers-target-learning-gaps",
+      "https://www.dtnext.in/news/tamilnadu/ai-student-voices-features-in-kalvi-kural-conference"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "Tech-building (an in-house product and engineering team that ships its own apps, two of them AI) plus tested Pass (state-wide TN Ennum Ezhuthum partnership, Gates grant, a 7-district VallamAI pilot with about 60k students). It is not Strong because it uses AI with no public responsible-AI evidence: its privacy policy does not cover app or children's data. It is not Tech-first (core) because the main delivery is government system reform and teacher training.",
+  "founders": [
+    {
+      "name": "Merlia Shaukath",
+      "role": "Founder & CEO",
+      "linkedin": "",
+      "background": "Stella Maris College; London School of Economics; University of Oxford. Teach For India; education policy consultant; leadership roles at Athena Infonomics. Ashoka Fellow; Mulago Rainer Arnhold Fellow. Chief Management Partner lead for Tamil Nadu's Foundational Learning Mission. No LinkedIn URL confirmed from search snippets.",
+      "full_time": "Yes",
+      "full_time_evidence": "Every profile (Madhi About page, WEF, Mulago, MIT Solve 2025 team lead) lists Madhi Founder & CEO as her only current role.",
+      "sources": [
+        "https://madhifoundation.org/about-us",
+        "https://www.wef.org.in/?p=93528",
+        "https://www.mulagofoundation.org/fellows/merlia-shaukath",
+        "https://solve.mit.edu/solutions/102631"
+      ]
+    },
+    {
+      "name": "Vijayalakshmi Mohan",
+      "role": "Co-Founder & COO (People, Culture & Operations)",
+      "linkedin": "",
+      "background": "Degrees in biotechnology and public policy (Takshashila alumna). Teach For India Fellow 2015-17, then at Madhi: Government Relations 2017-20, Senior Manager Partnerships 2020-22, Co-founder and COO from April 2022 (career dates from affluense.ai, T4). Led curriculum design, government partnerships and the launch of the Palli Parvaai app (IDR). No LinkedIn URL confirmed.",
+      "full_time": "Yes",
+      "full_time_evidence": "Madhi About page lists her as Co-Founder & COO; IDR bio (article dated 2025-06-03) gives Madhi as her only role.",
+      "sources": [
+        "https://madhifoundation.org/about-us",
+        "https://idronline.org/contributor/vijayalakshmi-mohan/",
+        "https://www.affluense.ai/profile/vijayalakshmi-mohan-madhi-foundation-afd7a9"
+      ]
+    },
+    {
+      "name": "Srivathsan Ramaswamy",
+      "role": "Co-founder (former Chief Programme Officer, per third-party profile)",
+      "linkedin": "",
+      "background": "At Madhi he was Project Lead for the FLN programme and Manager for SCERT engagement, then Co-founder and Chief Programme Officer from April 2022 (affluense.ai, T4). Listed as co-founder on give.do. Expertise in governance, MEL, public policy, AI and systems reform (IDR).",
+      "full_time": "No",
+      "full_time_evidence": "His IDR contributor bio (article dated 2026-05-14) describes him as co-founder and director of Nilay Foundation and does not mention Madhi. Madhi's current About page names only Merlia and Vijayalakshmi as co-founders. He appears to have left; this is inferred, not confirmed.",
+      "sources": [
+        "https://idronline.org/contributor/srivathsan-ramaswamy",
+        "https://give.do/discover/1874/madhi-foundation/",
+        "https://www.affluense.ai/profile/srivathsan-ramaswamy-madhi-foundation-43c4fb",
+        "https://madhifoundation.org/about-us"
+      ]
+    }
+  ],
+  "contact": "info@madhifoundation.org; +91 44 4384 9460; https://www.madhifoundation.org/join-us (own site footer)",
+  "funding_backers": "Gates Foundation (INV-057088, June 2024, USD 550,167, 34 months; T1). Government of Tamil Nadu (Ennum Ezhuthum mission, Samagra Shiksha/TNSCERT partner). Early supporters (2016): CSF, Grundfos, Nalli Silks, Panimalar Institutions (own About page). Media also cite Central Square Foundation and Godrej (search snippet of YourStory, 2026-03; article returned 403). Smart Village Movement (Meghalaya partner). Retail giving via Milaap. Income per give.do: Rs 0.76 cr (2021), 2.29 cr (2022), 10.1 cr (2023), 15.1 cr (2024), 17.4 cr (2025). Alumnus of The/Nudge Incubator (N/02) and Accelerator (A/4).",
+  "team_size": "53+ named staff in the About-page directory (likely incomplete), including about 8 in-house tech and product staff and a 6-member advisory board",
+  "reach_metrics": "Self-reported: 20 lakh students, 1 lakh teachers, 37,000 schools, 45,000 officers (homepage); give.do: 36,700 schools, 80,000 teachers, 1.3M+ children, 37 TN districts. Meghalaya: 100 schools in East Garo Hills. VallamAI pilot: 7 districts, about 2,100 teachers, 150 coaches, about 60,000 students (2026-09).",
+  "recent_activity": "Kalvi Kural 2026 (3rd edition) symposium held 2026-08-22 in Chennai (own site; DT Next 2026-08-23). VallamAI 7-district pilot reported 2026-09-07. YourStory profile 2026-03.",
+  "red_flags": [
+    "Already an alumnus of The/Nudge Incubator (N/02) and Accelerator (A/4) per the metapragati.thenudge.org portfolio page. Check whether it is eligible for, or needs, a Delta incubator slot.",
+    "Mature for an incubator: income about Rs 17 cr in 2025, 50+ staff, state-wide government mandate.",
+    "Co-founder Srivathsan Ramaswamy appears to have moved to Nilay Foundation (IDR 2026). Third-party profiles still list him at Madhi.",
+    "AI products (including children's speech data in Enjoy English) are used without a published data-privacy, consent or responsible-AI policy.",
+    "Outcome claims (Enjoy English +302%, 7x; ASER rank attribution) are self-reported with no independent evaluation found. Founding date varies across sources: 2015 informal, 2016 trust, and Mulago's '2022' is likely an error."
+  ],
+  "insights": [
+    "The tech is real but sits inside a government-systems model. The open question for Delta is AI productisation: VallamAI and Enjoy English are the bets that could scale beyond Tamil Nadu. Enjoy English targets 3M children by 2035, and the MIT Solve entry targets 5M.",
+    "The responsible-AI gap is an easy outreach hook: Madhi runs AI on children's and teachers' data inside government schools with no published AI or child-data policy. Its own Kalvi Kural 2026 asked whether AI understands Indian classrooms, so a responsible-AI support offer fits.",
+    "The Gates grant (June 2024, 34 months) runs to about April 2027, so Madhi will likely be seeking follow-on funding for 'innovation in the existing program' during 2027. Through the Meghalaya pilot it is also expanding beyond TN."
+  ],
+  "sources_consulted": [
+    {"url": "https://www.madhifoundation.org/", "tier": "T3"},
+    {"url": "https://madhifoundation.org/about-us", "tier": "T3"},
+    {"url": "https://www.madhifoundation.org/programmes", "tier": "T3"},
+    {"url": "https://www.madhifoundation.org/programmes/in-the-works/vallam-ai", "tier": "T3"},
+    {"url": "https://www.madhifoundation.org/privacy-policy", "tier": "T3"},
+    {"url": "https://www.madhifoundation.org/kalvi-kural", "tier": "T3"},
+    {"url": "https://www.gatesfoundation.org/about/committed-grants/2024/06/inv-057088", "tier": "T1"},
+    {"url": "https://ngodarpan.gov.in/ (search listing AAETM4607R/05/16-17/T-1307)", "tier": "T1 (snippet only)"},
+    {"url": "https://www.thenewsminute.com/article/how-tn-plans-tackle-learning-gap-young-kids-ennum-ezhuthum-mission-154115", "tier": "T2"},
+    {"url": "https://www.dtnext.in/news/tamilnadu/ai-student-voices-features-in-kalvi-kural-conference", "tier": "T2"},
+    {"url": "https://metapragati.thenudge.org/portfolio/madhi-foundation", "tier": "T2"},
+    {"url": "https://solve.mit.edu/solutions/102631", "tier": "T3 (self-submitted)"},
+    {"url": "https://www.mulagofoundation.org/fellows/merlia-shaukath", "tier": "T2"},
+    {"url": "https://idronline.org/contributor/vijayalakshmi-mohan/", "tier": "T2"},
+    {"url": "https://idronline.org/contributor/srivathsan-ramaswamy", "tier": "T2"},
+    {"url": "https://smartvillagemovement.org/?p=6880", "tier": "T3 (partner)"},
+    {"url": "https://give.do/discover/1874/madhi-foundation/", "tier": "T4"},
+    {"url": "https://aiunderstanding.org/news/tamil-nadu-pilots-ai-platform-to-help-teachers-target-learning-gaps", "tier": "T4 (cites Siliconindia)"},
+    {"url": "https://www.affluense.ai/profile/vijayalakshmi-mohan-madhi-foundation-afd7a9", "tier": "T4"}
+  ],
+  "not_verified": "LinkedIn URLs for the founders (not found in search snippets); the GitHub org and app-store listings (none found); the careers page (Zoho, could not be read); the YourStory 2026 article (403); the ASER 2024 attribution; the NGO Darpan record (snippet only).",
+  "assessed_on": "2026-12-08"
+}

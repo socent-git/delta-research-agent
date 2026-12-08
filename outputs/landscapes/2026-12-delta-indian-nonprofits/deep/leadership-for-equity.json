@@ -1,0 +1,100 @@
+{
+  "name": "Leadership For Equity",
+  "legal_name_note": "Leadership For Skilled Education Foundation, Section 8 not-for-profit company, CIN U85300PN2017NPL170952, incorporated 2017-06-13, RoC Pune, status Active (Tofler, thecompanycheck; CIN also printed on the org's own privacy policy). Incubated by Thermax Foundation / Pune City Connect before registration. Namesakes to avoid: National Equity Project's 'Leading for Equity' course (US) and 'Leadership for Educational Equity' (US).",
+  "website": "https://www.leadershipforequity.org/",
+  "one_liner": "Pune-based advisory and implementation non-profit that works inside state education systems (5 states) to build the capacity of education officers and government teachers; it has recently started building its own teacher-support tech (a WhatsApp/voice AI mentoring bot and a classroom observation app).",
+  "sector": "Education: public school system strengthening, teacher education, FLN, computer science education (Schedule VII (ii))",
+  "hq": "Pune, Maharashtra (1st and 2nd Floor, Shivaji Housing Society, Gokhalenagar, Pune 411016, per the org's privacy policy; the registered office on MCA aggregators is Alankar Apartment, Shivajinagar, Pune 411005)",
+  "product": "The core model is government partnership: programme management units and MoUs with SCERTs and state departments, leadership programmes for officers (LEAD, District Transformation Project), teacher training content (including DIKSHA content in Haryana), monitoring and evaluation support, the Sadhana teaching-excellence fellowship with TISS, and the Amazon Future Engineer / Code.org computer-science programme. In-house tech: (1) 'Shikshak Sahyogi', a WhatsApp and voice AI chatbot for teachers. Hindi and Marathi FLN support, lesson-plan generation with PDF output and assessment questions are marked 'in testing'; the FAQ mentions an MVP pilot with about 20 teachers. (2) An 'in-house Classroom Observation App for real-time monitoring', named in a current job posting. Other delivery runs on third-party platforms: DIKSHA (government), Firki LMS (Teach For India) and WhatsApp groups.",
+  "tech_first": {
+    "status": "Tech-building (early stage). LFE is building its own tech next to a programme- and advisory-led model, but tech is not its core delivery mechanism.",
+    "finding": "LFE's core delivery is human capacity-building and advisory work with governments, and most of its digital delivery runs on platforms other people built (DIKSHA, Firki LMS, WhatsApp). Two real signs of in-house building: (a) the Shikshak Sahyogi page gives a detailed feature roadmap (in testing / in development / planned) for a WhatsApp and voice AI mentoring bot that uses expert-vetted content, generates lesson plans and draws assessment questions from vetted question banks; (b) a live Keka job posting (Academic Coordinator-DTP) says 'Technology plays a critical role, including an in-house Classroom Observation App for real-time monitoring and a WhatsApp-based teacher support chatbot'. The M&E vertical claims 'Technology-Enabled Data Management' for over 200K monthly datasets. Not found: a CTO, a tech team or engineering job postings, a GitHub presence, app-store listings, or an independent (T2) write-up of the bot or the app. The LinkedIn company page and Give.do profile do not mention the bot. All tech evidence is T3 (the org's own pages and job posts).",
+    "sources": [
+      "https://www.leadershipforequity.org/shikshak-sahyogi",
+      "https://leadership.keka.com/careers/jobdetails/139346",
+      "https://www.leadershipforequity.org/co-evaluate-growth",
+      "https://www.leadershipforequity.org/expertise/program/lead-training-%26-digital-learning-initiatives",
+      "https://www.leadershipforequity.org/expertise/program/amazon-future-engineer-project-maharashtra",
+      "https://www.leadershipforequity.org/privacypolicy",
+      "https://in.linkedin.com/company/lfe"
+    ]
+  },
+  "tested": {
+    "status": "Partial. The programme model is tested at state scale with third-party and funder-commissioned assessments; the tech it builds is still at pilot or MVP stage.",
+    "finding": "Programme reach, as self-reported on the homepage: active in 5 states and 12 districts/cities across 9 active programmes; 10,500+ academic leaders reached through 10 co-implemented programmes, with 13.86% average learning growth; 2.2 lakh+ teachers influenced; 8.8M+ students reached. A third-party assessment of its Maharashtra FLN project found Grade 5 students up 10% in literacy and 24% in numeracy. Haryana: an M&E course rolled out to 1,656 officers with 82% retention, and DIKSHA work reaching over 22 lakh students (MoU with SCERT Haryana since 2022). Amazon Future Engineer (Maharashtra): 6,500 teachers, 240+ officers and about 28,000 students. Government adoption: 7 jurisdictions adopted its M&E practices; MoUs and PMUs with SCERT Maharashtra, the Maharashtra FLN Mission, the Maharashtra Tribal Department, SCERT Tripura, SCERT Haryana, Andhra Pradesh (KGBVs, SALT) and Nagaland. Independent corroboration: Cisco commissioned an impact assessment of the LEAD programme, and the Skoll Fellow profile (2024) says it reaches 10M+ children. Tech specifically: the Shikshak Sahyogi FAQ plans an MVP pilot with about 20 teachers before wider release; no usage figures were found for the bot or the observation app. Reach numbers are mostly self-reported (T3).",
+    "sources": [
+      "https://www.leadershipforequity.org/",
+      "https://www.leadershipforequity.org/expertise/program/lead-training-%26-digital-learning-initiatives",
+      "https://www.leadershipforequity.org/expertise/program/amazon-future-engineer-project-maharashtra",
+      "https://www.leadershipforequity.org/expertise/program/district-transformation-project-(dtp)",
+      "https://www.leadershipforequity.org/co-evaluate-growth",
+      "https://www.leadershipforequity.org/about-us",
+      "https://www.cisco.com/c/dam/global/en_in/about/docs/india-cash-grant-projects.pdf",
+      "https://skoll.org/?p=221838",
+      "https://www.leadershipforequity.org/shikshak-sahyogi"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "LFE uses generative AI in the Shikshak Sahyogi bot. Public commitments: the privacy policy has a 'Use of AI' section. It says AI responses may be inaccurate and must be reviewed by the educator before classroom use (human in the loop), the bot is not meant to collect student data, users should not submit student PII, and data is not sold or used for advertising. The policy also has consent, withdrawal, retention and deletion rights and a named grievance officer. The bot page says answers are 'vetted by experts rather than generic AI responses', that assessment questions come from vetted question banks, that teacher privacy is 'central to the design', and that the rollout is staged (a pilot of about 20 teachers first). LFE also published a blog post on the potential and challenges of AI in education (May 2024) and an 'Hour of AI' student toolkit. Not found: published AI or ethics principles, bias or safety evaluation results, open-source code, or a responsible-AI partner.",
+    "sources": [
+      "https://www.leadershipforequity.org/privacypolicy",
+      "https://www.leadershipforequity.org/shikshak-sahyogi",
+      "https://www.leadershipforequity.org/post/the-transformative-potential-and-challenges-of-ai-in-education",
+      "https://www.leadershipforequity.org/toolkits/hourofai"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "LFE is building its own tech: a WhatsApp/voice AI teacher-mentoring bot and an in-house classroom observation app. But it is an advisory and capacity-building organisation first, and the tech is early (the bot is in testing, with an MVP planned for about 20 teachers). The programme model is well tested at state scale (8.8M+ students, 10,500+ officers, 5 states, third-party FLN assessment), but the tech itself is not yet tested at scale, so tested = Partial. Responsible-AI evidence is Partial: there is an AI-use privacy clause, human review is required, student PII is discouraged and content is expert-vetted. Taken together this is 'Good' rather than 'Strong'. If the bot scales through LFE's government channels, it could move up quickly.",
+  "founders": [
+    {
+      "name": "Madhukar (Reddy) Banuri",
+      "role": "Co-founder and CEO; director since 2017 (DIN 07670317)",
+      "linkedin": "https://www.linkedin.com/in/madhukarbanuri",
+      "background": "BE (engineering), BITS Pilani. Former management trainee at Larsen & Toubro, Mumbai. Teach For India Fellow in the first cohort (2009). 2015 Acumen India Fellow, 2019 Ashoka Fellow, 2024 Skoll Fellow, 2025 Senior Fellow at the Skoll World Forum. Has served on national and state government education committees. Also Director of the Centre For Learning Resources (CLR) and The Panaah Communities; Skoll describes him as heading three education non-profits with a combined team of about 200 across 38 districts in 7 states.",
+      "full_time": "Likely",
+      "full_time_evidence": "Skoll lists his current title as 'Co-founder & CEO, Leadership for Equity', and he is an MCA director since incorporation. However, the same Skoll bio says he also directs CLR and The Panaah Communities, so his time is split across three non-profits.",
+      "sources": [
+        "https://skoll.org/?p=221838",
+        "https://www.thecompanycheck.com/company/leadership-for-skilled-education-foundation/U85300PN2017NPL170952",
+        "https://www.ashoka.org/en/fellow/madhukar-banuri",
+        "https://acumenacademy.org/meet-the-foundry/madhukar-banuri",
+        "https://www.teachforall.org/video/teach-india-alumnus-madhukar-banuri-building-capacity-ensure-quality-education-all",
+        "https://www.linkedin.com/in/madhukarbanuri"
+      ]
+    },
+    {
+      "name": "Siddesh (Kalyan) Sarma",
+      "role": "Co-founder and Chief Programmes Officer; director since 2017 (DIN 07670783)",
+      "linkedin": "Not found (no public profile surfaced in search; not guessed)",
+      "background": "Teach For India Fellow (2011). Master's in Social Work, TISS Mumbai. Motwani Jadeja Foundation (MJF) Impact Fellow. Serves on the advisory boards of Teach For India Pune and the Dr. Anjali Morris Education and Health Foundation. Contributor to IDR; a recent op-ed in The Bastion on public versus private schooling was reposted by LFE (late Nov 2026).",
+      "full_time": "Likely",
+      "full_time_evidence": "IDR and MJF profiles describe him as co-founder and Chief Programmes Officer at LFE, and the LFE LinkedIn page (Dec 2026) still calls him co-founder. No other executive role was found; his advisory-board seats are part-time.",
+      "sources": [
+        "https://idronline.org/contributor/siddesh-sarma/",
+        "https://mjf.world/portfolio/siddesh-sarma/",
+        "https://www.thecompanycheck.com/company/leadership-for-skilled-education-foundation/U85300PN2017NPL170952",
+        "https://in.linkedin.com/company/lfe"
+      ]
+    }
+  ],
+  "contact": "connect@leadershipforequity.org (partnerships); info@leadershipforequity.org (general and privacy); careers@leadershipforequity.org. Contact form at https://www.leadershipforequity.org/ ; LinkedIn https://in.linkedin.com/company/lfe",
+  "funding_backers": "Income FY2024: Rs 15.31 crore (Give.do, from filed financials; holds FCRA, 80G, 12A and CSR-1 registrations). Funders and partners: Thermax Foundation / Pune City Connect (incubation, 2017); Cisco India CSR (LEAD programme, MIEPA Aurangabad; Cisco commissioned an impact assessment); Amazon India CSR and Code.org (Amazon Future Engineer); World Bank (Andhra Pradesh SALT programme partner, per its site and the MJF profile); The/Nudge (Incubator N/02 and Accelerator A/3). Individual fundraising runs through Give.do and Milaap. Board director Rati Forbes (Forbes Marshall family, Pune) has served since about 2018. Detailed funder amounts were not verified.",
+  "team_size": "51-200 employees on LinkedIn, with 195 people listing LFE as their employer (Dec 2026). The Skoll bio cites a 200-member team, but that figure covers the three non-profits Banuri leads. The Nudge portfolio page's figure of '10' is outdated.",
+  "reach_metrics": "Self-reported: 5 states (Maharashtra, Haryana, Andhra Pradesh, Nagaland, Tripura); 12 districts/cities; 9 active programmes; 10,500+ academic leaders; 2.2 lakh+ teachers; 8.8M+ students; about 10M children 'close to' reached (Skoll 2024). Third-party FLN assessment in Maharashtra: Grade 5 literacy +10% and numeracy +24%.",
+  "recent_activity": "LinkedIn posts from late Nov to early Dec 2026: Sadhana Fellowship 2026-27 opening (30 Oct 2026), a 'Hold the Room' workshop (4-5 Nov 2026), a fourth Research Symposium announced, and a chapter in an IIEP-UNESCO book. Blog posts through June 2026, including 'Ears to the Ground: LFE-NIAS Research Symposium 2026'. The Shikshak Sahyogi bot roadmap and AI privacy clause were published in 2026. Active Keka job postings, and MCA status Active (Tofler updated 26 Nov 2026).",
+  "red_flags": [
+    "Tech is early: the AI bot is 'in testing' with an MVP planned for about 20 teachers, and the observation app is mentioned only in a job post. No tech team, CTO or engineering hires are visible, so the bot may be built by a vendor (unverified).",
+    "The CEO's time is split: Skoll describes Madhukar Banuri as heading three non-profits (LFE, CLR, The Panaah Communities).",
+    "Tofler shows the last reported AGM as 30 Sep 2022. This may be lag in the aggregator data and should be checked on the MCA portal; Tofler still lists FY2026 financials and status Active.",
+    "Most reach and impact figures are self-reported (T3). The independent corroboration found was the Cisco-commissioned LEAD assessment and Skoll/Ashoka profiles.",
+    "Namesake risk: US organisations 'Leading for Equity' (National Equity Project) and 'Leadership for Educational Equity' appear in searches."
+  ],
+  "insights": [
+    "LFE is at the exact moment where an incubator adds value: a strong, government-embedded programme organisation (5 state partnerships, 15 crore budget) that is now building its first in-house AI product (Shikshak Sahyogi) without a visible tech team. Product and engineering support plus responsible-AI scaffolding would land well; open with the bot roadmap page.",
+    "Its distribution advantage is unusual for an early AI product: existing government mentor cadres, SCERT MoUs and classroom-observation cycles provide a ready channel to pilot the bot and the observation app with thousands of teachers in Maharashtra, Andhra Pradesh and Haryana once the MVP is proven.",
+    "Siddesh Sarma (Chief Programmes Officer) owns programmes, and the bot sits inside the teacher-mentoring work (TEACH tool, SALT), so he is probably the more hands-on contact for a tech-incubation conversation. Banuri is a high-profile, multi-org leader (Skoll, Ashoka, Acumen) and is better approached at board or strategy level. Both are Teach For India alumni, and LFE is already in The/Nudge network (N/02, A/3)."
+  ],
+  "research_notes": "Read: homepage, About (journey), Co-Evaluating Growth, Content, Toolkits, Research, Sadhana, programme pages (LEAD Haryana, Amazon Future Engineer, DTP), Shikshak Sahyogi, privacy policy, blog RSS feed, Keka job posting. Independent sources: Tofler and thecompanycheck (T1 registry aggregators: incorporation, directors and DINs), Skoll fellow page (T2), Cisco India cash grant projects PDF (T2), The/Nudge portfolio page (T2), Give.do profile (T4/T2, financials), IDR and MJF contributor profiles (T2), LinkedIn company page (T3). Ashoka and MJF pages were blocked by bot protection, so their content comes from search snippets only. No LinkedIn profile was found for Siddesh Sarma. Directors Rati Farhad Forbes (DIN 00137326) and Aakanksha Gulati (DIN 09788020) are board members, not founders.",
+  "assessed_on": "2026-12-08"
+}

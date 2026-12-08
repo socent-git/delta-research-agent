@@ -1,0 +1,134 @@
+{
+  "name": "Tata Steel Foundation",
+  "website": "https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation",
+  "one_liner": "Section 8 CSR arm (wholly owned subsidiary) of Tata Steel Ltd, running 20+ community programmes in health (MANSI), education, livelihoods, tribal identity and governance across Jharkhand, Odisha and six other states.",
+  "sector": "Multi-sector corporate CSR foundation: maternal and child health, education, livelihoods, tribal identity, disability, grassroots governance",
+  "hq": "Registered in Maharashtra (Mumbai, per CIN U85300MH2016NPL284815); operations run from Jamshedpur, Jharkhand",
+  "product": "Programmes, not a tech product. Technology found: 'Operation Sunshine', a real-time web-based mobile tracking app on Android tablets for MANSI staff to follow high-risk pregnancies and newborns (launched 2018, built with American India Foundation and Jharkhand NHM), and 'MANSI Darpan', a self-monitoring tool for expectant mothers (format not stated).",
+  "tech_first": {
+    "status": "Tech-enabled only (borderline: one programme-specific in-house app, Operation Sunshine, 2018)",
+    "finding": "TSF delivers through field programmes run by staff and community health workers. The one piece of built technology is Operation Sunshine, a real-time web-based mobile tracking app for MANSI field staff, launched in 2018. A Tata feature (Mar 2022) says TSF 'developed' it. Vikaspedia calls it a joint initiative of TSF, American India Foundation and Jharkhand NHM, and says it has been scaled across all districts of Jharkhand (that page did not render, so the claim comes from a search snippet). MANSI Darpan, a self-monitoring tool for expectant mothers, is mentioned in May 2026 with no detail on format. Signals against Tech-building: the TSF page on tatasteel.com describes no digital programme; job listings found (Sabal, social immersions, finance, partnerships, HRBP, fellowship, communications) include no engineering role, only a Data Analyst role asking for advanced Excel and database upkeep; no GitHub, app-store listing or tech lead was found (the TMH Vishwas app belongs to Tata Steel's hospital, not TSF). The AI Sakhi programme (Feb 2026) trained women to use AI tools; it is AI literacy, not TSF-built AI. Note: MANSI's earlier implementer, AIF, used a third-party health IT product (Sentiatend) for case management. tatasteelfoundation.com could not be reached from this session.",
+    "sources": [
+      "https://www.tata.com/newsroom/community/tata-steel-mansi-rural-healthcare-women-child (T3, Tata group feature, Mar 2022: Operation Sunshine 'developed by TSF', 2018)",
+      "https://www.tatasteel.com/newsroom/press-releases/india/2019/tata-steels-operation-sunshine-reducing-neonatal-maternal-mortality-under-project-mansi-a-public-private-partnership-ppp-initiative-receives-accolades/ (T3, 2019)",
+      "https://en.vikaspedia.in/viewcontent/aspirational-districts/innovations/operation-sunshine-neonatal-child-mortality-under-project-mansi-jharkhand (T2, govt portal; snippet only)",
+      "https://www.tata.com/newsroom/community/tata-steel-foundation-ten-years-six-bets (T3, May 2026: MANSI Darpan)",
+      "https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation (T3: no digital programme listed)",
+      "https://app.qureos.com/jobs/data-analyst-1760017080799 (T4: Data Analyst role, Excel/database)",
+      "https://www.foundit.in/job/assistant-manager-sabal-tata-steel-foundation-jamshedpur-51027568 (T4: non-tech job listings)",
+      "https://apps.apple.com/bf/app/tmh-vishwas-v2/id1660042647 (T4: hospital app, Tata Steel Ltd, not TSF)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Very large, long-running reach, though the reported totals differ between sources. Overall: 5.77 million lives in FY2024-25 (Tata Steel Integrated Report); 6.3 million across 8 states in FY25 (Tata newsroom, May 2026); 6.9 million across 6 states (PTI via Outlook Business, 9 Jun 2026). Public health: 2.7 million+ benefited, 300,000+ women and children through MANSI+. MANSI: pilot 2011-15 (167 villages); phase 2, 2015-20 (2,400 sahiyyas, 1,700 villages, 12 blocks); phase 3 from 2021 (about 2,500 sahiyyas, 38 blocks, Kolhan population about 5 million). Reported outcomes: IMR 43.9 to 24.8 and NMR 31.2 to 18.3 across phase 2; a 2020 Seraikela endline survey found NMR 12. Operation Sunshine reportedly cut deaths 47.8% and raised high-risk identification 20% within 16 months. These outcomes are self-reported and no independent evaluation was found. Also: Education Signature Programme 800,000 to 1 million+ children; GGDP 47,000+ people linked to entitlements in 25 blocks; Masti Ki Pathshala 5,406 children to date. MANSI won the BRICS Solutions for SDGs Award in 2021.",
+    "sources": [
+      "https://www.tatasteel.com/investors/integrated-report-2024-25/social-relationship-capital.html (T2/T3, listed-company annual report: 5.77M)",
+      "https://www.tata.com/newsroom/community/tata-steel-foundation-ten-years-six-bets (T3, May 2026: 6.3M, programme figures)",
+      "https://www.outlookbusiness.com/news/tata-steels-community-initiatives-span-six-states-impacting-nearly-7-million-lives-official (T2, PTI, 9 Jun 2026: 6.9M)",
+      "https://www.tata.com/newsroom/community/tata-steel-mansi-rural-healthcare-women-child (T3, Mar 2022: MANSI phases and outcomes)",
+      "https://www.freepressjournal.in/business/tata-steel-foundation-bags-brics-solutions-for-sdgs-award-2021 (T2, 2021)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "TSF does not build AI. It does use AI in programmes: the AI Sakhi Immersion Programme at the India AI Impact Summit (Feb 2026, run with TCS, Tata Power, Okhai and CII) trained about 1,553 rural women, 600 of them from TSF, to use AI tools for livelihoods. The session gave responsible-use guidance: AI can make mistakes, and participants should never enter passwords, PAN or Aadhaar. TCS speakers stressed data privacy. No formal TSF AI or ethics policy was found.",
+    "sources": [
+      "https://www.tata.com/newsroom/business/india-ai-impact-sakhi (T3, Feb 2026)"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "Reach is large and well tested (tested: Pass), but TSF is a corporate CSR implementer that delivers through field programmes. Its only clear built technology is one programme-specific tracking app (Operation Sunshine, 2018, co-developed with AIF and NHM). There is no tech team, engineering hiring, open-source code or product. This makes it 'Tech-enabled only' (borderline), so the rating is Weak. AI use is limited to AI-literacy training with basic privacy guidance (Partial). Fit for an incubator is also poor: TSF is a wholly owned subsidiary of a listed steel company, about 90% funded by Tata Steel CSR, and spends hundreds of crores a year.",
+  "founders": [
+    {
+      "name": "Tata Steel Limited (institutional promoter)",
+      "role": "Founding entity and 100% holding company; TSF was set up in 2016 to take over Tata Steel's CSR programmes",
+      "linkedin": "https://www.linkedin.com/company/tata-steel (company page; not verified via snippet)",
+      "background": "Listed Indian steel company. TSF is a Section 8 company, wholly owned by it and 'managed by the Board of Directors nominated by the Holding Company'.",
+      "full_time": "No",
+      "full_time_evidence": "Not an individual founder. No individual social entrepreneur founded TSF.",
+      "sources": [
+        "https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation (T3)",
+        "https://www.tatasteel.com/media/17240/tatasteelfoundation-annualreport_compressed-1.pdf (T3, annual report: wholly owned subsidiary, board nominated by holding company)"
+      ]
+    },
+    {
+      "name": "Sourav Roy",
+      "role": "Chief Executive Officer, Tata Steel Foundation; also Chief, Corporate Social Responsibility, Tata Steel (professional head, not a founder; start date not found)",
+      "linkedin": "Not found in search snippets",
+      "background": "PGDM from IIM Ahmedabad (2007), Economics graduate from Delhi University, and MA in Business Law from National Law School, Bangalore (per third-party profiles, T4). Previously held roles at Tata Sons, including Deputy General Manager and Program Leader in the Tata Sustainability Group.",
+      "full_time": "Yes",
+      "full_time_evidence": "He is named CEO in Tata newsroom pieces in Feb 2026 and May 2026, and in a Tata Steel press release signing an MoU for TSF. His Tata Steel CSR role is the same job, as TSF is Tata Steel's CSR arm.",
+      "sources": [
+        "https://www.tata.com/newsroom/community/tata-steel-foundation-ten-years-six-bets (T3, May 2026)",
+        "https://www.tata.com/newsroom/business/india-ai-impact-sakhi (T3, Feb 2026)",
+        "https://theorg.com/org/tata-steel/org-chart/sourav-roy (T4, blocked; snippet only)",
+        "https://isqnet.org/AnnualConference2023/SouravRoy.html (T4, now 404; snippet only)"
+      ]
+    },
+    {
+      "name": "T V Narendran",
+      "role": "Chairman of TSF (FY2021-22 annual report); CEO & MD, Tata Steel; director per MCA aggregators",
+      "linkedin": "Not found in search snippets",
+      "background": "Mechanical engineer from NIT Trichy and MBA from IIM Calcutta. More than 37 years in mining and metals; CEO & MD of Tata Steel.",
+      "full_time": "No",
+      "full_time_evidence": "Non-executive board role. His primary job is CEO & MD of Tata Steel.",
+      "sources": [
+        "https://www.registrationwala.com/company/tata-steel-foundation/U85300MH2016NPL284815 (T4, director list)",
+        "https://www.tatasteel.com/investors/integrated-report-2022-23/board-of-directors.html (T3)"
+      ]
+    },
+    {
+      "name": "Koushik Chatterjee",
+      "role": "Director (per MCA aggregators); Executive Director & CFO, Tata Steel",
+      "linkedin": "Not found in search snippets",
+      "background": "Tata Steel Group CFO since 2008 and a trustee of the IFRS Foundation.",
+      "full_time": "No",
+      "full_time_evidence": "Board role only. His primary job is CFO of Tata Steel.",
+      "sources": [
+        "https://www.registrationwala.com/company/tata-steel-foundation/U85300MH2016NPL284815 (T4)",
+        "https://www.ifrs.org/groups/trustees-of-the-ifrs-foundation/profiles/koushik-chatterjee/ (T2)"
+      ]
+    },
+    {
+      "name": "Chanakya Chaudhary",
+      "role": "Director (per MCA aggregators); Tata Steel executive (current title not verified)",
+      "linkedin": "Not found in search snippets",
+      "background": "Senior Tata Steel executive (Corporate Services). Details not verified in this run.",
+      "full_time": "No",
+      "full_time_evidence": "Board role in a subsidiary. His primary job is with Tata Steel. The director list differs between aggregators (Qorpiq shows 16 active directors), so check it against MCA.",
+      "sources": [
+        "https://www.registrationwala.com/company/tata-steel-foundation/U85300MH2016NPL284815 (T4)",
+        "https://www.insiderbiz.in/company/TATA-STEEL-FOUNDATION (T4)"
+      ]
+    }
+  ],
+  "contact": "Contact page via https://www.tatasteel.com/contact-us/ (the TSF page on tatasteel.com links to it and to tatasteelfoundation.com, which could not be reached from this session). No org email verified.",
+  "funding_backers": "About 90% of spending is funded by Tata Steel CSR (INR 2,725 crore since 2021, per the Tata newsroom, May 2026). About INR 480 crore was spent on community development in FY26, and about INR 80 crore more was mobilised through partnerships (PTI, Jun 2026). Co-funding partners named: Standard Chartered Bank (watershed project, Aug 2024), Kotak Mahindra Bank (biodiversity work in Odisha, 2025), American India Foundation (MANSI), and Jharkhand and Odisha governments (NHM, Indian Railways for Masti Ki Pathshala). TSF is FCRA-eligible.",
+  "team_size": "Not published. Large: MANSI alone had 200+ staff in phase 3 (2021). Programme job openings are posted regularly via aggregators.",
+  "reach_metrics": "5.77M lives FY2024-25 (Integrated Report); 6.3M across 8 states FY25 (Tata newsroom, May 2026); 6.9M across 6 states (PTI, Jun 2026); MANSI phase 3 covers a population of about 5M with about 2,500 sahiyyas; Education Signature Programme 0.8M to 1M+ children.",
+  "recent_activity": "9 Jun 2026: PTI reports 6.9M lives and FY26 spend of about INR 480 crore. May 2026: 10-year milestone feature, 'Ten years, six bets'. Feb 2026: AI Sakhi programme at the India AI Impact Summit. Dec 2025: Manager Partnerships job posting.",
+  "red_flags": [
+    "TSF is a corporate CSR arm, a wholly owned Section 8 subsidiary of listed Tata Steel Ltd, run by a board the parent nominates. It has no individual founders and spends about INR 480 crore a year, so it is not a fit for a startup incubator profile, even though it passes the L1/L2 registration-date test (incorporated 16 Aug 2016). The predecessor CSR programmes date back decades within Tata Steel; under the L2 rule only the entity's registration date counts.",
+    "Reported reach figures conflict for the same period (5.77M, 6.3M and 6.9M).",
+    "Outcome figures for MANSI and Operation Sunshine are self-reported in Tata publications; no independent evaluation was found.",
+    "Director lists differ between MCA aggregators (4 names vs 16 active directors); the primary MCA record was not checked (Tofler blocked)."
+  ],
+  "insights": [
+    "The one real tech asset is Operation Sunshine (2018), a MANSI high-risk pregnancy tracking app co-built with AIF and Jharkhand NHM and reportedly scaled statewide. TSF is better seen as a potential deployment or scale partner for Delta tech nonprofits in maternal health in Jharkhand and Odisha than as an incubatee.",
+    "TSF mobilises co-funding from banks such as Standard Chartered and Kotak, and runs Unurum social immersion with XLRI, IIMs and ISB. It could serve as a partnerships, CSR-funding or field-site channel for Delta cohorts in eastern India's tribal belt.",
+    "The CEO, Sourav Roy (IIM-A, ex-Tata Sustainability Group), publicly engaged on AI for rural women at the India AI Impact Summit (Feb 2026), which is an opening for conversations on AI for livelihoods."
+  ],
+  "sources_registry": [
+    "https://tofler.in/tata-steel-foundation/company/U85300MH2016NPL284815 (T1, blocked from this session; CIN and listing confirmed via search snippet)",
+    "https://www.registrationwala.com/company/tata-steel-foundation/U85300MH2016NPL284815 (T4)"
+  ],
+  "unverified": [
+    "Founder or CEO LinkedIn URLs were not found in snippets",
+    "Sourav Roy's start date as CEO",
+    "Whether Operation Sunshine is still maintained or in use in 2026",
+    "The current board composition (registry pages blocked)",
+    "tatasteelfoundation.com (unreachable: the host was not allowed in the session network)"
+  ],
+  "assessed_on": "2026-12-08"
+}

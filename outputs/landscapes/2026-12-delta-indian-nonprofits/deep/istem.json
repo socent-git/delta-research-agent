@@ -1,0 +1,172 @@
+{
+  "name": "I-Stem (Inclusive Science, Technology, Engineering, and Mathematics Foundation)",
+  "legal_name_note": "Section 8 company. CIN U80902DL2019NPL351194, incorporated 11 Jun 2019 in Delhi, status Active (Qorpiq MCA mirror, updated 12 Mar 2026; Tofler lists the same CIN and date). Directors: Paras Jain (DIN 08477635), Akashdeep Bansal (08477633), Kartik Sawhney (08477634), Shakul Raj Sonker (09085344). Registered address per the privacy page: B-46 G/F, Lajpat Nagar-II, New Delhi-110024. NAMESAKES: the Government of India's I-STEM research-equipment portal (istem.gov.in) is unrelated. NClude (nclude.ai) is a related US 501(c)(3) also founded by Kartik Sawhney (see red flags).",
+  "website": "https://www.inclusivestem.org/",
+  "one_liner": "Disability-led Indian non-profit that builds and runs its own AI accessibility stack (document, audio and video conversion; a task-automation agent; the Nclude web/WhatsApp/IVR platform; the iTutor voice tutor) together with employment-readiness programs for people with disabilities.",
+  "sector": "Disability inclusion: accessible education, employment and assistive AI",
+  "hq": "New Delhi, India. CEO Kartik Sawhney is based in Bellevue, WA, USA (per Echoing Green).",
+  "product": "Access 4 All: AI conversion of PDFs, scans, STEM/maths documents, audio and video into accessible formats with human remediation (portal.istemai.com), plus a conversational task-automation agent that completes tasks on inaccessible websites (launched Dec 2024) and a B2B accessibility plugin (istemai.com). Learning 4 All: an accessible audio library, an AI career coach and iTutor, an AI voice study companion for Classes 6-12 that works over an ordinary phone call without internet. Income/Earning 4 All: paid accessibility-review work and job matching. Nclude platform on web, WhatsApp and IVR. Nclude AI Labs in schools for the blind. Integrated with DEPwD's Sugamya Bharat app. Employment Readiness Fellowship (18 fellows in 2026). Building an open AI Accessibility Benchmark (Dec 2026).",
+  "tech_first": {
+    "status": "Tech-first (core): technology it builds itself is how it delivers its work",
+    "finding": "Technology is I-Stem's main delivery mechanism, and the evidence is concrete rather than blurb-level. (1) The public GitHub org github.com/I-Stem has 25 repositories, including 'Nclude' (TypeScript, 'Nclude Opensource', updated Mar 2026), 'istem-accessibility-benchmark' (Python, updated 1 Dec 2026), 'b2b-agent-flutter-widget' (Dart, Apr 2026), 'documents-accessibility' with a backend, and an e-commerce accessibility extension. It also has a developer docs site (i-stem.github.io) with backend and science API docs. (2) It runs live products under its own domains: portal.istemai.com (document conversion), istemai.com (website accessibility plugin) and nclude.ai. (3) It builds its own computer-vision and deep-learning document models (92% reported accuracy on STEM and multi-column documents) and uses Azure under a Microsoft AI for Accessibility grant (AIM, Feb 2024; Microsoft blog). (4) Government deployment: its technology is integrated into DEPwD's Sugamya Bharat app (own site; CSRBox, Dec 2026). (5) Both co-founders are computer engineers (CEO: Stanford BS/MS in CS, formerly at Microsoft, Uber and IBM; COO: ML engineering background per AIM). The 2020 co-founder letter states the pivot to 'focusing very heavily on technology'. No separate CTO is named and no engineering job postings were found: the FFWD tech-nonprofit job board showed no open roles.",
+    "sources": [
+      "https://github.com/I-Stem",
+      "https://i-stem.github.io",
+      "https://www.istemai.com/",
+      "https://nclude.ai/programs",
+      "https://www.inclusivestem.org/our-programs",
+      "https://www.inclusivestem.org/blog/talk-don-t-click-i-stem-s-ai-powered-task-automation-for-accessibility",
+      "https://www.inclusivestem.org/blog/from-the-i-stem-co-founders-our-past-present-and-future",
+      "https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/",
+      "https://blogs.microsoft.com/accessibility/increasing-access-to-education-for-people-with-disabilities/",
+      "https://www.csrbox.org/India_CSR_news_I-Stem-Highlights-Responsible-AI-and-Disability-Inclusion-at-Purple-Fest-2026_3524",
+      "https://jobs.ffwd.org/companies/i-stem"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The tools are live and have grown steadily, with institutional and government deployments. Reach by date: 1,200 people with disabilities reached in India and the US (Nov 2020, own blog). 2,000+ users and 10,000 pages converted (MIT Solve entry, c.2021). About 31,000 mobile-app users, nearly 9,000 of them women (GSMA grantee profile, undated, after its Jul 2021 grant). 1.5M+ pages converted (programs page). 125,000+ registered users, 70+ partner non-profits and 2.3M+ pages (CSRBox, 3 Dec 2026). 50,000+ PwDs impacted, 18,000+ jobs accessed, $150K+ earned and 15 states (own homepage, 2026). NClude reports 64,000+ people served directly across the US and India and 105,000+ career and information sessions. Institutional users: the Telangana government (K-12 textbooks converted into accessible English and Telugu), IIT Delhi, Ashoka University, Washington State's Department of Services for the Blind (an active deployment), Google, Intel and the UN (AIM, Feb 2024). Government: integration with DEPwD's Sugamya Bharat app (its about page claims a reach of 20M+ PwDs in 2024; that is the app's addressable population, not I-Stem users). Six Nclude AI Labs are live in schools for the blind across MP, Rajasthan, Uttarakhand and HP (Sep-Oct 2026, about 50-200 students each). External validation: a UNICEF Innovation Fund investment (2020), a GSMA Innovation Fund grant (2021), ITU AI for Good Impact Awards finalist (12 of 320+, Jul 2025), Milken-Penn GSE semifinalist (2025), and the Meta Pragati: AI for Impact 2025-26 cohort (9 of 106). Caveats: every reach and outcome figure is self-reported. The user counts are inconsistent (50K vs 64K vs 125K registered). No independent evaluation was found.",
+    "sources": [
+      "https://www.inclusivestem.org/",
+      "https://www.inclusivestem.org/about-us",
+      "https://www.csrbox.org/India_CSR_news_I-Stem-Highlights-Responsible-AI-and-Disability-Inclusion-at-Purple-Fest-2026_3524",
+      "https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/",
+      "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/digital-grantees-portfolio/i-stem/",
+      "https://solve.mit.edu/solutions/47466",
+      "https://www.unicef.org/innovation/innovation-fund-i-stem",
+      "https://www.inclusivestem.org/blog/i-stem-sets-up-two-nclude-ai-labs-in-madhya-pradesh-in-bhopal-and-indore",
+      "https://www.inclusivestem.org/blog/himachal-pradesh-gets-its-first-nclude-ai-lab-at-nab-kullu",
+      "https://www.inclusivestem.org/blog/i-stem-named-finalist-at-ai-for-good-impact-awards-2025",
+      "https://nclude.ai/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "It uses AI heavily (document conversion, a task agent, a career coach, the iTutor voice tutor; it has explored GPT-V). Public evidence of responsible practice: (1) Human-in-the-loop by design: trained human remediators check AI-converted documents, and a trained human takes over when the agent cannot finish a task (NClude programs page; AIM 2024). (2) A disability-specific AI benchmark: in Dec 2026 I-Stem announced a benchmark to test how useful and fair AI models are for PwDs, framed on the India AI Governance Guidelines ('evidence before scale'). Its runner and scorer are public on GitHub (istem-accessibility-benchmark, updated 1 Dec 2026). It also ran a 'Responsible AI and Disability' dialogue with NAB and DEPwD at Purple Fest 2026. (3) Openness: open-source repositories, including 'Nclude Opensource'. (4) Privacy: the policy gives opt-outs so content is discarded after processing or not stored, collects disability data only when needed with deletion within 30 days, sells no PII and provides GDPR-style rights. NClude adds a disclaimer that its benefits guidance is 'not legal, financial, or benefits advice'. (5) Its 2020 founders' letter argues that AI training data must include people with disabilities. (6) It was an ITU AI for Good finalist, recognised for 'ethical use of AI'. Gaps: no published AI or ethics principles; by default, uploaded documents and media are used to improve its models (opt-out, not opt-in); the policy names no model providers or safeguards; no bias or safety evaluation of its own products is published.",
+    "sources": [
+      "https://nclude.ai/programs",
+      "https://www.csrbox.org/India_CSR_news_I-Stem-Highlights-Responsible-AI-and-Disability-Inclusion-at-Purple-Fest-2026_3524",
+      "https://github.com/I-Stem",
+      "https://www.inclusivestem.org/privacyandtermsofservice",
+      "https://www.inclusivestem.org/blog/from-the-i-stem-co-founders-our-past-present-and-future",
+      "https://www.inclusivestem.org/blog/i-stem-named-finalist-at-ai-for-good-impact-awards-2025",
+      "https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): it builds and open-sources its own accessibility AI (25 public GitHub repositories active through Dec 2026, its own portals and agent) and is integrated into DEPwD's Sugamya Bharat app. Tested at meaningful scale: 125K+ registered users, 2.3M+ pages, 70+ partner NGOs, Telangana textbook conversion and Washington State DSB deployment, though all figures are self-reported and they conflict with each other. Responsible-AI evidence is Partial: human-in-the-loop review, a public disability AI benchmark and open source, but no published AI principles and model training on user uploads by default (opt-out).",
+  "founders": [
+    {
+      "name": "Kartik Sawhney",
+      "role": "Co-founder & CEO (MCA director, DIN 08477634); also founder of NClude, a US 501(c)(3)",
+      "linkedin": "Not found (search snippets returned only namesakes; a Taplio lookup page exists at taplio.com/lookup/kartiksawhney but shows no profile URL)",
+      "background": "Blind technologist. BS and MS in Computer Science from Stanford. Worked at IBM, Uber and Microsoft. First blind student in India to study science in high school, after challenging the CBSE. Awards: Queen's Young Leader (2016), India's National Award for Empowerment of PwDs, UN Young Leader for the SDGs, Echoing Green Global Fellow (2024, listed under 'Global Network of Young Persons with Disabilities LLC', Bellevue, US), National Geographic Young Explorer, D-30 Disability Impact List (2022).",
+      "full_time": "Likely",
+      "full_time_evidence": "He is named Co-founder & CEO of I-Stem in Dec 2026 (CSRBox) and was at the AI for Good summit for I-Stem in Jul 2025. His public bios list no outside employer. However, he is US-based (Bellevue) and is also the public founder of NClude (US 501(c)(3)) and of GNYPWD (US LLC, the Echoing Green fellowship vehicle). His time is likely full-time on this family of entities but split between the US and India.",
+      "sources": [
+        "https://www.inclusivestem.org/about-us",
+        "https://fellows.echoinggreen.org/?p=4771",
+        "https://nclude.ai/about",
+        "https://mydiversability.com/d30-2022-honorees/kartik-sawhney",
+        "https://www.csrbox.org/India_CSR_news_I-Stem-Highlights-Responsible-AI-and-Disability-Inclusion-at-Purple-Fest-2026_3524",
+        "https://qorpiq.com/company/inclusive-science-technology-engineering-and-mathematics-foundation/U80902DL2019NPL351194"
+      ]
+    },
+    {
+      "name": "Shakul (Raj) Sonker",
+      "role": "Co-founder & COO (MCA director, DIN 09085344, likely appointed c.2021 judging by the DIN series)",
+      "linkedin": "Not found in search snippets",
+      "background": "Blind computer engineer with ML engineering experience (AIM 2024). Studied Mathematics at Ashoka University (UG class of 2018) and did the Young India Fellowship (2019). Started I-STEM as a self-advocacy group at Ashoka. Has led accessibility projects with UNICEF, UNDP and the UK FCDO. Represents I-Stem at Empower 2026 (IIT Delhi) and Charcha 2026.",
+      "full_time": "Likely",
+      "full_time_evidence": "I-Stem COO is the only current role in his site bio and Ashoka alumni listings. He speaks for I-Stem at 2026 events (Sep and Oct 2026 blog posts). No explicit 'full-time' statement was found.",
+      "sources": [
+        "https://www.inclusivestem.org/about-us",
+        "https://www.ashoka.edu.in/making-digital-infrastructure-accessible-usable-and-consumable/",
+        "https://www.ashoka.edu.in/wp-content/uploads/2024/02/Ashoka-Alumni-Book_final3-1.pdf",
+        "https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/",
+        "https://www.inclusivestem.org/blog"
+      ]
+    },
+    {
+      "name": "Akashdeep Bansal",
+      "role": "Co-founder (per Ashoka University) and MCA promoter-director (DIN 08477633)",
+      "linkedin": "Not found",
+      "background": "PhD, IIT Delhi. Accessibility researcher with a focus on blindness and low vision (NCERT CIET slides list him at IIT Delhi and I-Stem). Since about 2024 he has been the founder of SaralX, an accessibility-services company (Jio Institute, 2 Aug 2024).",
+      "full_time": "No",
+      "full_time_evidence": "He runs his own company, SaralX (Jio Institute, Aug 2024). He is not on I-Stem's current about page. He is still listed as a director on the MCA mirror (Mar 2026).",
+      "sources": [
+        "https://www.ashoka.edu.in/making-digital-infrastructure-accessible-usable-and-consumable/",
+        "https://jioinstitute.edu.in/news-stories/accessibility-akashdeep",
+        "https://qorpiq.com/company/inclusive-science-technology-engineering-and-mathematics-foundation/U80902DL2019NPL351194"
+      ]
+    },
+    {
+      "name": "Sunil Choudhary",
+      "role": "Co-founder (named only by Ashoka University)",
+      "linkedin": "Not found",
+      "background": "Unknown. No public bio connected to I-Stem was found. He is not an MCA director and is not on the current about page.",
+      "full_time": "Unclear",
+      "full_time_evidence": "No current role at I-Stem is evidenced. He is probably an early co-founder of the student advocacy group.",
+      "sources": [
+        "https://www.ashoka.edu.in/making-digital-infrastructure-accessible-usable-and-consumable/"
+      ]
+    },
+    {
+      "name": "Paras Jain",
+      "role": "Promoter-director at incorporation (MCA, DIN 08477635); not described publicly as a co-founder",
+      "linkedin": "Not found",
+      "background": "Unknown. No public source links him to I-Stem beyond the registry.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Registry listing only (T1 mirror).",
+      "sources": [
+        "https://qorpiq.com/company/inclusive-science-technology-engineering-and-mathematics-foundation/U80902DL2019NPL351194"
+      ]
+    }
+  ],
+  "contact": "info@inclusivestem.org (site footer and about page); phone +91 8035737222; contact form on inclusivestem.org. NClude (US): team@nclude.ai",
+  "funding_backers": "UNICEF Innovation Fund (about USD 100K, 2020, its first investor); Microsoft AI for Accessibility grant (iScribe, with Inable); GSMA Innovation Fund for Assistive Tech (Jul 2021); Meta-sponsored 'Pragati: AI for Impact' 2025-26 cohort, run by The/Nudge Institute (Feb 2025, 9 of 106); AWS-Deloitte Social Entrepreneur Accelerator (May 2025); also named: Bosch, National Geographic Society, TCS Foundation, Digital Impact Square, Stanford StartX. NClude lists Meta, Microsoft, Google, AWS, OpenAI, Bosch, Morgan Stanley and Goldman Sachs as funders or supporters. No FCRA or financial figures were retrieved.",
+  "team_size": "11-50 (GSMA profile, undated; Wellfound shows 1-10, likely stale). Named staff beyond the founders: Akshay Jain (Director of Programmes) and Mohit Singh (Project Lead). The GitHub org shows 4 public members.",
+  "reach_metrics": "125,000+ registered users, 70+ partner NGOs and 2.3M+ pages made accessible (Dec 2026); 50,000+ PwDs impacted, 18,000+ jobs accessed, $150K+ earned and 15 states (homepage); 64,000+ served directly across the US and India (NClude); 6 Nclude AI Labs in 4 states (Oct 2026). All self-reported.",
+  "recent_activity": "1 Dec 2026: istem-accessibility-benchmark pushed to GitHub. 3 Dec 2026: Purple Fest 2026 Responsible AI dialogue and AI Challenge with NAB and DEPwD. 2 Oct 2026: Nclude AI Lab MoU with NAB Himachal Pradesh. 19 Oct 2026: Fellowship 2026 cohort announced (18 of 200+ applicants).",
+  "red_flags": [
+    "Entity overlap with a US non-profit: nclude.ai presents NClude as a US 501(c)(3) 'founded by Kartik Sawhney' running the same programs (Access/Learning/Earning 4 All) and reports combined US+India metrics. It is unclear which entity owns the IP, code and funding, and how much of the work and money flows through the Indian Section 8 company. Confirm before incubation.",
+    "The CEO is US-based (Bellevue, WA). The India operation appears to be led day-to-day by COO Shakul Sonker and Director of Programmes Akshay Jain.",
+    "Reach figures are self-reported and inconsistent (50K impacted vs 64K served vs 125K registered). The '20M+ PwDs' Sugamya Bharat figure is the app's addressable population, not I-Stem's users.",
+    "Founder roster differs by source: Ashoka names 4 co-founders (Sonker, Sawhney, Choudhary, Bansal); the MCA lists Paras Jain as a promoter-director; one co-founder-director (Bansal) now runs a separate accessibility company, SaralX.",
+    "The privacy policy uses uploaded user documents and media to train models by default (opt-out only)."
+  ],
+  "insights": [
+    "Already in The Nudge's orbit: I-Stem was selected for the Meta-sponsored 'Pragati: AI for Impact' 2025-26 cohort powered by The/Nudge Institute. Check internally whether it is a current or past Pragati grantee before outreach. It may be ineligible or redundant, or it may be a warm lead with a known relationship owner.",
+    "Its newest asset is an open disability AI benchmark (GitHub, Dec 2026) framed on India's AI Governance Guidelines, with DEPwD and NAB as event partners. This is a distinctive 'responsible AI as a public good' angle that would make a strong outreach hook and could become a reference responsible-AI case for the cohort.",
+    "Its strategy has moved from a document-conversion B2B SaaS model (2020-22) to free voice-first offline delivery (IVR and the iTutor tutor that works on an ordinary phone call without internet, Nclude AI Labs in schools for the blind). Outreach should engage Shakul Sonker (India operations) as well as Kartik Sawhney, and ask how the India entity relates to NClude US."
+  ],
+  "level2_carryover": {
+    "L1": "Pass: a Section 8 company (NPL CIN) per the MCA mirror.",
+    "L2_age": "Pass: incorporated 11 Jun 2019. Activity began informally in late 2017/2018 as a student advocacy group, which does not count under the criteria.",
+    "L2_not_incubator": "Pass",
+    "L2_schedule_vii": "Pass: (ii) special education and vocational skills for the differently abled; (iii) inequalities"
+  },
+  "source_tiers": {
+    "T1": [
+      "https://qorpiq.com/company/inclusive-science-technology-engineering-and-mathematics-foundation/U80902DL2019NPL351194",
+      "https://tofler.in/inclusive-science-technology-engineering-and-mathematics-foundation/company/U80902DL2019NPL351194"
+    ],
+    "T2": [
+      "https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/",
+      "https://www.unicef.org/innovation/innovation-fund-i-stem",
+      "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/digital-grantees-portfolio/i-stem/",
+      "https://fellows.echoinggreen.org/?p=4771",
+      "https://www.csrbox.org/India_CSR_news_I-Stem-Highlights-Responsible-AI-and-Disability-Inclusion-at-Purple-Fest-2026_3524",
+      "https://www.ashoka.edu.in/making-digital-infrastructure-accessible-usable-and-consumable/",
+      "https://jioinstitute.edu.in/news-stories/accessibility-akashdeep",
+      "https://solve.mit.edu/solutions/47466"
+    ],
+    "T3": [
+      "https://www.inclusivestem.org/",
+      "https://nclude.ai/",
+      "https://github.com/I-Stem"
+    ]
+  },
+  "unverified": "Tofler and the GSMA page returned 403, so their facts come from search snippets. The PIB Sugamya Bharat release returned 403 and I-Stem's role there is confirmed only by I-Stem and CSRBox. No LinkedIn URLs were found for any founder. NGO Darpan, 12A/80G and FCRA were not independently checked in this pass. Financials were not retrieved.",
+  "assessed_on": "2026-12-08"
+}
