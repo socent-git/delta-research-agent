@@ -16,6 +16,7 @@ export const meta = {
 // args: {
 //   scanId, today (YYYY-MM-DD), criteriaPath   – required
 //   batchFiles: string[]        – repo paths of pre-built org batches (JSON arrays of {name, website, funders, listing, source_url})
+//   filePrefix?: string        – label prefix for batchFiles groups (default 'file')
 //   knownNames: string[]        – names already in batchFiles (for de-duplication of harvested orgs)
 //   harvest: [{id, name, portfolio_url, notes}] – portfolios to harvest in this run
 //   gateBatch: number           – orgs per gate agent for harvested orgs (default 8)
@@ -392,7 +393,7 @@ harvests.forEach((h, i) => {
 log(`Harvested orgs to screen: ${fresh.length}; duplicates of known orgs: ${dupes.length}; no Indian presence per funder listing (eliminated at L1): ${skippedNonIndia.length}`)
 
 const batches = [
-  ...(A.batchFiles || []).map((file, i) => ({ file, label: `file-${pad(i + 1)}` })),
+  ...(A.batchFiles || []).map((file, i) => ({ file, label: `${A.filePrefix || 'file'}-${pad(i + 1)}` })),
   ...chunk(fresh, GB).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'harvest'}-${pad(i + 1)}` })),
 ]
 log(`Gate batches: ${batches.length}`)
