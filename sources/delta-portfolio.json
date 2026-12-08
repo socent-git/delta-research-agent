@@ -1,0 +1,722 @@
+[
+ {
+  "name": "Mangai",
+  "year": "2026",
+  "link": "https://thedelta.org.in/startup_cards/mangai/",
+  "tags": []
+ },
+ {
+  "name": "SLAM Labs",
+  "year": "2024",
+  "link": "https://thedelta.org.in/startup_cards/slam-labs/",
+  "tags": []
+ },
+ {
+  "name": "Shifu",
+  "year": "2025",
+  "link": "https://thedelta.org.in/startup_cards/shifu/",
+  "tags": []
+ },
+ {
+  "name": "Sama",
+  "year": "2024",
+  "link": "https://thedelta.org.in/startup_cards/sama/",
+  "tags": []
+ },
+ {
+  "name": "Jann16",
+  "year": "2026",
+  "link": "https://thedelta.org.in/startup_cards/jann16/",
+  "tags": []
+ },
+ {
+  "name": "Step Ahead India",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/step-ahead-india/",
+  "tags": []
+ },
+ {
+  "name": "SAMAVESH",
+  "year": "2011",
+  "link": "https://thedelta.org.in/startup_cards/samavesh/",
+  "tags": []
+ },
+ {
+  "name": "Project EduAccess",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/project-eduaccess/",
+  "tags": []
+ },
+ {
+  "name": "Polygnan",
+  "year": "2025",
+  "link": "https://thedelta.org.in/startup_cards/polygnan/",
+  "tags": []
+ },
+ {
+  "name": "Panaah Communities",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/panaah-communities/",
+  "tags": []
+ },
+ {
+  "name": "Gramiyo Foundation",
+  "year": "2025",
+  "link": "https://thedelta.org.in/startup_cards/gramiyo-foundation/",
+  "tags": []
+ },
+ {
+  "name": "CodeYogi Foundation",
+  "year": "2025",
+  "link": "https://thedelta.org.in/startup_cards/codeyogi-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Aruna Mithlesh Foundation",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/aruna-mithlesh-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Akam Foundation",
+  "year": "2022",
+  "link": "https://thedelta.org.in/startup_cards/akam-foundation/",
+  "tags": []
+ },
+ {
+  "name": "NavGurukul",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/navgurukul/",
+  "tags": []
+ },
+ {
+  "name": "Muskaan Dreams",
+  "year": "2014",
+  "link": "https://thedelta.org.in/startup_cards/muskaan-dreams/",
+  "tags": []
+ },
+ {
+  "name": "MukkaMaar",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/mukkamaar/",
+  "tags": []
+ },
+ {
+  "name": "MOWO",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/mowo/",
+  "tags": []
+ },
+ {
+  "name": "Mitti Cafe",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/mitti-cafe/",
+  "tags": []
+ },
+ {
+  "name": "Labhya Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/labhya-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Khushi Baby",
+  "year": "2014",
+  "link": "https://thedelta.org.in/startup_cards/khushi-baby/",
+  "tags": []
+ },
+ {
+  "name": "Khetee",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/khetee/",
+  "tags": []
+ },
+ {
+  "name": "Karya",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/karya/",
+  "tags": []
+ },
+ {
+  "name": "Karghewale",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/karghewale/",
+  "tags": []
+ },
+ {
+  "name": "Kaarigar Clinic",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/kaarigar-clinic/",
+  "tags": []
+ },
+ {
+  "name": "Jaljeevika",
+  "year": "2013",
+  "link": "https://thedelta.org.in/startup_cards/jaljeevika/",
+  "tags": []
+ },
+ {
+  "name": "Involve Education",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/involve-education/",
+  "tags": []
+ },
+ {
+  "name": "Intelehealth",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/intelehealth/",
+  "tags": []
+ },
+ {
+  "name": "Indian School of Democracy",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/indian-school-of-democracy/",
+  "tags": []
+ },
+ {
+  "name": "Inclusive Divyangjan Entrepreneur Association (IDEA)",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/inclusive-divyangjan-entrepreneur-association-idea/",
+  "tags": []
+ },
+ {
+  "name": "IDR",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/idr/",
+  "tags": []
+ },
+ {
+  "name": "i-Saksham",
+  "year": "2015",
+  "link": "https://thedelta.org.in/startup_cards/i-saksham/",
+  "tags": []
+ },
+ {
+  "name": "I Stem",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/i-stem/",
+  "tags": []
+ },
+ {
+  "name": "Humsafer Driver Safety Foundation",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/humsafer-driver-safety-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Green Communities Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/green-communities-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Gramhal Rural Development Foundation",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/gramhal-rural-development-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Rocket Learning",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/rocket-learning/",
+  "tags": []
+ },
+ {
+  "name": "RightWalk Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/rightwalk-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Reap Benefit",
+  "year": "2013",
+  "link": "https://thedelta.org.in/startup_cards/reap-benefit/",
+  "tags": []
+ },
+ {
+  "name": "Raised Lines Foundation",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/raised-lines-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Protsahan India Foundation",
+  "year": "2010",
+  "link": "https://thedelta.org.in/startup_cards/protsahan-india-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Prosperiti",
+  "year": "2022",
+  "link": "https://thedelta.org.in/startup_cards/prosperiti/",
+  "tags": []
+ },
+ {
+  "name": "Project Potential",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/project-potential/",
+  "tags": []
+ },
+ {
+  "name": "Project Deep",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/project-deep/",
+  "tags": []
+ },
+ {
+  "name": "Plio",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/plio/",
+  "tags": []
+ },
+ {
+  "name": "Pi Jam",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/pi-jam-2/",
+  "tags": []
+ },
+ {
+  "name": "Pleqsus",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/pi-jam/",
+  "tags": []
+ },
+ {
+  "name": "Peepul",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/peepul/",
+  "tags": []
+ },
+ {
+  "name": "Outlawed",
+  "year": "2022",
+  "link": "https://thedelta.org.in/startup_cards/outlawed/",
+  "tags": []
+ },
+ {
+  "name": "Opengrad",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/opengrad/",
+  "tags": []
+ },
+ {
+  "name": "Online Saathi",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/online-saathi/",
+  "tags": []
+ },
+ {
+  "name": "Netri",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/netri/",
+  "tags": []
+ },
+ {
+  "name": "Misfyt Trans Youth Foundation",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/misfyt-trans-youth-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Meraki",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/meraki/",
+  "tags": []
+ },
+ {
+  "name": "Margshala (formerly India & Bharat Together \u2013 IABT)",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/margshala-formerly-india-bharat-together-iabt/",
+  "tags": []
+ },
+ {
+  "name": "Manzil Mystics",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/manzil-mystics/",
+  "tags": []
+ },
+ {
+  "name": "Manush Labs",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/manush-labs/",
+  "tags": []
+ },
+ {
+  "name": "Mantra4Change",
+  "year": "2013",
+  "link": "https://thedelta.org.in/startup_cards/mantra4change/",
+  "tags": []
+ },
+ {
+  "name": "MakerGhat",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/makerghat/",
+  "tags": []
+ },
+ {
+  "name": "Madhi Foundation",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/madhi-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Lighthouse Communities",
+  "year": "2011",
+  "link": "https://thedelta.org.in/startup_cards/lighthouse-communities/",
+  "tags": []
+ },
+ {
+  "name": "LevelUp Lifeskills Foundation",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/levelup-lifeskills-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Leadership for Equity",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/leadership-for-equity/",
+  "tags": []
+ },
+ {
+  "name": "Launch Girls",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/launch-girls/",
+  "tags": []
+ },
+ {
+  "name": "Saarthi",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/saarthi/",
+  "tags": []
+ },
+ {
+  "name": "Tech4Good",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/tech4good/",
+  "tags": []
+ },
+ {
+  "name": "Tapasya",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/tapasya/",
+  "tags": []
+ },
+ {
+  "name": "SwaTaleem Foundation",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/swataleem-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Svatanya Foundation",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/svatanya-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Suvita",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/suvita/",
+  "tags": []
+ },
+ {
+  "name": "STEP",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/step/",
+  "tags": []
+ },
+ {
+  "name": "Srujna",
+  "year": "2011",
+  "link": "https://thedelta.org.in/startup_cards/srujna/",
+  "tags": []
+ },
+ {
+  "name": "Sol\u2019s Arc",
+  "year": "2003",
+  "link": "https://thedelta.org.in/startup_cards/sols-arc/",
+  "tags": []
+ },
+ {
+  "name": "Slam Out Loud",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/slam-out-loud/",
+  "tags": []
+ },
+ {
+  "name": "Skilled Samaritan Foundation (SSF)",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/skilled-samaritan-foundation-ssf/",
+  "tags": []
+ },
+ {
+  "name": "Shiksharth",
+  "year": "",
+  "link": "https://thedelta.org.in/startup_cards/shiksharth/",
+  "tags": []
+ },
+ {
+  "name": "Sauramandala",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/sauramandala/",
+  "tags": []
+ },
+ {
+  "name": "Saturday Art Class",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/saturday-art-class/",
+  "tags": []
+ },
+ {
+  "name": "Sarvodaya Social Development Foundation",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/sarvodaya-social-development-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Sajhe Sapne",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/sajhe-sapne/",
+  "tags": []
+ },
+ {
+  "name": "BillionBricks",
+  "year": "2013",
+  "link": "https://thedelta.org.in/startup_cards/billionbricks/",
+  "tags": []
+ },
+ {
+  "name": "Barabari Collective",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/barabari-collective/",
+  "tags": []
+ },
+ {
+  "name": "Baeru Collective",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/baeru-collective/",
+  "tags": []
+ },
+ {
+  "name": "Ayang Trust",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/ayang-trust/",
+  "tags": []
+ },
+ {
+  "name": "Ava Creations Social Impact Foundation",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/ava-creations-social-impact-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Asude Foundation",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/asude-foundation/",
+  "tags": []
+ },
+ {
+  "name": "AquaSafi Rural Development Foundation (ASRDF)",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/aquasafi-rural-development-foundation-asrdf/",
+  "tags": []
+ },
+ {
+  "name": "Anthill Creations",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/anthill-creations/",
+  "tags": []
+ },
+ {
+  "name": "Anahata United Efforts Foundation",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/anahata-united-efforts-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Anahad Foundation",
+  "year": "2013",
+  "link": "https://thedelta.org.in/startup_cards/anahad-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Alokit",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/alokit/",
+  "tags": []
+ },
+ {
+  "name": "Alohomora",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/alohomora/",
+  "tags": []
+ },
+ {
+  "name": "Akshar Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/akshar-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Ahara",
+  "year": "2023",
+  "link": "https://thedelta.org.in/startup_cards/ahara/",
+  "tags": []
+ },
+ {
+  "name": "Agro Rangers",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/agro-rangers/",
+  "tags": []
+ },
+ {
+  "name": "Adalat AI",
+  "year": "2024",
+  "link": "https://thedelta.org.in/startup_cards/adalat-ai/",
+  "tags": []
+ },
+ {
+  "name": "Aaroogya Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/aaroogya-foundation-2/",
+  "tags": []
+ },
+ {
+  "name": "200 Million Artisans",
+  "year": "2024",
+  "link": "https://thedelta.org.in/startup_cards/200-million-artisans-2/",
+  "tags": []
+ },
+ {
+  "name": "Gram Shree",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/gram-shree/",
+  "tags": []
+ },
+ {
+  "name": "Foundation for Environmental Monitoring",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/foundation-for-environmental-monitoring/",
+  "tags": []
+ },
+ {
+  "name": "Fortify Health",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/fortify-health/",
+  "tags": []
+ },
+ {
+  "name": "FMCH",
+  "year": "2006",
+  "link": "https://thedelta.org.in/startup_cards/fmch/",
+  "tags": []
+ },
+ {
+  "name": "Farmers for Forests",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/farmers-for-forests/",
+  "tags": []
+ },
+ {
+  "name": "Esther",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/esther/",
+  "tags": []
+ },
+ {
+  "name": "Energy Harvest",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/energy-harvest/",
+  "tags": []
+ },
+ {
+  "name": "Eklavya India Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/eklavya-india-foundation/",
+  "tags": []
+ },
+ {
+  "name": "Ekibeki",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/ekibeki/",
+  "tags": []
+ },
+ {
+  "name": "DK Health Access",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/dk-health-access/",
+  "tags": []
+ },
+ {
+  "name": "Dakshas",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/dakshas/",
+  "tags": []
+ },
+ {
+  "name": "Clic",
+  "year": "2021",
+  "link": "https://thedelta.org.in/startup_cards/clic/",
+  "tags": []
+ },
+ {
+  "name": "Civis",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/civis/",
+  "tags": []
+ },
+ {
+  "name": "Change With One Foundation (Simplyblood)",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/change-with-one-foundation-simplyblood/",
+  "tags": []
+ },
+ {
+  "name": "Chalo Network",
+  "year": "2018",
+  "link": "https://thedelta.org.in/startup_cards/chalo-network/",
+  "tags": []
+ },
+ {
+  "name": "Built Empathy",
+  "year": "2019",
+  "link": "https://thedelta.org.in/startup_cards/built-empathy/",
+  "tags": []
+ },
+ {
+  "name": "Bridges of Sports",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/bridges-of-sports/",
+  "tags": []
+ },
+ {
+  "name": "Aavishkaar",
+  "year": "2014",
+  "link": "https://thedelta.org.in/startup_cards/aavishkaar-2/",
+  "tags": []
+ },
+ {
+  "name": "Aavishkaar",
+  "year": "2016",
+  "link": "https://thedelta.org.in/startup_cards/aavishkaar/",
+  "tags": [
+   "has-post-thumbnail"
+  ]
+ },
+ {
+  "name": "Aaroogya Foundation",
+  "year": "2017",
+  "link": "https://thedelta.org.in/startup_cards/aaroogya-foundation/",
+  "tags": [
+   "has-post-thumbnail"
+  ]
+ },
+ {
+  "name": "200 Million Artisans",
+  "year": "2020",
+  "link": "https://thedelta.org.in/startup_cards/200-million-artisans/",
+  "tags": [
+   "has-post-thumbnail"
+  ]
+ }
+]

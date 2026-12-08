@@ -16,6 +16,7 @@ export const meta = {
 // args: {
 //   scanId, today (YYYY-MM-DD), criteriaPath   – required
 //   batchFiles: string[]        – repo paths of pre-built org batches (JSON arrays of {name, website, funders, listing, source_url})
+//   excludeNames?: string[]     – orgs never to advance (e.g. the program team's own alumni/portfolio)
 //   filePrefix?: string        – label prefix for batchFiles groups (default 'file')
 //   knownNames: string[]        – names already in batchFiles (for de-duplication of harvested orgs)
 //   harvest: [{id, name, portfolio_url, notes}] – portfolios to harvest in this run
@@ -114,6 +115,8 @@ const norm = n => (n || '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0
 const dom = u => { const m = (u || '').toLowerCase().match(/^(?:https?:\/\/)?(?:www\.)?([^\/?#@]+)/); return m && m[1].includes('.') ? m[1] : '' }
 const chunk = (a, n) => { const o = []; for (let i = 0; i < a.length; i += n) o.push(a.slice(i, i + n)); return o }
 const pad = (i, n = 3) => String(i).padStart(n, '0')
+const EXCL = new Set((A.excludeNames || []).map(norm).filter(Boolean))
+const isExcluded = o => EXCL.has(norm(o.name)) || (o.also_listed_as || []).some(n => EXCL.has(norm(n)))
 
 // ---------------- Similar funders (runs alongside everything else) ----------------
 const RUBRIC = [
@@ -194,8 +197,10 @@ Schedule VII items (i)-(iii)). Try hard to REFUTE those passes. ${CRIT}
 - L1: confirm an Indian non-profit entity actually exists (registry, registration numbers, legal page, funder statement). Is it really a for-profit, a program of an older org, a foreign entity, or a government body?
 - L2 age: the REGISTRATION date of the Indian non-profit entity must be 2016 or later. Look for an older registration of the same entity (earlier name, re-registration),
   or an older Indian non-profit that legally hosts the work. Earlier informal operations, student projects, volunteer phases, foreign parents and pilots do NOT count.
-- L2 other checks: is it actually an incubator/accelerator? Does its real work fall under Schedule VII items (i)-(iii)? ${SCHEDULE_CALIBRATION}
-upheld = true only if L1 and every L2 check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
+- L2 incubator: is its primary model actually incubating/accelerating/investing in other ventures? If so, it fails.
+- Schedule VII items (i)-(iii) is a FLAG ONLY (the program team reviews it later): comment on it in L2_note, but NEVER overturn or set L2 = Fail because of it. ${SCHEDULE_CALIBRATION}
+L1 (registered Indian non-profit) and age (registration 2016+) are HARD gates; the incubator check also eliminates. Set L2 = "Pass" unless age or incubator fails.
+upheld = true only if L1, age and the incubator check survive. Put the reason for any L2 failure in L2_note. Otherwise give the corrected L1/L2 status with the source.
 FIRST-SCREEN RESULTS: ${JSON.stringify(survivors)}
 ${A.survivorsFile ? `Full first-screen evidence (L1/L2 age) is in ${A.survivorsFile} (repository path).` : ''}
 ${WEB} ${RULES}
@@ -207,7 +212,7 @@ Save your structured result to ${OUT}/verify/${label}.json (create directories),
 
 async function deep(org) {
   const slug = (org.name || 'org').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
-  return agent(`Deep research on one organization that passed Level 1 (registered Indian non-profit) and all of Level 2 (Indian entity registered 2016 or later, not an incubator, Schedule VII (i)-(iii) work). ${CRIT}
+  return agent(`Deep research on one organization that passed the hard gates: Level 1 (registered Indian non-profit) and Level 2 (Indian entity registered 2016 or later, not an incubator). Its Schedule VII (i)-(iii) fit is a separate flag reviewed later; do not let it affect the Level 3 rating. ${CRIT}
 ORGANIZATION: ${JSON.stringify(org)}
 
 PART A – LEVEL 3 (rate it; this RANKS, it never removes):
@@ -251,19 +256,21 @@ const L2X_SCHEMA = {
 async function level2plus(orgs, label) {
   if (!orgs.length) return []
   const res = await agent(`These organizations passed Level 1 and the Level 2 AGE check. ${CRIT}
-Now apply EVERY OTHER Level 2 check in the criteria file (all checks of Level 2 except L2.age). Currently these include:
+HARD GATES (decided by the program team): Level 1 (registered Indian non-profit) and the AGE check are the only hard eliminations, plus L2.not_incubator.
+Schedule VII is NOT an elimination: it is a FLAG the program team will review later. Now apply the remaining Level 2 checks:
 - L2.not_incubator: FAIL if the organization's primary model is incubating, accelerating or investing in other ventures/organizations
   (incubators, accelerators, venture-philanthropy platforms, technology business incubators, including government-promoted ones). Running its own
   fellowship or capacity-building program for its own beneficiaries is not incubation.
-- L2.schedule_vii: PASS if a core program substantially falls under Schedule VII (Companies Act, 2013) item (i) hunger/poverty/malnutrition/health care/
+- L2.schedule_vii (FLAG ONLY, never eliminates): "Pass" if a core program substantially falls under Schedule VII (Companies Act, 2013) item (i) hunger/poverty/malnutrition/health care/
   sanitation/safe drinking water, (ii) education/special education/vocational skills/livelihood enhancement, or (iii) gender equality/women's
   empowerment/homes and hostels for women, orphans and seniors/reducing inequalities faced by socially and economically backward groups.
-  FAIL if the work is only under other items (environment/agroforestry/water conservation (iv), heritage (v), research & incubators (ix), rural development (x), etc.)
+  "Flag: outside (i)-(iii)" if the work is only under other items (environment/agroforestry/water conservation (iv), heritage (v), research & incubators (ix), rural development (x), etc.)
   or outside Schedule VII (philanthropy infrastructure, think-tank only). Use "Pass (flagged: secondary area)" when (i)-(iii) is a significant but secondary area.
   Name the exact item(s) in schedule_items (e.g. "(i) preventive health care; (iii) inequalities") and justify from what the organization actually does.
 ${SCHEDULE_CALIBRATION}
-Understand each organization's actual programs from its website and reliable sources; do not keyword-match. outcome = "Advance" only if ALL these checks pass
-(a flagged secondary-area pass counts as a pass); otherwise "Eliminated at L2" with the reason. "Unclear" on any check also means eliminated, flagged in the reason.
+Understand each organization's actual programs from its website and reliable sources; do not keyword-match. outcome = "Advance" unless the organization is clearly an incubator/accelerator
+("Eliminated at L2" with the reason). Schedule VII results of any kind (Pass, secondary area, outside (i)-(iii), unclear) ALWAYS advance; record the flag and
+reasoning in schedule_vii/schedule_note so the team can review it. If the incubator question is genuinely unclear, advance and flag it in the reason.
 ORGANIZATIONS: ${JSON.stringify(orgs)}
 ${A.survivorsFile ? `Full first-screen evidence for these organizations is in ${A.survivorsFile} (repository path).` : ''}
 ${WEB} ${RULES}
@@ -306,7 +313,11 @@ async function processBatch(batch, label) {
   return afterGate(ageOk, label, gated.length)
 }
 
-async function afterGate(ageOk, label, screenedCount) {
+async function afterGate(ageOk0, label, screenedCount) {
+  // The program team's own portfolio (alumni and current cohorts) is never an outreach target.
+  const ageOk = ageOk0.filter(a => !isExcluded(a))
+  const alumni = ageOk0.filter(a => isExcluded(a)).map(a => a.name)
+  if (alumni.length) log(`${label}: skipped (already in the program team's portfolio): ${alumni.join(', ')}`)
   const l2 = await level2plus(ageOk, label)
   const adv = ageOk.filter(a => { const r = l2.find(x => norm(x.name) === norm(a.name)); return r && r.outcome === 'Advance' })
     .map(a => ({ ...a, level2plus: l2.find(x => norm(x.name) === norm(a.name)) }))

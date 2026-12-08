@@ -7,7 +7,8 @@ purpose: >
   the portfolios of ACT Grants, DRK Foundation, the Gates Foundation and the Koita Foundation.
   Founders of qualifying organizations are profiled as the second part of the research.
 
-order: sequential   # Level 1 -> Level 2 -> Level 3; failing Level 1 or Level 2 eliminates
+order: sequential   # Level 1 -> Level 2 -> Level 3; failing Level 1, L2 age or L2 not-incubator eliminates (Schedule VII = flag)
+exclude: sources/delta-portfolio.json   # the program team's own portfolio/alumni are never outreach targets
 
 levels:
   - level: 1
@@ -30,7 +31,7 @@ levels:
 
   - level: 2
     name: "Age, not an incubator, Schedule VII (i)-(iii) area"
-    gate: hard   # all three checks must pass (redefined by the program team on 2026-12-07)
+    gate: hard   # age and not-incubator eliminate; Schedule VII is a FLAG only (program team, 2026-12-08: "non profit pass and age is a hard pass - schedules u can work around; we can check that later")
     unknown_policy: eliminate_and_flag
     checks:
       - id: L2.age
@@ -47,6 +48,7 @@ levels:
         pass_definition: "Its own work is delivering a solution or program. Running a fellowship or capacity-building program for its own beneficiaries is fine."
         fail_definition: "Its primary model is incubating, accelerating or investing in other ventures or organizations (incubators, accelerators, venture-philanthropy platforms, technology business incubators, including government-promoted ones)."
       - id: L2.schedule_vii
+        eliminates: false   # flag only since 2026-12-08; reviewed later by the program team
         question: "Does its work fall under activities (i), (ii) or (iii) of Schedule VII of the Companies Act, 2013?"
         pass_definition: >
           A core program substantially falls under:

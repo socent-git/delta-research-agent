@@ -45,6 +45,11 @@ def load(p: Path):
         return None
 
 
+def results(p: Path, key: str = "results") -> list:
+    d = load(p)
+    return d if isinstance(d, list) else (d or {}).get(key, [])
+
+
 def files(sub: str):
     d = root / sub
     return sorted(d.glob("*.json"), key=lambda p: p.stat().st_mtime) if d.exists() else []  # later runs override earlier ones
@@ -76,12 +81,17 @@ def dom(u: str) -> str:
 
 # ---------------- assemble organization records ----------------
 orgs: dict[str, dict] = {}
+SHARED_DOMAINS = {"tatatrusts.org", "gatesfoundation.org", "linkedin.com", "facebook.com", "give.do", "csrbox.org", "guidestar.org", "ngodarpan.gov.in"}
 
 
 def key_for(name: str, website: str = "") -> str:
     n, d, al = norm(name), dom(website), aliases(name)
+    for k, o in orgs.items():  # a name/alias match wins over a shared domain (e.g. two Tata Trusts share tatatrusts.org)
+        if al & o["_aliases"]:
+            o["_aliases"] |= al
+            return k
     for k, o in orgs.items():
-        if (al & o["_aliases"]) or (d and o["_dom"] == d):
+        if d and o["_dom"] == d and not (n and o["_norm"] and n != o["_norm"] and d in SHARED_DOMAINS):
             o["_aliases"] |= al
             return k
     return n or d or name
@@ -129,7 +139,7 @@ for f in files("harvest"):
                        L1_source=o.get("profile_url") or "", Method="Rule (funder listing)")
 
 for f in files("gate"):
-    for r in (load(f) or {}).get("results", []):
+    for r in results(f):
         upsert(r["name"], r.get("website", ""), OrgType=r.get("org_type"), L1=r.get("L1"), L1_form=r.get("L1_legal_form"),
                L1_evidence=r.get("L1_evidence"), L1_source=r.get("L1_source"), L1_tier=r.get("L1_tier"),
                L2=r.get("L2"), Founded=r.get("L2_founded"), L2_evidence=r.get("L2_evidence"), L2_source=r.get("L2_source"),
@@ -137,7 +147,7 @@ for f in files("gate"):
                Outcome=r.get("outcome"), Reason=r.get("reason"), Method="Researched")
 
 for f in files("reage"):
-    for r in (load(f) or {}).get("results", []):
+    for r in results(f):
         o = upsert(r["name"], r.get("website", ""))
         o.update(L2=r.get("L2"), Founded=f"Registered {r.get('registration_date', '')}" + (f" ({r['entity_name']})" if r.get("entity_name") else ""),
                  L2_evidence=r.get("evidence", "") + (f" · Earlier operations: {r['earlier_operations_note']}" if r.get("earlier_operations_note") else ""),
@@ -149,22 +159,27 @@ for f in files("reage"):
                      Reason=("Indian entity registered before 2016." if r.get("L2") == "Fail" else "Registration date of the Indian entity not verifiable (flag).") + f" {r.get('evidence', '')}")
 
 for f in files("level2plus"):
-    for r in (load(f) or {}).get("results", []):
+    for r in results(f):
         o = upsert(r["name"])
         o.update(L2_incubator=r.get("not_incubator", ""), L2_schedule=r.get("schedule_vii", ""),
                  L2_items=f"{r.get('schedule_items', '')} {('· ' + r['schedule_note']) if r.get('schedule_note') else ''}".strip(),
                  L2_incubator_note=r.get("incubator_note", ""))
-        if r.get("outcome") != "Advance":
-            o.update(L2="Fail", Outcome="Eliminated at L2 (incubator / Schedule VII)", Reason=r.get("reason", ""), Method="Researched")
+        # Since 2026-12-08 only the incubator check eliminates here; Schedule VII is a flag reviewed later by the program team.
+        if r.get("outcome") != "Advance" and str(r.get("not_incubator", "")).startswith("Fail"):
+            o.update(L2="Fail", Outcome="Eliminated at L2 (incubator / accelerator)", Reason=r.get("reason", ""), Method="Researched")
         else:
             o.update(L2="Pass", Outcome="Passed L2; awaiting independent re-check", Reason=r.get("reason", ""))
 
 for f in files("verify"):
-    for r in (load(f) or {}).get("reviews", []):
+    for r in results(f, "reviews"):
         o = upsert(r["name"])
         if r.get("upheld") and r.get("L1") == "Pass" and r.get("L2") == "Pass":
             o["Verified"] = "Upheld"
             o["Outcome"], o["Reason"] = "Passed L1 + L2 (re-checked); awaiting Level 3", r.get("reason", "")
+        elif r.get("L1") == "Pass" and re.search(r"schedule", r.get("L2_note", "") + r.get("reason", ""), re.I) \
+                and not re.search(r"age (fails|challenged)|before 2016|incubat|accelerat", r.get("L2_note", "") + r.get("reason", ""), re.I):
+            o["Verified"] = "Upheld (Schedule VII flagged)"  # Schedule VII no longer eliminates
+            o["Outcome"], o["Reason"] = "Passed L1 + L2 (re-checked); awaiting Level 3", f"Schedule VII flag from re-check: {r.get('L2_note', '')}"
         else:
             o["Verified"] = "Overturned"
             o.update(L1=r.get("L1") or o.get("L1"), L2=r.get("L2") or o.get("L2"))
@@ -185,6 +200,8 @@ for f in files("deep"):
         continue
     o = upsert(d["name"], d.get("website", ""))
     o.update(Deep=d, L3=d.get("L3_rating"), Outcome="Qualified (L1 + L2 pass)")
+    if d.get("name") and len(d["name"]) <= 70 and len(d["name"]) > len(o["Organization"]) and not o["Organization"].startswith(("Centre", "Health")):
+        o["Organization"] = d["name"]  # fuller, more recognisable name from the deep research (e.g. "Generation" -> "Generation: You Employed (Generation India Foundation)")
     if d.get("one_liner"):
         o["OneLiner"] = d["one_liner"]
     if d.get("hq"):
@@ -193,8 +210,58 @@ for f in files("deep"):
         founders_rows.append([o["Organization"], p.get("name"), p.get("role"), p.get("linkedin"), p.get("background"),
                               p.get("full_time"), p.get("full_time_evidence"), " | ".join(p.get("sources", [])[:3])])
 
+# ---- consolidate records that turned out to be the same organization (shared alias or own domain) ----
+PROGRESS = ["Qualified", "Passed L1 + L2", "Passed L2", "Eliminated at L2", "Eliminated at L1", "Advance"]
+
+
+def prog(o):
+    out = o.get("Outcome", "")
+    return min([i for i, p in enumerate(PROGRESS) if out.startswith(p)] or [len(PROGRESS)])
+
+
+keys = list(orgs)
+parent = {k: k for k in keys}
+
+
+def find(k):
+    while parent[k] != k:
+        parent[k] = parent[parent[k]]
+        k = parent[k]
+    return k
+
+
+owner: dict[str, str] = {}
+for k in keys:
+    o = orgs[k]
+    for t in {*(("a:" + a) for a in o["_aliases"] | {o["_norm"]} if a), *([("d:" + o["_dom"])] if o["_dom"] and o["_dom"] not in SHARED_DOMAINS else [])}:
+        if t in owner:
+            parent[find(k)] = find(owner[t])
+        else:
+            owner[t] = k
+groups: dict[str, list] = {}
+for k in keys:
+    groups.setdefault(find(k), []).append(k)
+for g in groups.values():
+    if len(g) < 2:
+        continue
+    best = min(g, key=lambda k: prog(orgs[k]))
+    b_ = orgs[best]
+    for k in g:
+        if k == best:
+            continue
+        o = orgs.pop(k)
+        for f in o["funders"]:
+            if f not in b_["funders"]:
+                b_["funders"].append(f)
+        b_["_aliases"] |= o["_aliases"]
+        for kk, v in o.items():
+            if kk not in b_ or b_[kk] in (None, ""):
+                b_[kk] = v
+
 for o in orgs.values():
     o.setdefault("Outcome", "Not screened (no result returned)")
+    if o["Outcome"] == "Advance":
+        o["Outcome"] = "Passed L1 + L2 age; not checked further"
 
 # ---------------- current cohort (the^delta pragati) ----------------
 COHORT = load(Path(__file__).resolve().parent.parent / "sources" / "delta-pragati-cohort.json") or {"cohort": [], "aliases": {}}
@@ -213,6 +280,34 @@ def cohort_of(o) -> str:
 
 for o in orgs.values():
     o["Cohort"] = cohort_of(o)
+
+# ---------------- the^delta's own portfolio (alumni + current cohorts): never outreach targets ----------------
+SRC = Path(__file__).resolve().parent.parent / "sources"
+PORTFOLIO = load(SRC / "delta-portfolio.json") or []
+EXTRA_ALIASES = {  # portfolio name -> legal / alternate names seen in funder portfolios
+    "Farmers for Forests": ["Efficient Ecosystem Protection Association", "Farmers4Forest"], "I Stem": ["ISTEM", "I-Stem", "Inclusive STEM"],
+    "Civis": ["Civic Innovation Foundation"], "Rocket Learning": ["Ekho Foundation"], "MakerGhat": ["Jagritresearch Foundation"],
+    "FMCH": ["Foundation for Mother and Child Health"], "Energy Harvest": ["Energy Harvest Charitable Trust"], "IDR": ["India Development Review"],
+    "Labhya Foundation": ["Labhya"], "i-Saksham": ["i-Saksham Education and Learning Foundation"],
+}
+squash = lambda x: x.replace(" ", "")
+port_keys = {}
+for p in PORTFOLIO:
+    for a in [p["name"], *EXTRA_ALIASES.get(p["name"], [])]:
+        for k in aliases(a):
+            port_keys[squash(k)] = f"Delta portfolio ({p.get('year') or 'year not shown'})"
+for c in COHORT["cohort"]:
+    for a in [c, *COHORT.get("aliases", {}).get(c, [])]:
+        port_keys[squash(norm(a))] = "Current Pragati cohort"
+for o in orgs.values():
+    hits = [port_keys[squash(a)] for a in o["_aliases"] | {norm(o["Organization"])} if squash(a) in port_keys]
+    if o.get("Cohort"):
+        hits.insert(0, "Current Pragati cohort")
+    if hits:
+        o["Delta"] = hits[0]
+        if not o["Outcome"].startswith("Eliminated"):
+            o["ResultBeforeExclusion"] = o["Outcome"]
+            o["Outcome"] = "Excluded: already in the^delta portfolio"
 
 # ---------------- workbook helpers ----------------
 wb = Workbook()
@@ -265,29 +360,32 @@ for i, o in enumerate(qual, 1):
     fnd = d.get("founders", [])
     srcs = list(dict.fromkeys([*tf[2], *tested[2], *rai[2], o.get("L1_source", ""), o.get("L2_source", "")]))
     rows.append([
-        i, o["Organization"], "Yes" if o.get("Cohort") else "", o.get("Website", ""), ", ".join(o["funders"]), o.get("HQ", ""), o.get("OneLiner", ""),
-        o.get("L1_form", ""), o.get("Founded", ""), o.get("L2_items", ""), d.get("L3_rating", ""), d.get("L3_reason", ""),
+        i, o["Organization"], o.get("Website", ""), ", ".join(o["funders"]), o.get("HQ", ""), o.get("OneLiner", ""),
+        o.get("L1_form", ""), o.get("Founded", ""), o.get("L2_schedule", "") or "Not assessed", o.get("L2_items", ""), d.get("L3_rating", ""), d.get("L3_reason", ""),
         f"{tf[0]}: {tf[1]}", f"{tested[0]}: {tested[1]}", d.get("reach_metrics", ""), f"{rai[0]}: {rai[1]}",
         "\n".join(f"{p.get('name')} ({p.get('role')})" for p in fnd),
         "\n".join(f"{p.get('name')}: {p.get('full_time')}" for p in fnd),
         d.get("contact", ""), d.get("funding_backers", ""), d.get("team_size", ""), d.get("recent_activity", ""),
         "\n".join(d.get("insights", [])), "\n".join(d.get("red_flags", [])), "\n".join(s for s in srcs if s)[:2000],
     ])
-hdr = ["#", "Organization", "Already in cohort", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded (L2)", "Schedule VII area (L2)",
+hdr = ["#", "Organization", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded / registered (L2)", "Schedule VII flag (review later)", "Schedule VII item(s)",
        "L3 rating", "L3 reasoning", "Tech-first", "Solution tested", "Reach / scale", "Responsible AI",
        "Founders", "Full-time?", "Contact", "Funding / backers", "Team size", "Recent activity", "Insights for outreach",
        "Red flags", "Key sources"]
-table(ws, hdr, rows, [5, 24, 10, 26, 18, 16, 40, 18, 14, 30, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
-      link_cols=(4,), status_cols=(11, 13, 14, 16))
+table(ws, hdr, rows, [5, 24, 26, 18, 16, 40, 18, 16, 16, 30, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
+      link_cols=(3,), status_cols=(9, 11, 13, 14, 16))
 
 # ---------------- Founders ----------------
 ws = wb.create_sheet("Founders")
+qual_names = {o["Organization"] for o in qual}
+founders_rows = [f for f in founders_rows if f[0] in qual_names]
+founders_rows.sort(key=lambda f: [o["Organization"] for o in qual].index(f[0]))
 table(ws, ["Organization", "Founder", "Role", "LinkedIn", "Background", "Full-time?", "Full-time evidence", "Sources"],
       founders_rows, [26, 24, 22, 36, 60, 11, 45, 50], link_cols=(4,), status_cols=(6,))
 
 # ---------------- All organizations ----------------
 ws = wb.create_sheet("All Organizations")
-order = {"Qualified": 0, "Eliminated at L2": 2, "Eliminated at L1": 3, "Not screened": 4}
+order = {"Qualified": 0, "Excluded": 1, "Eliminated at L2": 2, "Eliminated at L1": 3, "Not screened": 4}
 allrows = []
 for o in sorted(orgs.values(), key=lambda o: (min([v for k, v in order.items() if o["Outcome"].startswith(k)] or [1]), o["Organization"].lower())):
     allrows.append([o["Organization"], o.get("Website", ""), ", ".join(o["funders"]), o.get("OrgType", ""),
@@ -295,28 +393,28 @@ for o in sorted(orgs.values(), key=lambda o: (min([v for k, v in order.items() i
                     o.get("L2", ""), o.get("Founded", ""), o.get("L2_evidence", ""), o.get("L2_source", ""),
                     o.get("L2_incubator", ""), o.get("L2_schedule", ""), o.get("L2_items", ""),
                     o.get("Verified", ""), o.get("L3", ""), o["Outcome"], o.get("Reason", ""), o.get("Method", ""),
-                    o.get("ListingSource", ""), "Yes" if o.get("Cohort") else ""])
+                    o.get("ListingSource", ""), o.get("Delta", "")])
 ALL_LAST = table(ws, ["Organization", "Website", "Portfolio(s)", "Org type", "L1 Indian non-profit", "Legal form", "L1 evidence", "L1 source",
                       "L2 overall", "Founded", "L2 age evidence", "L2 age source", "L2 Not an incubator", "L2 Schedule VII (i)-(iii)",
-                      "Schedule VII item(s)", "Independent re-check", "L3 rating", "Outcome", "Reason", "How decided", "Portfolio listing", "Already in cohort"],
-                 allrows, [28, 26, 18, 16, 11, 18, 40, 34, 11, 12, 40, 34, 12, 14, 36, 13, 10, 26, 50, 16, 34, 10],
+                      "Schedule VII item(s)", "Independent re-check", "L3 rating", "Outcome", "Reason", "How decided", "Portfolio listing", "In the^delta portfolio"],
+                 allrows, [28, 26, 18, 16, 11, 18, 40, 34, 11, 12, 40, 34, 12, 14, 36, 13, 10, 26, 50, 16, 34, 18],
                  link_cols=(2, 8, 12, 21), status_cols=(5, 9, 13, 14, 17))
 
-# ---------------- Cohort benchmark ----------------
-ws = wb.create_sheet("Cohort Benchmark")
-crow = []
+# ---------------- the^delta portfolio found in the scan (excluded from outreach; doubles as a calibration check) ----------------
+ws = wb.create_sheet("Delta Portfolio (excluded)")
+drow = []
+dl = sorted([o for o in orgs.values() if o.get("Delta")], key=lambda o: (o["Delta"] != "Current Pragati cohort", o["Organization"].lower()))
+for o in dl:
+    drow.append([o["Organization"], o["Delta"], ", ".join(o["funders"]), o.get("L1", ""), o.get("L2", ""), o.get("Founded", ""), o.get("L2_schedule", ""),
+                 o.get("L3", ""), o.get("ResultBeforeExclusion", o["Outcome"]), o.get("Reason", "")])
+found_cohort = {o.get("Cohort") for o in dl if o.get("Cohort")}
 for c in COHORT["cohort"]:
-    m = [o for o in orgs.values() if o.get("Cohort") == c]
-    if m:
-        o = m[0]
-        crow.append([c, "Yes", ", ".join(o["funders"]), o.get("L1", ""), o.get("L2", ""), o.get("Founded", ""), o.get("L2_schedule", ""),
-                     o["Outcome"], o.get("Reason", "")])
-    else:
-        crow.append([c, "No", "", "", "", "", "", "Not in the scanned portfolios", ""])
-table(ws, ["Cohort organization", "Found in scanned portfolios", "Portfolio(s)", "L1", "L2", "Founded", "Schedule VII", "Outcome in this scan", "Reason"],
-      crow, [28, 12, 26, 9, 9, 26, 22, 30, 70], status_cols=(4, 5, 7))
-ws.cell(row=len(crow) + 3, column=1, value=f"Source: {COHORT.get('source', '')} (retrieved {COHORT.get('retrieved', '')}). Shows how current cohort organizations fare under this scan's levels, as a calibration check.").font = Font(name=FONT, size=9, italic=True)
-
+    if c not in found_cohort:
+        drow.append([c, "Current Pragati cohort", "Not in the scanned portfolios", "", "", "", "", "", "Not assessed (not found in any scanned portfolio)", ""])
+table(ws, ["Organization", "the^delta link", "Found in portfolio(s)", "L1", "L2", "Founded / registered", "Schedule VII flag", "L3 rating",
+           "Result under this scan's levels", "Reason"], drow, [30, 22, 26, 9, 9, 26, 18, 10, 34, 70], status_cols=(4, 5, 7, 8))
+n = len(drow) + 3
+ws.cell(row=n, column=1, value=f"These organizations are already in the^delta portfolio (thedelta.org.in/portfolio, {len(PORTFOLIO)} organizations; and the current Pragati cohort, {COHORT.get('source', '')}), so they are excluded from the Shortlist. Their results show how the levels treat organizations the^delta has already selected.").font = Font(name=FONT, size=9, italic=True)
 # ---------------- Similar funders ----------------
 ws = wb.create_sheet("Similar Funders")
 sim = []
@@ -365,7 +463,7 @@ ws = wb.create_sheet("Summary", 0)
 ws.column_dimensions["A"].width = 46
 ws.column_dimensions["B"].width = 16
 ws.column_dimensions["C"].width = 90
-ws["A1"] = "Delta Incubator: Landscape Scan of Indian Non-Profits"
+ws["A1"] = "the^delta Incubator: Landscape Scan of Indian Non-Profits"
 ws["A1"].font = TITLE
 meta = load(root / "gates-meta.json") or {}
 ws["A2"] = f"Scan: {root.name}  ·  Criteria: {criteria_path.name}  ·  Gates grants data: {meta.get('gates_file_updated', '')}"
@@ -378,8 +476,9 @@ r += 1
 funnel = [
     ("Organizations in scope (all portfolios, after merging duplicates)", f"=COUNTA({AO}!A2:A{ALL_LAST})", "Every organization found in the portfolios in scope."),
     ("Eliminated at Level 1 (not a registered Indian non-profit)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L1*")', "Includes for-profits, government and academic bodies, foreign organizations, and organizations with no non-profit statement found."),
-    ("Eliminated at Level 2 (age, incubator, or outside Schedule VII (i)-(iii))", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L2*")', "Operating before 2016 or undatable; incubators or accelerators; or work outside Schedule VII items (i)-(iii)."),
-    ("Qualified: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
+    ("Eliminated at Level 2 (registered before 2016, or an incubator)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L2*")', "Indian entity registered before 1 Jan 2016 or registration date not verifiable; or an incubator / accelerator. Schedule VII does not eliminate (flag only)."),
+    ("Passed, but already in the^delta portfolio (excluded)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Excluded*")', "Alumni and current cohort organizations; see the 'Delta Portfolio (excluded)' sheet."),
+    ("Qualified for outreach: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
     ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
     ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
     ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
@@ -399,8 +498,9 @@ ws.cell(row=r, column=1, value="Levels applied (in order)").font = SUB
 r += 1
 levels = [
     ("Level 1: Registered Indian non-profit (eliminating)", "Trust, Society or Section 8 company registered in India, stated by the funder listing, the organization (12A/80G/FCRA/registration), or a registry. If not stated, eliminated. Government, academic, for-profit and foreign entities fail."),
-    ("Level 2: Age · not an incubator · Schedule VII (i)-(iii) (eliminating)", "All three must pass. (a) Working for under 10 years: founded or operating since 1 Jan 2016, using the earlier of registration and operations start; a Gates grant before 2016 proves it is older. (b) Not an incubator or accelerator. (c) A core program falls under Schedule VII (Companies Act, 2013) item (i) hunger, poverty, health, sanitation or water; (ii) education, skills or livelihoods; or (iii) gender equality or reducing inequalities. A secondary-area match passes with a flag."),
-    ("Re-check", "Every organization passing L1 and L2 is re-checked by an independent reviewer who tries to refute every pass (an older start, no real non-profit entity, actually an incubator, or work outside Schedule VII (i)-(iii))."),
+    ("Level 2: Age · not an incubator (eliminating) · Schedule VII (flag)", "(a) HARD: the Indian non-profit entity was registered on or after 1 Jan 2016 (registration date; earlier informal operations, student projects or foreign parents do not count; a Gates grant before 2016 proves it is older). (b) Not an incubator or accelerator. (c) Schedule VII (Companies Act, 2013) items (i)-(iii) fit is recorded as a FLAG for later review and never eliminates."),
+    ("Re-check", "Every organization passing L1 and L2 is re-checked by an independent reviewer who tries to refute the pass (an older registration, no real Indian non-profit entity, or actually an incubator)."),
+    ("Exclusion", "Organizations already in the^delta portfolio (alumni and current Pragati cohort) are removed from the Shortlist and listed separately."),
     ("Level 3: Tech-first · Tested · Responsible AI (ranking)", "Ranks, never removes. Tech-first means the organization builds technology itself (not necessarily AI), judged by understanding its work, not keywords. Strong = building tech + tested + responsible AI (or no AI); Good = tech + tested, AI without responsible-AI evidence; Weak = tech tools only or untested; Flagged = tech building not evident, kept for review."),
     ("Part 2: Founders", "Every qualified organization's founders: role, LinkedIn, background, and full-time signal (Yes / Likely / Unclear / No) with evidence."),
 ]
