@@ -1,0 +1,109 @@
+{
+ "name": "Udhyam Learning Foundation",
+ "assessed_on": "2026-12-08",
+ "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+ "website": "https://udhyam.org/",
+ "legal_entity": "Udhyam Learning Foundation, Section 8 not-for-profit company, CIN U80904KA2017NPL101834, incorporated 30 Mar 2017, Karnataka (T1 via Tofler/thecompanycheck search snippets; both pages returned 403 to direct fetch). Directors listed in registry snippets: Mekin Maheshwari, Richa Maheshwari, Natarajan Ranganathan (may be out of date).",
+ "one_liner": "Bengaluru non-profit (est. 2017) bringing an entrepreneurial-mindset curriculum into government schools via state education departments (Udhyam Shiksha) and supporting nano-entrepreneurs such as street-food vendors, ironing vendors and rural women (Udhyam Vyapaar). It builds a WhatsApp-based AI mentor (Saathi / 'Mentor Buddy') for students and teachers.",
+ "sector": "Education (entrepreneurial mindset / employability, Schedule VII (ii)) and livelihoods for nano-entrepreneurs (Schedule VII (i)/(ii))",
+ "hq": "Bengaluru, Karnataka, India",
+ "product": "Udhyam Saathi / AI Mentor ('Mentor Buddy', 'Saarthi' in some press): a WhatsApp AI mentor for students (24/7 nudges, multilingual Q&A, rubric-based feedback on ideas, prototypes and pitches) and a co-pilot for teachers (curriculum Q&A, automated reviews, team progress tracking). Also data and dashboard systems: a public GitHub org (github.com/udhyam) with repos for March (measuring youth actions), Food (digital enablement of street-food vendors), Istri (LPG iron-box market transformation) and SaaS (waste pickers); a separate org with an external dashboard app built on Data Studio (pushed May 2026); and an ERPNext donor management system built with Tech4Good.",
+ "tech_first": {
+  "status": "Tech-building: substantial in-house tech (the AI mentor plus data systems) built alongside a curriculum and government-partnership program",
+  "finding": "Udhyam mainly delivers through state education systems: a curriculum taught by trained government teachers, and on-ground Vyapaar programs. Its technology sits alongside that and is growing in importance, but it is not yet the core delivery mechanism, so this is not 'Tech-first (core)'. Real tech signals: (1) It builds and runs its own WhatsApp AI mentor, launched at scale in Aug 2025 after 3 pilots the year before. It is testing smaller and open-source LLMs and developing an in-house small language model. (2) It has dedicated tech leadership: a Director, Technology (Ramesh Krishnamoorthy, 30+ years in e-commerce); a Director, Technology for Vyapaar (Sudatta Gautham, ex-Salesforce, Amazon, Intuit); and a Director, Product for Shiksha (Shashanka Kundu, 15+ years in edtech). No CTO title is used. (3) Its public GitHub org (github.com/udhyam) has 7 repos for program tech and data (march, food, istri, saas, among others, last pushed Jan 2025), plus a dashboard repo under Udhyam-Learning-Foundation (pushed 2026-05-05). (4) The Agency Fund (Mar 2026) reports a model 'playground' built for cost, latency and performance trade-offs and A/B testing via Evidential. (5) The founder was formerly head of engineering at Flipkart. No open engineering roles were listed on the careers page at the time of checking.",
+  "sources": [
+   "https://udhyam.org/product/",
+   "https://udhyam.org/about-us/",
+   "https://github.com/udhyam",
+   "https://github.com/Udhyam-Learning-Foundation/bb_external_dashboard",
+   "https://github.com/technology-udhyam/ERPNext_DonorManagementSystem",
+   "https://theagencyfund.substack.com/p/agency-fund-accelerator-year-one",
+   "https://udhyam.org/career/"
+  ]
+ },
+ "tested": {
+  "status": "Pass",
+  "finding": "The core program reaches large numbers through government systems. The org reports 4.7M+ students in 15 states, 55,000+ teachers trained and 14,000+ government institutions (the site's banner says 3.7M+, an internal inconsistency). A Sep 18, 2026 press release (an advertorial) gives 4.7M+ students in 15 states. A Nov 2025 Dell Foundation-hosted article gives 3.75M students in 10 states, including 900k+ in Delhi. Outside validation: selected for the HundrED 2026 Global Collection (two consecutive years), EduEvidence Equity Bronze certification, and a 10-year longitudinal study with McGill University and SCERT Uttarakhand (early findings, as described by the org). Uttarakhand SCERT runs the programme in 4,000+ government schools (Tribune). AI mentor: after 3 pilots in 2024-25, it was rolled out from Aug 2025 to 8 lakh students and 30,000 teachers in 6 states. It reports 3.5 lakh active students and 25,500 active teachers (self-reported, undated). It was featured in a national AI-in-education casebook at the India AI Impact Summit (Feb 2026), and the Agency Fund (Mar 2026) notes A/B testing set up but no outcome results yet. In MIT Solve (Jul 2024) the mentor had been tested with only 100+ students, so reach has grown quickly. Vyapaar reports 12,000+ vendors in 30+ districts, and Istri 9,000+ ironing vendors in 6 cities (self-reported income-uplift figures). Most reach figures are self-reported; no independent impact evaluation of the AI mentor was found.",
+  "sources": [
+   "https://udhyam.org/",
+   "https://udhyam.org/product/",
+   "https://www.tribuneindia.com/news/business/udhyam-shiksha-earns-dual-global-recognition-from-hundred-and-eduevidence-for-advancing-entrepreneurship-education-in-government-schools/",
+   "https://www.dell.org/ideas/udhyam-students-workplace-skills/",
+   "https://www.tribuneindia.com/news/schools/uttarakhand-to-make-4000-govt-schools-ready-through-entrepreneurial-learning/",
+   "https://news.careers360.com/uttarakhand-kaushalam-programme-brings-business-mentorship-to-over-15000-school-students-scert-udhyam-learning-foundation",
+   "https://theagencyfund.substack.com/p/agency-fund-accelerator-year-one",
+   "https://solve.mit.edu/solutions/89077"
+  ]
+ },
+ "responsible_ai": {
+  "status": "Partial",
+  "finding": "It uses AI (LLM-based WhatsApp mentor for minors in grades 9-12, with OpenAI API credits). Evidence for responsible AI is limited and indirect. It is in the AI for Global Development Accelerator (The Agency Fund, OpenAI, CGD), which pushes evaluation. It built a model playground and set up A/B testing (Evidential), with weekly evaluation pipelines and agency measurement planned. The design is described as 'complementing rather than displacing the teacher' (teacher-in-the-loop). It is exploring open-source and smaller models plus an in-house SLM. Missing: no published AI principles, no safety or bias evaluation, and no AI- or child-specific data policy. The site privacy policy has no date and does not mention WhatsApp, the AI mentor, minors or parental consent, AI providers, or retention. For a tool used by school children, this is the main gap to raise.",
+  "sources": [
+   "https://theagencyfund.substack.com/p/agency-fund-accelerator-year-one",
+   "https://udhyam.org/product/",
+   "https://udhyam.org/privacy-policy/",
+   "https://www.business-standard.com/companies/news/openai-provides-api-credits-to-11-indian-nonprofits-125060301193_1.html"
+  ]
+ },
+ "L3_rating": "Strong",
+ "L3_reason": "Tech-building (an in-house AI mentor, a tech and product leadership team, a public GitHub) with a Pass on testing (AI mentor live for 8 lakh students and 30k teachers in 6 states; core program 4.7M students in 15 states through government systems) and Partial responsible-AI evidence (accelerator-led evaluation, A/B testing, teacher-complementing design, open-model exploration). This is a borderline Strong: the responsible-AI evidence is thin, with no published principles and a privacy policy that is silent on minors and AI. Tech is an enabling layer rather than the core delivery mechanism.",
+ "founders": [
+  {
+   "name": "Mekin Maheshwari",
+   "role": "Founder and CEO",
+   "linkedin": "Not found via search snippets (search did not surface his profile); company page: https://www.linkedin.com/company/udhyam-learning-foundation",
+   "background": "Engineer by education. Early Flipkart employee (joined 2009): head of engineering/technology, then Chief People Officer (2014-16), left March 2016. Founded Udhyam in 2017. Senior Ashoka Fellow. Co-founder of the Global Alliance for Mass Entrepreneurship (GAME). Listed as a founder of Plaksha University. Independent director at TeamLease Services. Angel investor.",
+   "full_time": "Likely",
+   "full_time_evidence": "Udhyam calls him Founder and CEO and he signs Udhyam articles and press quotes as CEO (Nov 2025, Sep 2026). He also holds other roles (TeamLease board, Plaksha founder, GAME, angel investing), so his full-time commitment is not stated outright.",
+   "sources": [
+    "https://udhyam.org/about-us/",
+    "https://www.isdm.org.in/our-people/mekin-maheshwari",
+    "https://www.ashoka.org/en/fellow/mekin-maheshwari",
+    "https://plaksha.edu.in/team-details/mekin-maheshwari",
+    "https://www.tribuneindia.com/news/business/udhyam-shiksha-earns-dual-global-recognition-from-hundred-and-eduevidence-for-advancing-entrepreneurship-education-in-government-schools/"
+   ]
+  },
+  {
+   "name": "Krishnan Ranganathan",
+   "role": "Co-Founder; leads Udhyam Vyapaar",
+   "linkedin": "Not found (LinkedIn search returned only namesakes)",
+   "background": "Spent 13 years in technology consulting, then moved to the development sector in late 2017 as a volunteer at Udhyam. Led Udhyam Shiksha for 3 years and now runs Udhyam Vyapaar. The registry lists a director named 'Natarajan Ranganathan', which may be him but is unconfirmed.",
+   "full_time": "Likely",
+   "full_time_evidence": "Udhyam's About page lists him as Co-Founder running the Vyapaar program, and a blog byline calls him Co-founder. No other current role was found.",
+   "sources": [
+    "https://udhyam.org/about-us/",
+    "https://udhyam.org/blogs/"
+   ]
+  }
+ ],
+ "contact": "Website contact form: https://udhyam.org/get-in-touch/ (no generic email is published on the site). CSRBox directory (T4) lists mekin@udhyam.org for the CEO. LinkedIn: https://www.linkedin.com/company/udhyam-learning-foundation",
+ "funding_backers": "Grants and donations were Rs 22.4 Cr in FY2025-26 (deficit of Rs 3.2 Cr) and Rs 23.1 Cr in FY2024-25 (udhyam.org/financials, self-published). Named backers: The Agency Fund, OpenAI and CGD through the AI4GD accelerator, plus OpenAI API credits (Jun 2025, Business Standard). The Convergence Foundation supports Shiksha (aim of ~22 lakh learners in 2024-25). Give.do and GlobalGiving are used for crowdfunding. Advisors include Binny Bansal, Narayan Ramachandran, Abhishek Poddar, Ireena Vittal and Shankar Maruwada. A Dell Foundation-hosted article (Nov 2025) suggests a relationship but no grant is stated. The Nudge's Pragati cohort book (Sep 2025) appeared in search results; Udhyam's inclusion was not confirmed.",
+ "team_size": "Not published. The About page lists about 15 directors and leaders, with placeholder entries in the team section. Rs 23.9 Cr in project expenses suggests a sizeable team (inferred).",
+ "reach_metrics": "Shiksha: 4.7M+ students, 15 states, 55k+ teachers, 14k+ government institutions (self-reported, Sep 2026). AI mentor: 8 lakh students and 30k teachers with access in 6 states; 3.5 lakh active students and 25.5k active teachers (self-reported, 2025-26). Vyapaar: 12k+ vendors in 30+ districts; Istri: 9k+ ironing vendors in 6 cities.",
+ "recent_activity": "Sep 18, 2026: press release on HundrED 2026 Global Collection selection and EduEvidence Equity Bronze certification. Mar 19, 2026: Agency Fund accelerator update on Mentor Buddy. Feb 2026: AI mentor featured in the India AI Impact Summit casebook. FY2025-26 financials and annual report published. GitHub dashboard repo pushed May 5, 2026.",
+ "red_flags": [
+  "Privacy policy has no date and does not cover WhatsApp/AI data, minors or parental consent, AI providers or retention, though the AI mentor serves school students.",
+  "Reach figures are inconsistent across the org's own pages (3.7M vs 4.7M students; 3.9M in 12 states on the product page) and are mostly self-reported. The Sep 2026 coverage is a paid press release.",
+  "FY2025-26 shows a Rs 3.2 Cr operating deficit (spending of Rs 25.4 Cr vs income of Rs 22.5 Cr).",
+  "Already well-networked, large and well-funded (~Rs 22 Cr/yr, Flipkart-alumni advisors, OpenAI/Agency Fund accelerator), so it may be past the incubation stage the Delta targets.",
+  "Product naming is inconsistent (Saathi, Saarthi, Mentor Buddy, Shiksha Buddy), so name-based searches for the AI tool are unreliable."
+ ],
+ "insights": [
+  "Its main gap is responsible AI for minors (no AI principles or child-data consent policy) while AI mentor use is scaling to lakhs of students. Help with AI governance and evaluation is a concrete, credible offer for outreach.",
+  "Udhyam is moving from closed LLM APIs toward open and smaller models and an in-house SLM to cut cost. Compute credits, SLM fine-tuning or Indic-language model partners would match where it is heading.",
+  "Its leadership is ex-Flipkart and ex-big-tech, with the CEO formerly Flipkart's head of engineering. The pitch should be peer-level and tech-specific. Also note that the founder has many outside roles, so Krishnan Ranganathan (Vyapaar) or the tech directors may be more reachable."
+ ],
+ "sources_consulted": [
+  "https://udhyam.org/", "https://udhyam.org/about-us/", "https://udhyam.org/product/", "https://udhyam.org/career/", "https://udhyam.org/financials/", "https://udhyam.org/annual-report/", "https://udhyam.org/privacy-policy/",
+  "https://www.tofler.in/udhyam-learning-foundation/company/U80904KA2017NPL101834",
+  "https://www.thecompanycheck.com/company/udhyam-learning-foundation/U80904KA2017NPL101834",
+  "https://github.com/udhyam",
+  "https://theagencyfund.substack.com/p/agency-fund-accelerator-year-one",
+  "https://www.business-standard.com/companies/news/openai-provides-api-credits-to-11-indian-nonprofits-125060301193_1.html",
+  "https://www.tribuneindia.com/news/business/udhyam-shiksha-earns-dual-global-recognition-from-hundred-and-eduevidence-for-advancing-entrepreneurship-education-in-government-schools/",
+  "https://www.dell.org/ideas/udhyam-students-workplace-skills/",
+  "https://solve.mit.edu/solutions/89077",
+  "https://theconvergencefoundation.org/portfolio-investment/special-initiatives",
+  "https://www.csrbox.org/India_organization_Karnataka-Udhyam-Learning-Foundation_15363"
+ ]
+}

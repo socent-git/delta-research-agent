@@ -1,0 +1,104 @@
+{
+  "batch": "reage-005",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "results": [
+    {
+      "name": "Transforming Rural India Foundation",
+      "website": "https://www.trif.in",
+      "entity_name": "Transforming Rural India Foundation",
+      "entity_type": "Section 8 company limited by guarantee (CIN U74900DL2016NPL289589, ROC Delhi)",
+      "registration_date": "2016-01-13",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Addendum%20cum%20Corrigendum_TRIF.pdf ; https://nsearchives.nseindia.com//web/mediaattachment/2026-02/Draft_FRD_TRIF_2026_FINAL_20260226125609.pdf ; https://www.registrationwala.com/company/transforming-rural-india-foundation/U74900DL2016NPL289589 ; https://qorpiq.com/company/transforming-rural-india-foundation/U74900DL2016NPL289589",
+      "evidence": "TRIF's NSE Social Stock Exchange fund-raising document (Feb 2026) states it was registered and incorporated in Delhi on 13 Jan 2016 as a Section 8 company; NSE addendum gives CIN U74900DL2016NPL289589; MCA aggregators give the same CIN and date, and the CIN year (2016) agrees. One header in the draft document prints an unrelated CIN (U74899DL1995PTC071324), apparently a typo; the 2016 CIN is consistent everywhere else. No older Indian legal host found.",
+      "earlier_operations_note": "Org says it was founded/began work in 2015 (pre-registration phase), which does not count under the rule."
+    },
+    {
+      "name": "Venture Center",
+      "website": "http://www.venturecenter.co.in",
+      "entity_name": "Entrepreneurship Development Center",
+      "entity_type": "Section 8 (formerly Section 25) company (CIN U73100PN2007NPL129455, ROC Pune), hosted by CSIR-NCL",
+      "registration_date": "2007-01-10",
+      "L2": "Fail",
+      "tier": "T1",
+      "source": "https://www.tofler.in/entrepreneurship-development-center/company/U73100PN2007NPL129455 ; https://venturecenter.co.in/disclosures.html ; https://www.venturecenter.co.in/about",
+      "evidence": "Tofler (MCA data) and Venture Center's public disclosures give CIN U73100PN2007NPL129455, incorporated 10 Jan 2007 under Section 25 of the Companies Act 1956; CIN year 2007 agrees. Registered before 2016. (Separately, it is a technology business incubator, which would also fail L2.not_incubator.)",
+      "earlier_operations_note": "None relevant; entity itself dates to 2007."
+    },
+    {
+      "name": "YUVA Unstoppable",
+      "website": "https://yuvaunstoppable.org/",
+      "entity_name": "Yuva Unstoppable (public charitable trust, Ahmedabad)",
+      "entity_type": "Public charitable trust, Gujarat (registration no. E/17710/Ahmedabad per give.do; PAN AAATY1453B; FCRA 041910471); also a separate US 501(c)(3)",
+      "registration_date": "Not found (trust registration date not published; org says founded 2005)",
+      "L2": "Unclear",
+      "tier": "T3/T4",
+      "source": "https://www.yuvaunstoppable.org/our-story ; https://discover.give.do/SJU/yuva-unstoppable/ ; https://www.csrbox.org/India_organization_Gujarat-Yuva-Unstoppable_8734 ; https://en.wikipedia.org/wiki/Yuva_Unstoppable",
+      "evidence": "Own site: 'EST. 2005', 'India & US registered, 12A, 80G, FCRA, CSR-1' (T3). give.do lists trust registration E/17710/Ahmedabad, PAN AAATY1453B, FCRA 041910471, 'Since 2005/2006' (T4). CSRBox: established 2006 (T4). No registry record (Gujarat Charity Commissioner, NGO Darpan) showing the trust's registration date was found; annual report PDFs on the org site returned 403. Strong indications (FCRA registration held, School Transformation Program since 2013, 2015 Mint coverage) that the trust predates 2016, so a Fail is likely, but the date is not confirmed from a registry. Recommend checking the Gujarat Charity Commissioner register for E/17710/Ahmedabad.",
+      "earlier_operations_note": "Began 2005 as a youth volunteer movement in Ahmedabad; School Transformation Program 2013; Udaan scholarships 2015. Trust registration date itself not found."
+    },
+    {
+      "name": "Centre for Environment Concerns",
+      "website": "",
+      "entity_name": "Centre for Environment Concerns",
+      "entity_type": "Registered society, Hyderabad, Telangana (NGO Darpan: registration no. 822 of 1985; 3-4-526/40, Narayanaguda)",
+      "registration_date": "1985 (registration no. 822 of 1985; exact day not shown)",
+      "L2": "Fail",
+      "tier": "T1",
+      "source": "https://ngodarpan.gov.in/index.php/home/statewise_ngo_sof/498/36/13 ; https://ngodarpan.gov.in/index.php/home/statewise_memberspav_ngo/1798/36/128",
+      "evidence": "NGO Darpan (government registry) lists Centre for Environment Concerns, Hyderabad, registration number 822 of 1985. Consistent with ACT's description of the organization as about four decades old. Not to be confused with Centre for Environment Education (CEE). Registered before 2016.",
+      "earlier_operations_note": "Operating since the 1980s."
+    },
+    {
+      "name": "eGov Foundation",
+      "website": "https://egov.org.in/",
+      "entity_name": "eGovernments Foundation",
+      "entity_type": "Public charitable trust, Bengaluru (registration no. BNG(U)-BLR(S)/81/2003-2004; PAN AAATE1511G)",
+      "registration_date": "2003-2004 (registered in the 2003-04 year per trust registration number; exact date not found)",
+      "L2": "Fail",
+      "tier": "T2",
+      "source": "https://discover.give.do/PYP/egov-egovernments-foundation/ ; https://www.bridgespan.org/getmedia/e5801e21-26ee-4f5e-b342-e3737b97e4f9/bold-philanthropy-india-egov-profile.pdf?ext=.pdf ; https://egov.eletsonline.com/2017/08/egovernments-foundation-building-digital-infrastructure-for-urban-india/ ; https://www.cbinsights.com/company/egovernments-foundation",
+      "evidence": "give.do lists eGovernments Foundation as a trust with registration no. BNG(U)-BLR(S)/81/2003-2004 (the registration number encodes the 2003-04 year), PAN AAATE1511G, 12A/80G. Bridgespan and Elets profiles (T2) describe it as a not-for-profit trust founded in 2003 by Nandan Nilekani and Srikanth Nadhamuni. Registered before 2016. Exact registration day not seen in a T1 record, but the year is consistent across sources.",
+      "earlier_operations_note": "None needed; the trust itself dates to 2003."
+    },
+    {
+      "name": "Khushi Baby",
+      "website": "https://www.khushibaby.org/",
+      "entity_name": "Khushi Baby Association",
+      "entity_type": "Section 8 company (CIN U85100RJ2016NPL055967, ROC Jaipur, registered office Fatehpura, Udaipur)",
+      "registration_date": "2016-09-14",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://www.tofler.in/khushi-baby-association/company/U85100RJ2016NPL055967 ; https://www.registrationwala.com/company/khushi-baby-association/U85100RJ2016NPL055967 ; https://www.khushibaby.org/financials",
+      "evidence": "MCA aggregators (Tofler, Registrationwala) give CIN U85100RJ2016NPL055967, incorporated 14 Sep 2016; CIN year 2016 agrees. Khushi Baby's own financials page names 'Khushi Baby Association', registered address 123 Kharol Colony, Fatehpura, Udaipur (matches registry), Section 8 with 12A/80G, FCRA 125690131 (2023), 'in partnership with Khushi Baby Inc. EIN 46-5767894' (US). No older Indian legal host found.",
+      "earlier_operations_note": "Began 2014 as a Yale student project and via the US entity Khushi Baby Inc.; pilots in Udaipur before 2016. Foreign parent and pre-registration pilots do not count."
+    },
+    {
+      "name": "The Apprentice Project",
+      "website": "https://www.theapprenticeproject.org/",
+      "entity_name": "MentorMe Foundation (legal host of TAP)",
+      "entity_type": "Section 8 company (CIN U80301PN2013NPL211924, ROC Pune; PAN AAICM9066H)",
+      "registration_date": "2013-09-25",
+      "L2": "Fail",
+      "tier": "T1",
+      "source": "https://www.theapprenticeproject.org/ ; https://www.InstaFinancials.com/company/MENTORME-FOUNDATION/U80301PN2013NPL211924 ; https://qorpiq.com/company/mentorme-foundation/U80301PN2013NPL211924 ; https://discover.give.do/181J/the-apprentice-project-tap/ ; https://www.thecompanycheck.com/company/apprentice-project-foundation/U85320PN2018NPL174975",
+      "evidence": "TAP's own site: 'TAP is a program under MentorMe Foundation, a Section 8 company registered under the Companies Act 2013' (T3). MCA aggregators give MentorMe Foundation CIN U80301PN2013NPL211924, incorporated 25 Sep 2013 (one site shows a variant CIN U80301MH2013NPL248581, same date). TAP's give.do listing uses PAN AAICM9066H with 12A/80G numbers dated 2014/2015, consistent with MentorMe. Under the host rule, MentorMe's 2013 date counts. Note: a separate Section 8 'Apprentice Project Foundation' (CIN U85320PN2018NPL174975, incorporated 26 Feb 2018, common director) exists, but TAP's site and tax registrations name MentorMe as the legal host, so the 2018 entity does not decide.",
+      "earlier_operations_note": "TAP program run under MentorMe Foundation; a newer Apprentice Project Foundation (2018) exists but is not named as TAP's operating entity."
+    },
+    {
+      "name": "Numinous Foundation",
+      "website": "https://www.numinousfoundation.com/",
+      "entity_name": "Numinous Foundation",
+      "entity_type": "Section 8 company (CIN U85500MH2026NPL469582, ROC Mumbai, Lower Parel)",
+      "registration_date": "2026-03-18",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://qorpiq.com/company/numinous-foundation/U85500MH2026NPL469582 ; https://companies-india.onrender.com/company/numinous-foundation-U85500MH2026NPL469582 ; https://www.numinousfoundation.com/ ; https://www.numinousfoundation.com/about",
+      "evidence": "Own site footer: 'Numinous Foundation CIN: U85500MH2026NPL469582, a Section 8 nonprofit'. MCA aggregators give incorporation 18 Mar 2026 (CIN year 2026 agrees). FLAG: the program emerged from Ekam Foundation's work (nurse training program with IAP in FY2015-16; Ekam active since 2012). The site now presents Numinous as its own Section 8 entity, so its 2026 date applies; if the program is in fact still legally run/funded through Ekam Foundation, Ekam's (pre-2016) date would apply instead. Also the entity is under 1 year old (Pragati wording '1-10 years old') - human review suggested.",
+      "earlier_operations_note": "Program roots in Ekam Foundation (healthcare outreach from 2012; nurse training program FY2015-16). Not a renamed continuation of Ekam; a new entity incorporated 2026."
+    }
+  ]
+}

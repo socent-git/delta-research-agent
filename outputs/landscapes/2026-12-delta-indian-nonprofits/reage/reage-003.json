@@ -1,0 +1,104 @@
+{
+  "batch": "reage-003",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "results": [
+    {
+      "name": "K.C. Mahindra Education Trust",
+      "website": "https://www.kcmet.org/index.aspx",
+      "entity_name": "K.C. Mahindra Education Trust",
+      "entity_type": "Public charitable trust, Bombay Public Trusts Act, 1950",
+      "registration_date": "1953 (exact registration date not published)",
+      "L2": "Fail",
+      "tier": "T3 + T2",
+      "source": "https://www.kcmet.org/who-we-are.aspx ; https://www.business-standard.com/article/companies/mahindra-trust-puts-its-money-on-education-102090201014_1.html ; https://www.devex.com/organizations/k-c-mahindra-education-trust-108625",
+      "evidence": "Own site: 'The K.C. Mahindra Education Trust was founded in 1953' and 'registered as a Public Charitable Trust under the Bombay Public Trusts Act, 1950'. The Mahindra Group annual report and media say the same. One CSR directory (csrbox, T4) gives 1965, which is still before 2016. Either date means registration well before 2016.",
+      "earlier_operations_note": "None relevant. The trust itself dates to 1953."
+    },
+    {
+      "name": "MUMBAI FIRST",
+      "website": "http://www.mumbaifirst.org",
+      "entity_name": "Bombay First (now Mumbai First)",
+      "entity_type": "Registered society (Societies Registration Act); renamed from Bombay First",
+      "registration_date": "1995 (exact registration date not published)",
+      "L2": "Fail",
+      "tier": "T2 + T3",
+      "source": "https://bombaychamber.com/about-us/our-institutions/bcprf/ ; https://mumbaifirst.org/our-story ; https://mumbaifirst.org/wp-content/uploads/2020/08/Mumbai-First-Newsletter-25-Years-Journey.pdf",
+      "evidence": "Bombay Chamber of Commerce (the founding sponsor): 'Bombay First was established in 1995 at the initiative of the Bombay Chamber, as a registered Society' and 'registered separately under The Societies Act'. Own site says it was set up '25 years ago' and marked its silver jubilee in 2020. Mumbai First is a renamed continuation of the same entity, so the 1995 date stands. No MCA company record was found (it is not a Section 8 company).",
+      "earlier_operations_note": "Founded as Bombay First in 1995, modelled on London First; later renamed Mumbai First."
+    },
+    {
+      "name": "Madhi Foundation",
+      "website": "https://www.madhifoundation.org/",
+      "entity_name": "Madhi Foundation (trust, Chennai)",
+      "entity_type": "Trust (registration no. 44/2016/BK IV, Chennai)",
+      "registration_date": "2016 (day and month not found; year from the registration number and 12A/80G URNs)",
+      "L2": "Pass",
+      "tier": "T4 (registry identifiers) + T2 + T3",
+      "source": "https://discover.give.do/1874/madhi-foundation/ ; https://milaap.org/fundraisers/madhifoundation ; https://yourstory.com/socialstory/2026/03/madhi-foundation-transforming-early-learning-tamil-nadu ; https://www.madhifoundation.org/team",
+      "evidence": "Give.do lists the trust's registration number as 44/2016/BK IV (Book IV trust registration, year 2016). Its 12A URN (AAETM4607RE20164) and 80G URN (AAETM4607RF20164) also carry 2016. Milaap says Madhi 'was launched in 2016 as a nonprofit'. YourStory (T2) says founder Merlia Shaukath started it in Chennai in 2016. The registration number and the independent sources agree on 2016. The exact registration date (day and month) was not found.",
+      "earlier_operations_note": "Give.do lists 'Since 2015'. Work started in 2015, before the trust was registered in 2016. Pre-registration work does not count."
+    },
+    {
+      "name": "Mahila Abhivruddhi Society, Andhra Pradesh",
+      "website": "http://www.apmas.org",
+      "entity_name": "Mahila Abhivruddhi Society, Andhra Pradesh (APMAS)",
+      "entity_type": "Public society, Andhra Pradesh (Telangana Area) Public Societies Registration Act, 1350 Fasli; Reg. No. 3800 of 2001",
+      "registration_date": "2001-06-14",
+      "L2": "Fail",
+      "tier": "T3 (registration certificate details) + T4",
+      "source": "http://www.apmas.org/about-apmas.php ; https://give.do/discover/WI/mahila-abhivruddhi-society-andhrapradesh/ ; https://svpindia.org/investees/apmas/",
+      "evidence": "Own site: 'APMAS was registered on 14 June 2001 as a public society under the Andhra Pradesh (Telangana Area) Public Societies Registration Act, 1350 Fasli' and 'Reg No.: 3800 of 2001 dated 14.6.2001'. It was registered under FCRA on 28 Oct 2002 (FCRA No 010230543). Give.do separately lists society registration no. 3800 and 'Since 2001'.",
+      "earlier_operations_note": "A working group's 1998 concept paper preceded registration."
+    },
+    {
+      "name": "Nari Gunjan",
+      "website": "http://narigunjan.org",
+      "entity_name": "Nari Gunjan (Patna, Bihar)",
+      "entity_type": "Registered NGO listed on NGO Darpan (likely a society; legal form not confirmed)",
+      "registration_date": "Not found",
+      "L2": "Unclear",
+      "tier": "T1 (listing only) + T2 + T3",
+      "source": "https://ngodarpan.gov.in/index.php/home/statewise_ngo/5976/10/488 ; https://ianslive.in/bihar-under-nari-gunjan-initiative-dalit-women-take-strides-towards-self-reliance--20250919201504 ; https://www.jamnalalbajajawards.org/Media/pdf/JBA_2023_Bio_Sudha-Varghese.pdf ; https://causes.benevity.org/causes/356-AAAAN2932P?lang=en ; https://en.wikipedia.org/wiki/Sudha_Varghese",
+      "evidence": "No registration certificate, date or registry record with a date was found. NGO Darpan lists 'Nari Gunjan 031170361, Patna (BIHAR)'. The number looks like an FCRA number (03 = Bihar), but no date is shown and the Darpan and FCRA portals could not be queried. IANS (2025) says Nari Gunjan was 'launched in 1987'. The Jamnalal Bajaj Award 2023 bio and Benevity say the work began in 1986. All available evidence points to an entity that existed well before 2016, but no registration date is on record, so this is marked Unclear under the rule rather than guessed. FLAG: very likely Fail. Confirm on the NGO Darpan profile or the FCRA portal.",
+      "earlier_operations_note": "Sudha Varghese began working with the Musahar community in 1986. Nari Gunjan is described as founded or launched in 1987."
+    },
+    {
+      "name": "National Entrepreneurship Network",
+      "website": "https://www.wfglobal.org/entrepreneur/",
+      "entity_name": "National Entrepreneurship Network (NEN Trust), Bengaluru; program of the Wadhwani Foundation",
+      "entity_type": "Indian trust (registration ID 134IV, Bengaluru; FCRA 094421485; Darpan KA/2017/0176855)",
+      "registration_date": "2008 (directory 'established' year; exact date not found)",
+      "L2": "Fail",
+      "tier": "T4 (directory) + T3 + T4",
+      "source": "https://discover.give.do/QBT/national-entrepreneurship-network ; https://wadhwanifoundation.org/initiatives/entrepreneurship/ ; https://en.wikipedia.org/wiki/National_Entrepreneurship_Network ; https://cademy.io/nen-trust",
+      "evidence": "Wadhwani Foundation describes NEN as an Indian Trust with a registered office in Bengaluru. Give.do lists NEN as a non-profit 'established in 2008' (registration ID 134IV, FCRA 094421485). A NEN Trust page says 'NEN Trust was set up in 2008'. NEN was launched in 2003 as a Wadhwani Foundation initiative (Wikipedia, Wadhwani pages). Every source dates the entity before 2016, and holding FCRA registration also implies some years of prior existence. The deciding sources are directories, not a registry record.",
+      "earlier_operations_note": "Launched in 2003 as a Wadhwani Foundation initiative co-founded with IIT Bombay, IIM Ahmedabad, BITS Pilani, SPJIMR and IBAB. The NEN Trust was set up around 2008. The listed website is the Wadhwani Foundation's own entrepreneurship page."
+    },
+    {
+      "name": "PCI India",
+      "website": "https://projectconcernindia.org/",
+      "entity_name": "Project Concern International (PCI India), New Delhi",
+      "entity_type": "Registered charitable society, Delhi (registration no. 33147; FCRA 231660140; PAN AAATP4317P)",
+      "registration_date": "Before 2016; c. 1997-1998 (exact date not found)",
+      "L2": "Fail",
+      "tier": "T1 (Darpan listing) + T2 + T3",
+      "source": "https://ngodarpan.gov.in/index.php/home/sectorwise_ngo/16131/24/1572 ; https://discover.give.do/1B7W/project-concern-international/ ; https://upnrhm.gov.in/Home/hp_Project_Concern_International__PCI_ ; https://causes.benevity.org/causes/356-5869958138042_7572 ; https://www.instafinancials.com/company/project-concern-international-india-foundation/U85320DL2018NPL330663",
+      "evidence": "NGO Darpan and Give.do list the society as 'Project Concern International', registration 33147, New Delhi, with Darpan ID DL/2009/0006932, so it was on the Darpan portal by 2009. UP NRHM (government, T2): 'registered charitable society', an affiliate of PCI, 'active since 1997'. Own Benevity profile: 'working in India since 1998'. This is enough to show registration before 2016. A separate Section 8 company, PROJECT CONCERN INTERNATIONAL INDIA FOUNDATION (CIN U85320DL2018NPL330663, incorporated 12 Mar 2018, registered address in Uttam Nagar), exists. It is not the operating entity: the programs, FCRA and 12A/80G sit with the older society.",
+      "earlier_operations_note": "Affiliated with the US-based Project Concern International (now Global Communities); that foreign parent does not count. Indian operations date from 1997-98. A separate Section 8 company was incorporated in 2018 but is not the operating entity."
+    },
+    {
+      "name": "Population Services International India",
+      "website": "https://psi.org.in/",
+      "entity_name": "Population Services International (PSI India), New Delhi",
+      "entity_type": "Society registered under the Societies Registration Act (registration no. 87; PAN AAATP1217A; FCRA 231650386)",
+      "registration_date": "Before 2016 (12A URN carries 1989; 80G URN carries 2010; exact society registration date not found)",
+      "L2": "Fail",
+      "tier": "T3 + T4",
+      "source": "https://causes.benevity.org/causes/356-5869958150400_e9ff ; https://discover.give.do/16GU/population-services-international/ ; https://psi.org.in/",
+      "evidence": "Own profile (Benevity, T3): 'PSI India, a non-profit, non-governmental local organisation (NGO) registered under the Indian Societies Act, started operations in 1988 in India.' Own homepage: 'Supporting the governments since 1988'. Give.do lists society registration no. 87, 12A URN AAATP1217AE19897 (1989) and 80G URN AAATP1217AF20109 (2010), so the Indian society held tax registrations before 2016. Gates grants to PSI (2004, 2012, 2014) went to the US parent in Washington DC and were not used. The exact society registration date was not found.",
+      "earlier_operations_note": "Its own timeline gives 1980 for PSI's work in India and its homepage says 'since 1988'. The US parent PSI (founded 1970) does not count."
+    }
+  ]
+}

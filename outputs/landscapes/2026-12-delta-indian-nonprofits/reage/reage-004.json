@@ -1,0 +1,104 @@
+{
+  "batch": "reage-004",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "results": [
+    {
+      "name": "SEWA BHARAT",
+      "website": "http://www.sewabharat.org",
+      "entity_name": "SEWA Bharat (All India Federation of Self-Employed Women's Association)",
+      "entity_type": "Society, Societies Registration Act 1860 (Reg. No. GUJ/1027/Ahmedabad); also a public trust, Bombay Public Trusts Act 1950 (F/989/Ahmedabad)",
+      "registration_date": "1984 (established; exact registration date not published)",
+      "L2": "Fail",
+      "tier": "T3 + T4",
+      "source": "https://sewabharat.org/?p=8 ; https://sewabharat.org/ ; https://discover.give.do/18CI/sewa-bharat-all-india-federation-of-self-employed-womens-association/ ; https://globalrec.org/?p=28194",
+      "evidence": "Own site: 'SEWA Bharat ... was established in 1984' and 'registered in India under the Societies Registration Act, 1860, with the registration number GUJ/1027/Ahmedabad. It is also registered as a Public Trust under The Bombay Public Trusts Act, 1950, under the registration number F/989/Ahmedabad.' Give.do lists the same registration number; GlobalRec gives 1984. The 1972 date in some sources is the parent SEWA union, not this entity. Every source puts registration decades before 2016.",
+      "earlier_operations_note": "The wider SEWA movement (trade union) began in Ahmedabad in 1972; SEWA Bharat is the national federation set up in 1984."
+    },
+    {
+      "name": "Science Gallery Bengaluru",
+      "website": "https://bengaluru.sciencegallery.com",
+      "entity_name": "SCIENCE GALLERY BENGALURU (CIN U92419KA2015NPL083911)",
+      "entity_type": "Not-for-profit company (NPL, Section 8), RoC Bangalore",
+      "registration_date": "2015-11-05",
+      "L2": "Fail",
+      "tier": "T1 (MCA data via aggregators)",
+      "source": "https://tofler.in/science-gallery-bengaluru/company/U92419KA2015NPL083911 ; https://www.instafinancials.com/company/science-gallery-bengaluru/U92419KA2015NPL083911 ; https://paperli.ai/company/science-gallery-bengaluru-U92419KA2015NPL083911 ; https://qorpiq.com/company/science-gallery-bengaluru/U92419KA2015NPL083911",
+      "evidence": "MCA-derived registry listings give CIN U92419KA2015NPL083911 (year 2015 in the CIN, NPL = not-for-profit) and incorporation date 5 November 2015 at RoC Bangalore. This matches the earlier finding of a FY 2015-16 annual return. Registered about two months before the 1 Jan 2016 cutoff, so it fails narrowly. (Tofler blocked direct fetch; date taken from search-result snippets of several aggregators, which agree.)",
+      "earlier_operations_note": "Part of the international Science Gallery network (foreign network does not count); the Indian company itself dates to Nov 2015. Narrow miss: worth a human look if the cutoff is applied flexibly."
+    },
+    {
+      "name": "Seeking Modern Applications for Real Transformation (SMART)",
+      "website": "http://smartngo.org",
+      "entity_name": "Seeking Modern Applications for Real Transformation (SMART)",
+      "entity_type": "Society, Societies Registration Act 1860 (New Delhi; runs Radio Mewat, Haryana)",
+      "registration_date": "1997 (exact date not published)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "http://smartngo.org",
+      "evidence": "Own site: 'Seeking Modern Applications for Real Transformation (SMART) was registered in 1997 under the Societies Registration Act, 1860 with non-profiteering objectives.' No independent registry record found, but there is no conflicting source and the earlier screen also found 1997. Namesake caution: a Pakistani NGO 'SMART' (Social-Mobilization, Advocacy, Research and Training, Quetta, 1997/1999) is a different organization.",
+      "earlier_operations_note": "None relevant."
+    },
+    {
+      "name": "Self Reliant Initiatives Through Joint Action (SRIJAN)",
+      "website": "https://srijanindia.org",
+      "entity_name": "Self Reliant Initiatives through Joint Action (SRIJAN)",
+      "entity_type": "Public charitable trust (Reg. No. 332 of Book IV), New Delhi",
+      "registration_date": "January 2000 (per directories); 80G issued 2008-09",
+      "L2": "Fail",
+      "tier": "T4 + T3",
+      "source": "https://discover.give.do/17KD/srijan-self-reliant-initiatives-through-joint-actions/ ; https://www.csrbox.org/India_organization_Delhi-SRIJAN-(-Self-Reliant-Initiatives-through-Joint-Action-)_8929 ; https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/SRIJAN.html ; https://www.ashoka.org/en/fellow/ved-arya",
+      "evidence": "Give.do: Trust, registration '332 of Book IV', 'Since 1997', 80G number AABTS7533HF20080 (issued 2008). Directory and Wikipedia mirror: set up informally in April 1997 by Ved Arya and registered as a public charitable trust in January 2000. The exact 2000 date rests on weak sources, but the 80G approval in 2008 (also found by the earlier screen) independently shows the trust existed well before 2016.",
+      "earlier_operations_note": "Informal work from April 1997 before the trust registration (does not count either way). Not to be confused with Srijan Foundation (Jharkhand, 2001), a separate trust."
+    },
+    {
+      "name": "Sir Dorabji Tata Trust",
+      "website": "http://www.tatatrusts.org",
+      "entity_name": "Sir Dorabji Tata Trust",
+      "entity_type": "Public charitable trust, Mumbai",
+      "registration_date": "1932",
+      "L2": "Fail",
+      "tier": "T3 + T2",
+      "source": "https://www.tatatrusts.org/about-tatatrusts/our-history-1907-2000 ; https://en.wikipedia.org/wiki/Sir_Dorabji_Tata_and_Allied_Trusts ; https://www.tata.com/community/sir-dorabji-tata-trust-and-allied-trusts",
+      "evidence": "Tata Trusts' own history and Tata Group pages, plus Wikipedia, state Sir Dorabji Tata bequeathed his wealth to the newly registered Sir Dorabji Tata Trust in 1932. Universally documented; far before 2016.",
+      "earlier_operations_note": "None relevant."
+    },
+    {
+      "name": "Sir Ratan Tata Trust",
+      "website": "https://www.tatatrusts.org",
+      "entity_name": "Sir Ratan Tata Trust",
+      "entity_type": "Public charitable trust, Mumbai",
+      "registration_date": "1919",
+      "L2": "Fail",
+      "tier": "T3 + T2",
+      "source": "https://www.tatatrusts.org/about-tatatrusts/sir-ratan-tata ; https://www.tata.com/community/sir-ratan-tata-trust-and-allied-trusts ; https://en.wikipedia.org/wiki/Ratanji_Tata",
+      "evidence": "Tata Trusts and Tata Group pages: the trust was established in 1919 under the will of Sir Ratan Tata (died 1918). Far before 2016.",
+      "earlier_operations_note": "None relevant."
+    },
+    {
+      "name": "Sitaram Bhartia Institute of Science and Research",
+      "website": "https://www.sitarambhartia.org/",
+      "entity_name": "Sitaram Bhartia Institute of Science and Research (formerly Sitaram Bhartia Institute of Scientific Research)",
+      "entity_type": "Non-profit research institution (legal form - society or trust - not confirmed)",
+      "registration_date": "On or before 11 Dec 1979 (exact registration date not found)",
+      "L2": "Fail",
+      "tier": "T1 (Government of India Income Tax notifications) + T3",
+      "source": "https://taxguru.in/income-tax/notification-so715income-tax-dated-07021980.html ; https://taxguru.in/income-tax/notification-so1603income-tax-dated-09021987.html ; https://www.incometaxindia.gov.in/w/1663-notification-s.o.1663-date-of-issue-25/3/1991 ; https://www.sitarambhartia.org/about-us",
+      "evidence": "Income Tax notification S.O. 715 (7 Feb 1980) approves 'Sitaram Bhartia Institute of Scientific Research, New Delhi' under s.35(1)(ii) for 11-12-1979 to 10-12-1982; S.O. 1603 (1987) renews approval for 28-3-1984 to 31-3-1986 at 27 Bara Khamba Road, New Delhi; later notifications (1991, 2005) continue it. Approval as a scientific research association requires an existing legal entity, so the entity was registered by 1979. Own site says the current Director has led it since 2003. The exact registration date and Act were not found, but every source puts the entity decades before 2016; the change from 'Scientific Research' to 'Science and Research' is a rename of the same institute (same founder name, same s.35 approval chain), which keeps the original date.",
+      "earlier_operations_note": "None relevant. Legal form not confirmed; the L1 check should verify it is a trust/society/Section 8 and not another form."
+    },
+    {
+      "name": "Tata Steel Foundation",
+      "website": "https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation",
+      "entity_name": "TATA STEEL FOUNDATION (CIN U85300MH2016NPL284815)",
+      "entity_type": "Section 8 company (Companies Act 2013), RoC Mumbai; wholly owned subsidiary of Tata Steel Limited",
+      "registration_date": "2016-08-16",
+      "L2": "Pass",
+      "tier": "T1 (MCA data via aggregators) + T3 (annual reports)",
+      "source": "https://tofler.in/tata-steel-foundation/company/U85300MH2016NPL284815 ; https://www.instafinancials.com/company/tata-steel-foundation/U85300MH2016NPL284815 ; https://paperli.ai/company/tata-steel-foundation-U85300MH2016NPL284815 ; https://www.tatasteel.com/media/14992/tsf-annual-report-2019-20.pdf",
+      "evidence": "MCA-derived listings give CIN U85300MH2016NPL284815 (year 2016, NPL) and incorporation date 16 August 2016. Tata Steel Foundation annual reports state it was incorporated on August 16, 2016 under Section 8 of the Companies Act, 2013, as a wholly owned subsidiary of Tata Steel Limited. It is a new incorporation, not a renamed older entity, and its programmes are run by the Foundation itself rather than hosted by an older non-profit. Registered after 1 Jan 2016.",
+      "earlier_operations_note": "Tata Steel's community and CSR work goes back decades (programmes cited from 2009 and much earlier), run by Tata Steel Limited (a for-profit company, which does not count) and by older Tata Steel-promoted societies such as Tata Steel Rural Development Society. These earlier operations do not change the Foundation's 2016 registration date. FLAG for review: a corporate CSR foundation of a listed company taking over long-running programmes; it may still need scrutiny on L2.not_incubator/L3 fit and on whether the program team regards it as 'young'."
+    }
+  ]
+}

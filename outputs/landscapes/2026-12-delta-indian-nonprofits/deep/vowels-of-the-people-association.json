@@ -1,0 +1,163 @@
+{
+  "name": "Vowels of the People Association (VOPA)",
+  "legal_entity": "Vowels of the People Association, Section 8 company, CIN U85300PN2018NPL178277, incorporated 24 Aug 2018, RoC Pune, status Active (InstaFinancials; Qorpiq). VOPA's privacy policy also describes it as a Section 8 non-profit under the Companies Act, 2013, and it issues 80G receipts.",
+  "website": "https://vopa.in/",
+  "one_liner": "Pune-based Section 8 non-profit that builds and runs government-owned public digital platforms for school education and mental health in Maharashtra: V-School (a teacher-created vernacular learning app), the NIPUN Maharashtra AI-enabled FLN assessment app for SCERT Maharashtra, MYCA (mental health) and SAIYAM (addiction prevention).",
+  "sector": "Education (FLN assessment, digital learning, teacher capacity) and school mental health; Schedule VII (ii), with (i) for preventive health and (iii) for marginalised learners",
+  "hq": "Paud Road, Kothrud, Pune, Maharashtra (the MCA registered address is in Kalewadi, Pune)",
+  "product": "Four platforms, all published by developer 'VOPA' on Google Play. (1) NIPUN Maharashtra (SCERTM), com.nipun: 100K+ downloads, v2.0 updated 24 Nov 2026. It runs AI-assisted oral reading fluency assessments with teacher-led FLN assessments and has school-to-state dashboards. It is integrated with SHALARTH/SARAL and hosted on GCC-compliant government cloud. (2) V-School: Liberating Education, com.vopa.app: 1M+ downloads, launched as an app in June 2021. It works offline and covers the State Board syllabus in Marathi, Semi-English and Urdu, with 14,000+ teacher-made videos and a ChatGPT-API feature for revision questions. (3) MYCA – Mental Health for All, com.mycaapp: 5K+ downloads, launched 2024. (4) SAIYAM Olympiad platform: school registration, activity tracking and evidence uploads.",
+  "tech_first": {
+    "status": "Tech-first (core): platforms VOPA builds and maintains are its main delivery mechanism; government programmes run on them",
+    "finding": "VOPA's programmes all run on software it builds. It describes itself as a builder of 'open-source, frugally engineered platforms' for government deployment. Its projects page separates 'Platform: the technology, built, maintained, and scaled by VOPA' from the projects that use it. The 35-person team includes a Technology Team covering mobile apps, AI-enabled learning systems, digital assessment tools and public dashboards, led by Technology Lead Luv Singh. The founder is credited with the product architecture and UX of the NIPUN platform. Google Play lists three live apps from developer 'VOPA' (NIPUN Maharashtra, V-School, MYCA), all updated in 2025-26. The state government uses VOPA's tech: SCERT Maharashtra adopted it for Mission NIPUN, after earlier district deployments of V-School's FLN-tracking feature (Wardha 2023-25, Thane 2024-25, Ratnagiri 2024). Caveats: no public VOPA GitHub repositories were found ('github.com/vopa' is an unrelated 2015 account), so the 'open source' claim is unverified. The careers site (careers.vopa.in) is a JavaScript app and its openings could not be read.",
+    "sources": [
+      "https://vopa.in/about",
+      "https://vopa.in/team",
+      "https://vopa.in/platforms",
+      "https://vopa.in/projects",
+      "https://vopa.in/founder",
+      "https://play.google.com/store/apps/developer?id=VOPA",
+      "https://play.google.com/store/apps/details?id=com.nipun",
+      "https://play.google.com/store/apps/details?id=com.vopa.app",
+      "https://education21.in/?p=5117"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Statewide government deployment. VOPA is the technology and knowledge partner for Mission NIPUN Maharashtra (SCERT Maharashtra, all 36 districts). Its impact page reports 4 statewide assessment rounds (Dec 2025 to Mar 2026) covering 37 lakh+ students in grades 2-5 and 65,000+ schools, with 1.51 lakh teachers and headmasters, 6,000 education officers, 15 lakh+ supervisor verifications, 1,050 tribal ashram schools and 89% assessment-data reliability. A SCERT Director testimonial appears on the homepage. The NIPUN app shows 100K+ installs on Google Play. V-School reports 3M+ learners, 45M+ content views and 3,500+ teacher content creators, about 50% of them women; Google Play shows 1M+ installs. Independent and media sources broadly agree: Education21 (Aug 2023) gives 3M students and 40,000 teachers, and the CSR Universe (Jan 2025) gives 3M students and 100,000 teachers. VOPA's own district studies include the Wardha Deepasthambha project, where Grade 3 story-level reading rose from 8% to 32% (VOPA-reported), and a Nanded road-safety course with a baseline-endline study described as independent. External validation: Winner, Just AI Awards Asia-Pacific 2025 (Digital Empowerment Foundation), for Mission NIPUN Maharashtra; awardee at the Koita Foundation Tech Awards 2025 (Feb 2026), where VOPA's site says runner-up. Caveats: the Just AI write-up cites '70 lakh students across 1.2 lakh schools', which conflicts with VOPA's own 37-38 lakh / 65-70K schools; the lower, self-reported figures are used here. No third-party RCT or formal evaluation of learning outcomes was found.",
+    "sources": [
+      "https://vopa.in/impact",
+      "https://vopa.in/",
+      "https://vopa.in/projects",
+      "https://play.google.com/store/apps/details?id=com.nipun",
+      "https://play.google.com/store/apps/details?id=com.vopa.app",
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-report-2025-2.pdf",
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-Profile-Book.pdf",
+      "https://armman.org/armman-awarded-for-innovation-in-artificial-intelligence-for-social-impact/",
+      "https://education21.in/?p=5117",
+      "https://thecsruniverse.com/articles/-we-believe-education-is-more-than-lessons-and-assessments-it-is-hope-it-is-empowerment-prafulla-shashikant-vopa"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "VOPA uses AI. NIPUN runs AI-assisted oral reading fluency assessment; the Just AI profile says it uses 'OpenAI-powered fluency assessment and remediation tools' and models for handwriting and numeracy. V-School has a ChatGPT-API feature. Evidence of responsible-AI practice: (a) it won the Just AI Awards 2025, which judges justice and equity in AI, and the jury profile cites 'privacy-preserving design', 'data ethics' and 'transparency'. That text likely draws on VOPA's own application. (b) The design is human-in-the-loop: assessments are teacher-led, with 15 lakh+ supervisor verifications and 89% reported data reliability. (c) Data is hosted on GCC-compliant government cloud and integrated with official state systems (Play listing v2.0). (d) The founder page says MYCA was built 'with privacy and age-appropriateness as core design principles'. Gaps: no published AI or ethics principles, no model bias or accuracy evaluation for Marathi ORF, and no child-data consent policy for the apps. The vopa.in privacy policy covers only the website and donations. Open-source code was not found. Children's speech data being processed through a third-party LLM provider is a question worth asking.",
+    "sources": [
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-Profile-Book.pdf",
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-report-2025-2.pdf",
+      "https://vopa.in/impact",
+      "https://vopa.in/privacy-policy",
+      "https://vopa.in/founder",
+      "https://play.google.com/store/apps/details?id=com.nipun",
+      "https://education21.in/?p=5117"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): VOPA builds and maintains its own apps (NIPUN Maharashtra, V-School, MYCA, SAIYAM) and has a tech team. Tested at statewide scale: the SCERT Maharashtra deployment covers about 37 lakh students and 65,000+ schools, V-School has 1M+ installs, and it won the Just AI Awards 2025. Responsible AI is Partial: it has human-in-the-loop design, government-cloud hosting and an award judged on ethics, but no published AI principles or bias evaluation. Under the profile's rule (Partial counts), this meets Strong.",
+  "founders": [
+    {
+      "name": "Prafulla Shashikant",
+      "role": "Founder-Director (Founder; 'Social Impact Systems Architect')",
+      "linkedin": "https://www.linkedin.com/in/prafulla-shashikant-52896ab7/",
+      "background": "From Ambajogai, Beed district, and a first-generation learner from a marginalised Dalit community. Mechanical engineer from Government College of Engineering, Aurangabad. Prepared for the civil services at YASHADA, Pune; one account says he cleared the mains, another the prelims. He also pursued an MA in Economics. Spent about six years with SEARCH/NIRMAN, Gadchiroli (Dr Abhay Bang) and MKCL, Pune, and did the PGPDM at SPJIMR. Co-founded the youth activism group Janeev. Founded VOPA in 2018 and led the design of V-School (2020), MYCA (2024), the NIPUN platform (2025) and SAIYAM. The MCA director list does not show a 'Prafulla Shashikant' but does show 'Prafulla Chandrakant Wadmare' (DIN 08206139). This is probably the same person under his legal name (strategic advisor Pratik Wadmare shares the surname), but no source confirms it.",
+      "full_time": "Yes",
+      "full_time_evidence": "VOPA's site and media interviews (TBI 2022, Education21 2023, CSR Universe 2025) all describe him as founder-director, and his VOPA biography is his whole career since 2018. TBI says he drew no salary for much of the journey and his family supported him. No other current role was found.",
+      "sources": [
+        "https://vopa.in/founder",
+        "https://thebetterindia.com/294527/maharashtra-man-develops-unique-free-learning-app-for-rural-children-vopa-vschool",
+        "https://education21.in/?p=5117",
+        "https://thecsruniverse.com/articles/-we-believe-education-is-more-than-lessons-and-assessments-it-is-hope-it-is-empowerment-prafulla-shashikant-vopa",
+        "https://qorpiq.com/company/vowels-of-the-people-association/U85300PN2018NPL178277"
+      ]
+    },
+    {
+      "name": "Rutuja Jeve (Rutuja Mahendra Jeve)",
+      "role": "Co-founding supporter; Director on the MCA record (DIN 08842947); listed on the website as Honorary Director; described in Reader's Digest India as executive director",
+      "linkedin": "https://www.linkedin.com/in/rutuja-jeve-34525082/",
+      "background": "Reader's Digest India (search snippet; full text paywalled or 403) says Prafulla started VOPA in 2018 'with support from now executive director, Rutuja Jeve'. VOPA's team page says she 'provides strategic guidance and institutional direction, with deep expertise in education and social impact'. Her education and prior roles were not found in public sources.",
+      "full_time": "Unclear",
+      "full_time_evidence": "The 'Honorary Director' title on vopa.in/team suggests an unpaid, possibly part-time board role. The earlier 'executive director' description conflicts with this. No LinkedIn snippet could be read.",
+      "sources": [
+        "https://vopa.in/team",
+        "https://qorpiq.com/company/vowels-of-the-people-association/U85300PN2018NPL178277",
+        "https://magzter.com/ar/stories/lifestyle/Readers-Digest-India/NO-CHILD-LEFT-BEHIND"
+      ]
+    },
+    {
+      "name": "Shilpa Hulsurkar (Shilpa Purushottam Hulsurkar)",
+      "role": "Co-founding supporter (founder's wife, per Reader's Digest India); now Strategic Advisor",
+      "linkedin": "https://www.linkedin.com/in/shilpa-hulsurkar/",
+      "background": "Reader's Digest India (search snippet) names her, with Rutuja Jeve, as supporting the founding in 2018. The MCA registered-office address is given 'C/O Shilpa Purushottam Hulsurkar' in Pune. VOPA's team page credits her with 'extensive experience in the education and social impact sectors'. Her specific prior roles were not verified.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Listed only as a Strategic Advisor, not as staff, so she is probably not full-time at VOPA.",
+      "sources": [
+        "https://vopa.in/team",
+        "https://www.InstaFinancials.com/company/vowels-of-the-people-association/U85300PN2018NPL178277",
+        "https://magzter.com/ar/stories/lifestyle/Readers-Digest-India/NO-CHILD-LEFT-BEHIND"
+      ]
+    },
+    {
+      "name": "Akash Dattatraya Bhor",
+      "role": "Individual promoter on the MCA record (DIN 08206140); current VOPA role unknown",
+      "linkedin": "Not found",
+      "background": "Listed as a promoter, with a DIN adjacent to Prafulla's, so probably one of the 'two friends' the founder page says joined at founding (an inference). Not on the current team page. No public background was found.",
+      "full_time": "No",
+      "full_time_evidence": "Absent from the current leadership and team listing on vopa.in/team. He appears inactive in operations, though this is not confirmed.",
+      "sources": [
+        "https://qorpiq.com/company/vowels-of-the-people-association/U85300PN2018NPL178277",
+        "https://vopa.in/team",
+        "https://vopa.in/founder"
+      ]
+    }
+  ],
+  "other_leadership": "Prajakta Panchal, Programme Lead (https://www.linkedin.com/in/prajaktahpanchal/). Luv Singh, Technology Lead, 'leads engineering across all digital platforms, infrastructure, and AI-enabled systems' (https://www.linkedin.com/in/luv-singh-ai/). Strategic advisors Pratik Wadmare and Arvind Ilamaran. Former director: Vedvati Vivek Lele. Source: https://vopa.in/team",
+  "contact": "hr.vopa@vopa.in, the only email on the contact page and used for partnerships too; accounts@vopa.in for donations; app support at contact.vschool@gmail.com. Contact page: https://vopa.in/contact. LinkedIn: https://www.linkedin.com/company/vowels-of-the-people",
+  "funding_backers": "Supporters listed on vopa.in/donate: ACT (ACT Grants / ACT for Education EdTech fund), Koita Foundation, Bajaj Finserv, NOCIL (CSR funder of MYCA), Morde Foods, Tarachand Ramnath Seva Trust, Atlan, Asymmetrical Learning, Room to Read and CEGIS. The founder page also credits Edumentum and UnLtd India for V-School. ACT helped scale V-School to two more districts and introduced VOPA to Koita (CSR Universe 2025). The org had no 80G certificate for its first 2-3 years and relied on crowdfunding, including Milaap. Early finances were tiny: FY2019 income of Rs 4.64 lakh (GiveDo). Its MCA filings appear to lag: the latest balance sheet on record is 31 Mar 2023 (InstaFinancials). No grant amounts are public.",
+  "team_size": "35 team members, average age under 30 (vopa.in/team, 2026). The core team was 4 people in the V-School phase (CSR Universe, Jan 2025).",
+  "reach_metrics": "NIPUN Maharashtra: about 37-38 lakh students in grades 2-5, 65,000-70,000 schools, 1.51-1.6 lakh teachers and headmasters, 6,000 education officers, all 36 districts, 4 statewide rounds (Dec 2025 to Mar 2026), 100K+ Play installs. V-School: 3M+ learners, 45M+ views, 14,000+ videos, 3,500+ teacher creators, 1M+ Play installs. SAIYAM: 200+ schools, 9,100+ students (Pune, 2025). MYCA: 5K+ installs. Homepage totals: 3.8M+ learners and 50M+ FLN assessments.",
+  "recent_activity": "NIPUN Maharashtra app v2.0 updated on Google Play on 24 Nov 2026. MYCA updated 27 Oct 2026. Monthly magazine published through the July 2026 edition (vopa.in/publications). Koita Foundation Tech Awards, 6 Feb 2026 (ARMMAN release dated 5 Feb 2026). The 8th Foundation Day LinkedIn post is from 2026.",
+  "red_flags": [
+    "Founder name mismatch: the public name 'Prafulla Shashikant' does not appear on the MCA director list, which shows 'Prafulla Chandrakant Wadmare'. Probably the same person under his legal name, but unconfirmed; confirm before diligence.",
+    "MCA filings appear stale: the last AGM recorded on aggregators is 30 Sep 2023 (FY2022-23 balance sheet). Check FY24 and FY25 compliance.",
+    "Reach figures differ across sources: the Just AI write-up claims 70 lakh students and 1.2 lakh schools against VOPA's 37-38 lakh and 65-70K. Teacher counts range from 40,000 to 100,000 to 160,000 depending on source and year.",
+    "Dependence on one state: almost all reach comes through Government of Maharashtra and SCERT. Another state partner, Open Links Foundation (Vinoba), runs a parallel SCERT platform.",
+    "It claims to be open source, but no public code repositories were found. Its AI relies on a third-party LLM provider (OpenAI) and processes children's data, with no published AI or child-data policy for its apps.",
+    "The public contact email is an HR address, and the Readers Digest source was paywalled (403); details from it come from search snippets only."
+  ],
+  "insights": [
+    "Its main tech is now government-owned infrastructure. SCERT approached VOPA to scale V-School's district FLN feature statewide, and VOPA builds it through the state (GCC cloud, SHALARTH/SARAL integration). A 'scale to a second state' or 'NIPUN-as-a-DPG' pitch fits; the founder has said they plan to offer customisable NIPUN features to other states (CSR Universe, Jan 2025).",
+    "It is already in The Delta's peer network. It is an ACT Grants and Koita Foundation grantee and was honoured at the Feb 2026 Koita Tech Awards alongside current-cohort organisations Adalat AI, CIVIS and Farmers for Forests. It also won the Just AI Awards 2025 alongside Adalat AI. A warm introduction through ACT or Koita (or Adalat AI) is likely the best route.",
+    "Its gaps are organisational, not technical: a lean, young team (35 people, average age under 30), a single founder-architect, unpublished AI governance, lagging MCA filings and a wide set of programmes (FLN, mental health, addiction, matrimonial platform). Incubator support on governance, responsible-AI policy for children's speech data, impact evaluation and a second-state expansion is a concrete offer. The founder's story (Dalit first-generation learner, SEARCH alumnus) features in media and could help with storytelling and fundraising."
+  ],
+  "level_1_2_notes": "L1: Section 8 company, CIN U85300PN2018NPL178277 ('NPL'), self-declared Section 8 with 80G. L2 age: incorporated 24 Aug 2018, at least 2016 (T1-aggregator plus T3). Not an incubator. Schedule VII (ii) education is primary, with (i) preventive mental health as a secondary area.",
+  "sources_by_tier": {
+    "T1": [
+      "https://www.InstaFinancials.com/company/vowels-of-the-people-association/U85300PN2018NPL178277",
+      "https://qorpiq.com/company/vowels-of-the-people-association/U85300PN2018NPL178277"
+    ],
+    "T2": [
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-report-2025-2.pdf",
+      "https://justai.defindia.org/wp-content/uploads/2026/01/Just-AI-Profile-Book.pdf",
+      "https://armman.org/armman-awarded-for-innovation-in-artificial-intelligence-for-social-impact/",
+      "https://thebetterindia.com/294527/maharashtra-man-develops-unique-free-learning-app-for-rural-children-vopa-vschool",
+      "https://thecsruniverse.com/articles/-we-believe-education-is-more-than-lessons-and-assessments-it-is-hope-it-is-empowerment-prafulla-shashikant-vopa",
+      "https://education21.in/?p=5117",
+      "https://play.google.com/store/apps/developer?id=VOPA"
+    ],
+    "T3": [
+      "https://vopa.in/",
+      "https://vopa.in/about",
+      "https://vopa.in/team",
+      "https://vopa.in/founder",
+      "https://vopa.in/impact",
+      "https://vopa.in/platforms",
+      "https://vopa.in/projects",
+      "https://vopa.in/donate",
+      "https://vopa.in/privacy-policy",
+      "https://vopa.in/contact"
+    ],
+    "T4": [
+      "https://discover.give.do/18P9/vopa-vowels-of-the-people-association/",
+      "https://gobarefoot.co/api/public/organization/63167/Vowel's-Of-Peoples-Association"
+    ]
+  },
+  "assessed_on": "2026-12-08"
+}

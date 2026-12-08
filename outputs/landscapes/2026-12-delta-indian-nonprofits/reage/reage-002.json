@@ -1,0 +1,104 @@
+{
+  "batch": "reage-002",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "results": [
+    {
+      "name": "Deendayal Research Institute",
+      "website": "https://www.dri.org.in/",
+      "entity_name": "Deendayal Research Institute (Deen Dayal Research Institute, New Delhi)",
+      "entity_type": "Society (Delhi), registration no. 3636; NGO Darpan DL/2009/0007463; FCRA 231650448",
+      "registration_date": "1968 (founding year; exact registration date not found, all evidence pre-2016)",
+      "L2": "Fail",
+      "tier": "T3 (own site) + T4 directory registration fields + T1 Income Tax notification",
+      "source": "https://www.dri.org.in/about ; https://give.do/discover/3MA/deendayal-research-institute/ ; https://www.incometaxindia.gov.in/w/168-notification-168-date-of-issue-11/5/2007",
+      "evidence": "Own site: founded by Nanaji Deshmukh in 1968. Give.do lists it as a Society, registration number 3636, NGO Darpan ID DL/2009/0007463, which means it was already on the NGO registry by 2009. A 2007 Income Tax notification approved 'Deen Dayal Research Institute, New Delhi' under s.35(1)(iii), so the entity existed by 2007. Give.do gives a conflicting establishment year of 1988; either year is before 2016.",
+      "earlier_operations_note": "Operating since 1968 (Chitrakoot and other rural projects)."
+    },
+    {
+      "name": "Dvara Research Foundation",
+      "website": "https://www.dvara.com/research/",
+      "entity_name": "Dvara Research Foundation",
+      "entity_type": "Section 8 company (CIN U67190TN2008NPL068733, ROC Chennai)",
+      "registration_date": "2008-08-04",
+      "L2": "Fail",
+      "tier": "T1",
+      "source": "https://www.tofler.in/dvara-research-foundation/company/U67190TN2008NPL068733 ; https://www.instafinancials.com/company/dvara-research-foundation/U67190TN2008NPL068733",
+      "evidence": "MCA aggregators Tofler and InstaFinancials give CIN U67190TN2008NPL068733, incorporated 4 Aug 2008, status Active; the CIN year (2008) and NPL code agree. The entity was formerly known as IFMR Finance Foundation (renamed; same CIN), so the 2008 date stands.",
+      "earlier_operations_note": "Previously operated as IFMR Finance Foundation (same company, renamed)."
+    },
+    {
+      "name": "Education for Employability Foundation (E2 Foundation)",
+      "website": "https://www.e2findia.org/",
+      "entity_name": "Education for Employability Foundation (E2 Foundation)",
+      "entity_type": "Public charitable trust, New Delhi (the annual report refers to 'the Trust'; trustees Ved Arya and Sushil Ramola); NGO Darpan lists registration no. 1726, Delhi",
+      "registration_date": "Unknown (trust existed before 1 Apr 2017; exact registration date not found)",
+      "L2": "Unclear",
+      "tier": "T3 (own audited annual report) + T1 NGO Darpan (search-result snippet; the page is JS-rendered and could not be read directly)",
+      "source": "https://www.e2findia.org/__l5e/assets-v1/198616ee-b506-42c8-887a-d5812c12df4a/AnnualReportE2F2018-19.pdf ; https://www.e2findia.org/annual-reports ; https://ngodarpan.gov.in/index.php/home/statewise_ngo/15542/7/102?per_page=50 ; https://www.gatesfoundation.org/about/committed-grants/2025/11/inv-088984",
+      "evidence": "The audited balance sheet at 31 Mar 2019 (DMA & Associates, signed 28 Jun 2019) shows a brought-forward deficit of Rs 1,86,702 and a vehicle asset at 31 Mar 2018. The 31 Mar 2018 balance carried forward a prior-year deficit, so the trust existed and kept accounts before 1 Apr 2017. No trust deed date, 12A/80G date or registry date was found. The site's About and Annual Reports pages and the 2018-19 to 2022-23 reports give no registration date. The registration number 1726 (Delhi) has no year in it. Note the namesake Education FOR EMPLOYMENT Foundation (CIN U80903DL2013NPL261181, incorporated 27 Nov 2013); it is a different, unrelated entity. Registration in 2016 cannot be ruled out, so the result is Unclear, leaning Fail.",
+      "earlier_operations_note": "Has hosted The Buddha Institute / Buddha Fellowship Program since 2019 (per AR 2022-23); Buddha Fellows were mentored in FY2018-19."
+    },
+    {
+      "name": "Federation of Obstetric and Gynaecological Societies of India",
+      "website": "https://www.fogsi.org/",
+      "entity_name": "Federation of Obstetric and Gynaecological Societies of India (FOGSI)",
+      "entity_type": "Society (Societies Registration Act 1860, reg. no. 2573, Bombay) and public trust (Bombay Public Trusts Act 1950, F-810 (BOM))",
+      "registration_date": "1950-51 (society registration no. 2573 dated 1950-51; formed 6 Jan 1950)",
+      "L2": "Fail",
+      "tier": "T3 (own constitution, admin guidelines, audited statements)",
+      "source": "https://fogsi.org/wp-content/uploads/2025/01/FOGSI-Admin-GuidelinesSept-2021.pdf ; https://fogsi.org/wp-content/uploads/2024/09/Final-FOGSI-abridge-bal.sheet_.-income-exp.23-24.pdf ; https://en.wikipedia.org/wiki/Federation_of_Obstetric_and_Gynaecological_Societies_of_India",
+      "evidence": "FOGSI's admin guidelines say 'Registered under Society Act 1860: 2573 dt. 1950-51'. They also give public trust registration F-810 (BOM) and a 12A registration TR-4879 dated 4.8.1976. Its audited 2023-24 statements repeat F-810. FOGSI was formed in Madras on 6 Jan 1950. All dates are long before 2016.",
+      "earlier_operations_note": "Professional federation since 1950."
+    },
+    {
+      "name": "IT For Change",
+      "website": "https://itforchange.net/",
+      "entity_name": "IT for Change",
+      "entity_type": "Society registered under the Karnataka Societies Registration Act 1960 (reg. S.NO 301/2000-2001); PAN AAAAI0603A; FCRA 94421114",
+      "registration_date": "2000 (registration no. 301/2000-2001)",
+      "L2": "Fail",
+      "tier": "T3 (own About page / annual report) + T4 directory registration fields",
+      "source": "https://itforchange.net/aboutus ; https://discover.give.do/Q43/it-for-change/ ; https://annual-reports.itforchange.net/Annual_Report_2016-17/overview.html",
+      "evidence": "Its own About page says it is a not-for-profit society registered under the Karnataka Societies Registration Act 1960, established 2000. Give.do lists the registration number as S.NO 301/2000-2001 and 'Since 2000'. The namesake 'India IT For Change Social Services' (CIN U72900KA2013NPL067516) is a different entity and was ignored.",
+      "earlier_operations_note": "Operating since 2000."
+    },
+    {
+      "name": "Innovators In Health (India)",
+      "website": "http://www.innovatorsinhealth.org/",
+      "entity_name": "Innovators In Health India",
+      "entity_type": "Trust (registered head office Patna, Bihar); deed no. 1667, Book 4/2010; NGO Darpan BR/2016/0108782; FCRA 31170586",
+      "registration_date": "2010 (trust deed registered in 2010; exact day not found)",
+      "L2": "Fail",
+      "tier": "T4 directory registration fields (Give.do), consistent with T3 (own social posts)",
+      "source": "https://discover.give.do/2JE/innovators-in-health-india ; https://stoptb.org/partners/partner_profile2.asp?PID=70417 ; https://www.findglocal.com/IN/Samastipur/238773690589/Innovators-In-Health",
+      "evidence": "Give.do describes it as a non-profit trust established 2010 and gives registration deed number 1667 (Book 4/2010); the deed year is 2010. The Darpan ID year (2016) is when it enrolled on NGO Darpan, not the registration date. An April 2026 post on its own channels refers to celebrating 16 years, which fits 2010. The Give.do page now returns 404, so the deed fields come from a search snippet. The foreign parent (Innovators In Health, US, MIT origin 2007) does not count.",
+      "earlier_operations_note": "Started as an MIT student project in 2007, with Bihar operations from 2008, under a US 501(c)(3) parent. The Indian trust was registered in 2010."
+    },
+    {
+      "name": "Jagriti Sewa Sansthan",
+      "website": "https://jecp.in/",
+      "entity_name": "Jagriti Sewa Sansthan",
+      "entity_type": "Society (Societies Registration Act 1860), reg. no. 3210/Gorakhpur; PAN AAATJ6421C; FCRA 136380066",
+      "registration_date": "Before 2011 (exact date not found; the named society was operating as the Yatra's organiser by Jan 2011, and it says it has worked since 2001)",
+      "L2": "Fail",
+      "tier": "T2 (YourStory 2011) + T3 (own Milaap campaign, Benevity profile, JECP site)",
+      "source": "https://yourstory.com/2011/01/tata-jagrti-yatra-reaches-deoria-headquarters-of-the-jagriti-sewa-sansthan ; https://milaap.org/campaigns/jagriti-yatra ; https://causes.benevity.org/causes/356-AAATJ6421C ; https://give.do/discover/19XN/jagriti-sewa-sansthan/ ; https://jecp.in/who-we-are/about-us",
+      "evidence": "In January 2011, YourStory (T2) called Deoria the 'headquarters of the Jagriti Sewa Sansthan', the body running the Tata Jagriti Yatra, so the named society existed by 2010-11. Its own Milaap campaign says it is 'registered as NGO (Reg no-3210/Gorakhpur)', FCRA 136380066, and has worked 'since 2001'. Benevity says it is registered under the Societies Registration Act 1860. The exact registration date was not found. The NGO Darpan entry 768/2009-2010 belongs to a namesake, Jan Jagriti Sewa Sansthan (Basharatpur, Gorakhpur), and was NOT used. The GST registration of 24 Nov 2020 is a tax registration, not the society's registration. Every independent signal places the society's registration before 2016.",
+      "earlier_operations_note": "Jagriti Yatra since 2008; JECP (Deoria) since 2020. Note that JECP is described as an incubation initiative, which is relevant to L2.not_incubator."
+    },
+    {
+      "name": "Janaagraha Centre for Citizenship and Democracy",
+      "website": "http://www.janaagraha.org/",
+      "entity_name": "Janaagraha Centre for Citizenship and Democracy",
+      "entity_type": "Public charitable trust (Indian Trusts Act 1882), Bengaluru; PAN AAATJ6814H; FCRA 94421312; 12A AAATJ6814HE20055; NGO Darpan KA/2017/0167496",
+      "registration_date": "2001-12 (founded as a trust in December 2001; exact deed date not found; some listings give 2002 or 2005)",
+      "L2": "Fail",
+      "tier": "T2 (Wikipedia/media, MacArthur grantee record) + T4 directory registration fields",
+      "source": "https://en.wikipedia.org/wiki/Janaagraha ; https://give.do/discover/KSK/janaagraha/ ; https://bangaloreinternationalcentre.org/bcause/nonprofits/janaagraha-centre-for-citizenship-and-democracy/ ; https://www.macfound.org/grantee/janaagraha-centre-for-citizenship--democracy-10115683/",
+      "evidence": "Wikipedia says it was founded in December 2001 by Swati and Ramesh Ramanathan and is registered under the Indian Trusts Act 1882. Give.do says it is a trust with PAN AAATJ6814H and 12A AAATJ6814HE20055, 'Since 2005'. Bangalore International Centre lists it as a trust, 2002. The sources disagree on the year (2001, 2002 or 2005), but all are before 2016. Its FCRA number (94421312) is in the same old Karnataka series as IT for Change's (94421114, a society from 2000). The Darpan ID year 2017 is the enrolment year only.",
+      "earlier_operations_note": "Citizen campaigns in Bengaluru since 2001."
+    }
+  ]
+}

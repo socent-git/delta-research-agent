@@ -1,0 +1,124 @@
+{
+  "name": "Labhya",
+  "legal_name_note": "Labhya Foundation, Section 8 not-for-profit company, CIN U74999DL2017NPL321048, incorporated 21 Jul 2017, Delhi. Also holds 12A, 80G, FCRA (231661978) and CSR-1 (CSR00006649). Sources: instafinancials (T1, verify stage); give.do (T4).",
+  "website": "https://labhya.org/",
+  "one_liner": "Delhi-based Section 8 non-profit that works with state governments to build a daily 30-minute wellbeing/SEL class (mindfulness, stories, reflection, activities) into the public-school day for grades K-8. Government teachers deliver it.",
+  "sector": "Education / child wellbeing (SEL). Schedule VII (ii), with (iii).",
+  "hq": "New Delhi (12 Todar Mal Road, Bengali Market, per give.do). Field offices in Tripura, Gujarat and Uttarakhand.",
+  "product": "A government-mandated, teacher-led daily wellbeing class with a scripted teacher's handbook. Government master trainers give about 12 days of training per teacher each year. Labhya provides technical support, training, change management and monitoring. Earlier names: the Delhi Happiness Curriculum (co-created) and Saharsh (Tripura). Technology is peripheral: WhatsApp nudges to teachers, IVR/SMS and YouTube during COVID, and a pilot app (SELT) built with an MIT graduate student in 2021.",
+  "tech_first": {
+    "status": "Tech-enabled only: the program is delivered by teachers using handbooks and training, with off-the-shelf WhatsApp/IVR/SMS support. No technology built in-house was found.",
+    "finding": "Labhya's site describes a teacher-led daily class run through government systems. The home, program, impact/evidence and story pages mention no app, platform or data system. Mulago (profile updated Dec 2025) names only WhatsApp nudges to teachers as technology and says a monitoring system that shows faithful implementation 'still lags'. During COVID (Harvard Ed. Magazine, Mar 2021) it used interactive voice and text messages with Delhi and Uttarakhand, WhatsApp videos and YouTube. It piloted SELT, an SEL app built with an MIT graduate student. No later trace of SELT was found. The team page lists 8 leaders with no CTO or tech/product head. Of the 4 open roles, the only data role (RMEL) asks for Excel or a statistical tool. A GitHub search found no Labhya organisation. Two repos by another user, 'School-visit-tracker' and 'Teacher-Training-Data-Funnel', are labelled 'Labhya Pre-work submission'. These look like hiring assignments for data/MEL roles, not Labhya-maintained code.",
+    "sources": [
+      "https://labhya.org/ (T3)",
+      "https://labhya.org/program (T3)",
+      "https://labhya.org/impact/evidence (T3)",
+      "https://labhya.org/who-we-are/team (T3)",
+      "https://labhya.org/build-with-us/open-positions (T3)",
+      "https://www.mulagofoundation.org/portfolio/labhya (T2, updated Dec 2025)",
+      "https://www.gse.harvard.edu/ideas/ed-magazine/21/03/tools-help-schools-india-sel-during-covid (T2, 30 Mar 2021)",
+      "https://api.github.com/search/repositories?q=labhya (checked 2026-12-08; royred98/School-visit-tracker, royred98/Teacher-Training-Data-Funnel)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Reach (self-reported, 2026 site): 2.4M+ children, 150K+ teachers, 3 states (Delhi, Tripura, Uttarakhand shown on the program page). DRK and give.do report 22,000+ government schools. Mulago (Dec 2025) says Gujarat is about to become its largest deployment, and a Careers posting lists Gujarat and Tripura roles. Evaluation: J-PAL South Asia ran a 2-year RCT (2023-2025) with the Government of Tripura, covering 30,000+ children. Labhya reports numeracy +0.25 SD, cognitive skills +0.15 SD and a 21% drop in anxiety among highly anxious children. The program costs under 1% of government spend per child (J-PAL cost-effectiveness, as reported by Labhya). J-PAL's own registered evaluation page (West Tripura, 4,000 students, 100 schools) still lists results as forthcoming. The full paper is 'coming soon', so the effect sizes are self-reported so far. Caveat: Mulago says only about 60% of schools and teachers implement with fidelity, so 2.4M is coverage, not faithful delivery.",
+    "sources": [
+      "https://labhya.org/program (T3)",
+      "https://labhya.org/impact/evidence (T3)",
+      "https://www.povertyactionlab.org/evaluation/indias-happiness-curriculum-improve-youth-mental-health-learning-and-development (T2)",
+      "https://www.mulagofoundation.org/portfolio/labhya (T2)",
+      "https://www.drkfoundation.org/organization/labhya/ (T2, via harvest)",
+      "https://give.do/discover/17NV/labhya-foundation/ (T4)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No AI use was found on the site, in the funder profiles, in job postings or in press coverage. The SELT app pilot (2021) is not described as AI. Not penalised.",
+    "sources": [
+      "https://labhya.org/ (T3)",
+      "https://www.mulagofoundation.org/portfolio/labhya (T2)",
+      "https://www.gse.harvard.edu/ideas/ed-magazine/21/03/tools-help-schools-india-sel-during-covid (T2)"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "The solution is strongly tested: 2.4M children, 3 state governments and a 2-year J-PAL RCT covering 30,000+ children. But Labhya is a government-systems and teacher-training program, not a tech builder. Its only technology is off-the-shelf WhatsApp/IVR/SMS plus a 2021 pilot app built by an outside MIT student. There is no tech team or tech roles, and Mulago notes its digital monitoring lags. Under the rubric that makes it 'Tech-enabled only', so Weak. A digital fidelity-monitoring or teacher-support tool could be a natural Delta incubation angle.",
+  "founders": [
+    {
+      "name": "Richa Gupta",
+      "role": "Co-Founder & CEO",
+      "linkedin": "Not found (search snippets returned no verified profile)",
+      "background": "Ed.M., Harvard Graduate School of Education (around 2021). Teach For India fellow, then about 10 years teaching in low-income communities. Worked with Teach For All and with Rohingya children in refugee camps. On the UNICEF India board and a UN Young Leader for the SDGs (one of 17). Forbes Asia 30 Under 30 (2023). Mulago Rainer Arnhold Fellow (2023).",
+      "full_time": "Yes",
+      "full_time_evidence": "CEO on Labhya's team page (2026). Mulago funds her as a Fellow leading Labhya. UN and Himalayas profiles list Labhya as her role. Her other affiliations are advisory or honorary.",
+      "sources": [
+        "https://labhya.org/who-we-are/team",
+        "https://www.mulagofoundation.org/rainer-arnhold-fellow/richa-gupta",
+        "https://www.gse.harvard.edu/ideas/ed-magazine/21/03/tools-help-schools-india-sel-during-covid",
+        "https://www.un.org/youthaffairs/en/richa-gupta",
+        "https://labhya.org/featured"
+      ]
+    },
+    {
+      "name": "Vedant Jain",
+      "role": "Co-Founder (partnerships/external; earlier listed as Chief Partnerships Officer per a search snippet of labhya.org/about)",
+      "linkedin": "Not found",
+      "background": "Grew up with childhood adversity. At 17 he became a full-time entrepreneur as a founding team member of a UK-based AI logistics company (per Skoll; company not named). Commonwealth Youth Award 2020: Labhya's site and Skoll say he won, while one Commonwealth article calls him a finalist. DRK (Draper Richards Kaplan) Entrepreneur. Spoke at India Fundraising Conference 2024 and Skoll events. No formal education details found.",
+      "full_time": "Likely",
+      "full_time_evidence": "Listed as Co-Founder on the team page (2026). Skoll profile describes him as founder of Labhya with no other current role. A title change from Chief Partnerships Officer to plain 'Co-Founder' could mean a reduced role. Unconfirmed.",
+      "sources": [
+        "https://labhya.org/who-we-are/team",
+        "https://skoll.org/?p=216106",
+        "https://labhya.org/featured",
+        "https://thecommonwealth.org/node/2431"
+      ]
+    },
+    {
+      "name": "Malika Taneja (also Malika Sodhi)",
+      "role": "Co-Founder & CFO",
+      "linkedin": "Not found",
+      "background": "Chartered Accountant, formerly at KPMG (Harvard Mittal South Asia Institute snippet). Leads finance and compliance, and has also led people and culture (affluense.ai, T4). UNICEF Nepal girls' wellbeing advocacy (featured page).",
+      "full_time": "Likely",
+      "full_time_evidence": "CFO on Labhya's team page (2026). No other current role found.",
+      "sources": [
+        "https://labhya.org/who-we-are/team",
+        "https://mittalsouthasiainstitute.harvard.edu/2021/09/labhya-foundation/ (search snippet; page 403)",
+        "https://www.affluense.ai/profile/malika-sodhi-labhya-4d3e3e (T4)"
+      ]
+    }
+  ],
+  "contact": "Contact form at https://labhya.org/build-with-us/contact (no public email). LinkedIn: https://www.linkedin.com/company/labhyafoundation/",
+  "funding_backers": "DRK Foundation (2022), Mulago Foundation (Rainer Arnhold Fellowship, since 2023; Mulago lists $700K total investment), Selena Gomez's Rare Impact Fund, LSE 100x Impact Accelerator, Harvard Innovation Labs, The Nudge N/Core (incubation), HundrED / LEGO Foundation recognition. State governments pay about $0.30/child in marginal costs, and Labhya about $0.50/child.",
+  "team_size": "Not stated. 8 leaders on the team page. Field operations across Delhi, Tripura, Gujarat and Uttarakhand; 4 open roles. Headcount not verified.",
+  "reach_metrics": "2.4M+ children daily, 150K+ teachers, 22,000+ government schools, 3 states (2026 site, DRK). The J-PAL RCT covered 30,000+ children (2023-25). About 60% implementation fidelity per Mulago (Dec 2025).",
+  "recent_activity": "Mulago portfolio profile updated Dec 2025 (Gujarat becoming its largest state). Social posts Jan-May 2026, including 15 May 2026 (findglocal mirror of Labhya's Facebook). Open positions on the 2026 site for Gujarat, Tripura, Uttarakhand and Delhi. The 2023-2025 J-PAL RCT results are now on the site.",
+  "red_flags": [
+    "Already incubated by The Nudge N/Core and appears in the Nudge Pragati portfolio (metapragati.thenudge.org/portfolio/labhya-foundation, page now 404). It may already be a Nudge/Delta-network alumnus, so check eligibility and duplication before outreach.",
+    "The RCT effect sizes are self-reported. J-PAL's registered evaluation page still lists results as forthcoming and the full paper is 'coming soon'.",
+    "Mulago: only about 60% of schools and teachers implement with fidelity, and impact without tight Labhya oversight is unproven.",
+    "The latest balance sheet visible on registry aggregators is FY2023 (from the verify stage). Minor."
+  ],
+  "insights": [
+    "Its main stated weakness is a tech gap. Mulago says the fidelity-monitoring system lags and the model needs simplifying so governments can monitor it. A Delta pitch around building a digital monitoring or teacher-support layer (or AI coaching for 150K teachers) fits a real need.",
+    "Gujarat is becoming its largest deployment (Mulago, Dec 2025), on top of Delhi, Tripura and Uttarakhand. The organisation is scaling through government systems right now.",
+    "Vedant Jain's background is in AI logistics, so the founding team may be open to a tech build even though the organisation has none today. Richa Gupta is the public face (Forbes 30U30, UN SDG Young Leader) and the right first contact."
+  ],
+  "sources_checked": [
+    "https://labhya.org/",
+    "https://labhya.org/program",
+    "https://labhya.org/impact/evidence",
+    "https://labhya.org/who-we-are/team",
+    "https://labhya.org/who-we-are/story",
+    "https://labhya.org/build-with-us/open-positions",
+    "https://labhya.org/build-with-us/contact",
+    "https://labhya.org/featured",
+    "https://www.mulagofoundation.org/portfolio/labhya",
+    "https://www.mulagofoundation.org/rainer-arnhold-fellow/richa-gupta",
+    "https://www.povertyactionlab.org/evaluation/indias-happiness-curriculum-improve-youth-mental-health-learning-and-development",
+    "https://www.gse.harvard.edu/ideas/ed-magazine/21/03/tools-help-schools-india-sel-during-covid",
+    "https://skoll.org/?p=216106",
+    "https://give.do/discover/17NV/labhya-foundation/",
+    "https://www.instafinancials.com/company/labhya-foundation/U74999DL2017NPL321048"
+  ],
+  "limits": "The web search budget ran out mid-research. No founder LinkedIn URLs were verified, the Rare Impact Fund grant was not confirmed independently, and the Nudge N/Core cohort year was not confirmed."
+}
