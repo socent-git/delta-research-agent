@@ -323,6 +323,14 @@ async function afterGate(ageOk, label, screenedCount) {
 }
 
 // ---------------- Run ----------------
+if (A.deepOnly) {
+  // Orgs already verified through L1 + L2 whose Level 3 / founders step did not finish.
+  log(`Deep-only mode: ${A.deepOnly.length} verified organizations`)
+  const res = await parallel(A.deepOnly.map(o => () => deep(o)))
+  const failed = A.deepOnly.filter((o, i) => !res[i]).map(o => o.name)
+  if (failed.length) log(`Deep runs that failed and need a re-run: ${failed.join(', ')}`)
+  return { scanId: A.scanId, mode: 'deep-only', failed, deep: res.filter(Boolean).map(d => ({ name: d.name, L3: d.L3_rating })) }
+}
 if (A.reAge) {
   const groups = chunk(A.reAge, A.reAgeBatch || 10).map((orgs, i) => ({ orgs, label: `${A.labelPrefix || 'reage'}-${pad(i + 1)}` }))
   log(`Re-age mode: ${A.reAge.length} organizations re-checked on registration date, in ${groups.length} groups`)
