@@ -1,0 +1,54 @@
+{
+ "batch": "wave2rest-007",
+ "date": "2026-12-08",
+ "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+ "calibration": "Program team 2026-12-07: read Schedule VII (i)-(iii) by who benefits and how; borderline cases pass with a flag; think-tank-only work fails.",
+ "evidence_limit": "The shared web-search budget was used up during this batch. The findings rest on direct fetches of each organization's own site (T3) plus the L1/L2 registry evidence supplied with the batch.",
+ "results": [
+  {
+   "name": "The Nature Conservancy (TNC)",
+   "not_incubator": "Pass",
+   "incubator_note": "TNC India delivers its own conservation projects: elephant-landscape restoration in Madhya Pradesh, community conservation in Meghalaya and Nagaland, and the INWEST freshwater project in the Western Ghats. Its 'conservation finance' priority unlocks funding for conservation. It does not incubate, accelerate or invest in other ventures.",
+   "schedule_vii": "Pass (flagged: secondary area)",
+   "schedule_items": "Primary: (iv) environment, biodiversity and water conservation. Secondary: (iii) reducing inequalities faced by tribal and indigenous communities (land and resource rights); (ii) livelihood enhancement; (i) nutrition (wild edibles in school mid-day meals)",
+   "schedule_note": "The core work is conservation under item (iv). Its projects do include direct work with disadvantaged beneficiaries. The Northeast project reports 'improving the security of rights of 125,000 people over their lands, waters and resources' for indigenous communities and pilots livelihood models, including 'integration of wild edibles in school mid-day meals and indigenous cafes'. The Central India project pilots 'conservation-aligned livelihood models' and equips Elephant Response Teams for affected communities. Under the calibration, this is a borderline but plausible, direct link, so it passes with a flag. Nothing on the current TNC India site describes a farmer-income or air-pollution program as core (crop residue burning is not mentioned), so the (i)-(iii) link is secondary.",
+   "outcome": "Advance",
+   "reason": "Passes L2.not_incubator. Passes L2.schedule_vii only with a flag: its core work is conservation (iv), and the (i)-(iii) link comes from secondary components (land rights for 125,000 indigenous people, livelihood pilots, mid-day-meal nutrition). Earlier flags still apply: it is the Indian affiliate of a global organization founded in 1951, and the grant went to the US parent for non-India work. Human review is advised on Schedule VII fit.",
+   "sources": [
+    "https://www.tncindia.in/about-us",
+    "https://www.tncindia.in/what-we-do/our-priorities/",
+    "https://www.tncindia.in/what-we-do/our-priorities/our-projects/",
+    "https://www.tncindia.in/what-we-do/our-insights/stories-in-india/money-grows-on-trees/"
+   ]
+  },
+  {
+   "name": "Rocky Mountain Institute",
+   "not_incubator": "Pass",
+   "incubator_note": "RMI India Foundation does research, analysis, pilots with industry and government, and education on India's clean-energy transition. Its Annual Fellowship Programme places early-career professionals within its own team. Its Green Steel Buyers Platform is a demand-aggregation initiative, not venture incubation. It does not incubate or invest in other ventures.",
+   "schedule_vii": "Fail",
+   "schedule_items": "None of (i)-(iii). Its work falls under (iv) environmental sustainability (clean energy, energy efficiency, EVs, green hydrogen, green steel) and is otherwise think-tank and policy work",
+   "schedule_note": "RMI India describes itself as follows: it 'carries out research and analysis on clean energy topics relevant to India's energy transition' and its research 'informs the development of sustainable clean energy policies and programmes'. Its work areas are national and subnational policy analysis, DISCOM performance, net-zero pathways, EVs, green hydrogen and the Green Steel Buyers Platform. The named beneficiaries are policymakers, DISCOMs, industry, students and 'the general public at large'. Its own site does not mention air quality, health, energy access, clean cooking, livelihoods, farmers, women or low-income households. The criteria explicitly name think-tank work as a FAIL, and no direct (i)-(iii) beneficiary program was found. Not verified this session: any air-quality framing of its e-mobility work (for example the NITI Aayog Shoonya campaign) would be indirect policy work, not a direct beneficiary program.",
+   "outcome": "Eliminated at L2",
+   "reason": "Fails L2.schedule_vii: it is a clean-energy research and policy think-tank whose work falls under (iv) environment, with no direct beneficiary program under (i)-(iii). It passes L2.not_incubator. It is also the affiliate of a global organization founded in 1982, and the grant went to the US parent.",
+   "sources": [
+    "https://rmi-indiafoundation.org/",
+    "https://rmi-indiafoundation.org/about-us/",
+    "https://rmi-indiafoundation.org/our-work/"
+   ]
+  },
+  {
+   "name": "Generation",
+   "not_incubator": "Pass",
+   "incubator_note": "Generation India Foundation runs its own skilling and job-placement programs for individual learners. These include IT Help Desk, Junior Full Stack Java Developer, AWS re/Start, Retail Sales, Customer Care, F&B Service, MSME Loan Officer and Solar PV Installer. It does not incubate or invest in organizations.",
+   "schedule_vii": "Pass",
+   "schedule_items": "(ii) employment-enhancing vocational skills and livelihood enhancement; (iii) reducing inequalities for economically disadvantaged learners",
+   "schedule_note": "Its core program is outcome-based vocational training with placement for people who 'encounter obstacles to employment due to education, economic background, or other factors'. Courses are '70%+ practicum'. It reports 70,500+ graduates since 2015, 77% placed within three months (83% at six months), 4,500+ hiring employers, and 84% of alumni able to meet daily financial needs 2-5 years later (self-reported, T3). This falls squarely under item (ii).",
+   "outcome": "Advance",
+   "reason": "Passes L2.not_incubator (it runs its own training and placement programs) and L2.schedule_vii (ii), as a vocational skills and livelihood program. Earlier flags still apply: it is the affiliate of a global non-profit founded by McKinsey; the grant went to the US parent; and the website claims a 2015 start, before the 2016 registration (pre-registration operations do not count). The impact figures are self-reported.",
+   "sources": [
+    "https://india.generation.org/about-us/",
+    "https://tofler.in/generation-india-foundation/company/U74999HR2016NPL065999"
+   ]
+  }
+ ]
+}
