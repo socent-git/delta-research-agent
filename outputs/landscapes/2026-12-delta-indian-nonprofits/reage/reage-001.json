@@ -1,0 +1,104 @@
+{
+  "batch": "reage-001",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "results": [
+    {
+      "name": "Intelehealth",
+      "website": "https://www.intelehealth.org/",
+      "entity_name": "Telehealth Innovations Foundation",
+      "entity_type": "Section 8 company (CIN U74999MH2018NPL317388, ROC Mumbai, registered office Thane)",
+      "registration_date": "2018-11-26",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://www.zaubacorp.com/company/TELEHEALTH-INNOVATIONS-FOUNDATION/U74999MH2018NPL317388 ; https://www.instafinancials.com/company/telehealth-innovations-foundation-U74999MH2018NPL317388/company-overview ; https://www.tofler.in/telehealth-innovations-foundation/company/U74999MH2018NPL317388 ; https://www.intelehealth.org/",
+      "evidence": "MCA aggregators (Zauba Corp, InstaFinancials, Tofler, ClearTax, Registrationwala) give CIN U74999MH2018NPL317388, incorporated 26 Nov 2018; the CIN year (2018) agrees. Intelehealth's own site footer: 'Intelehealth, a 501(c)(3) non-profit & Telehealth Innovations Foundation, Section 8 non-profit organisation' (T3), which links the entity to the org. Directors include Neha Rajiv Verma (Intelehealth co-founder). Indian entity registered after 2016, so Pass.",
+      "earlier_operations_note": "Began as a 2014 Johns Hopkins student project. The US 501(c)(3) parent Intelehealth (Baltimore) predates the Indian entity. Under the new rule neither counts."
+    },
+    {
+      "name": "ISEG Foundation",
+      "website": "",
+      "entity_name": "ISEG Foundation",
+      "entity_type": "Not-for-profit company (CIN U88900DL2023NPL416391, ROC Delhi; 'NPL' = licensed not-for-profit, i.e. Section 8)",
+      "registration_date": "2023-06-30",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391 ; https://paperli.ai/company/iseg-foundation-U88900DL2023NPL416391 ; https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026",
+      "evidence": "MCA aggregators give CIN U88900DL2023NPL416391, incorporated 30 Jun 2023 (Delhi); activity 'social work activities without accommodation'; directors Shirish Kishor Sankhe, Anant Vardhan Goenka, Hanish Yadav. Age: Pass. Schedule VII re-check under the 2026-12-07 calibrated reading: the Gates Foundation committed grant INV-088026 (July 2025, USD 4.9M, T1) gives its purpose as building 'sustainable and inclusive livelihoods' for disadvantaged groups in farming, health, manufacturing and services. That is livelihood enhancement (item ii) and reducing inequalities for disadvantaged groups (item iii), so Schedule VII passes under the calibrated reading. Flag: a secondary profile also describes job creation and India's net-zero transition, so its core program and its not-incubator status should be confirmed in deep assessment. Section 8 licence status is inferred from 'NPL' in the CIN; aggregators disagree on 'limited by guarantee' vs 'by shares'.",
+      "earlier_operations_note": "None found. Shirish Sankhe has reportedly led the organization since Dec 2022, before incorporation (namtech.ac profile, T4)."
+    },
+    {
+      "name": "ARMMAN",
+      "website": "http://www.armman.org",
+      "entity_name": "ARMMAN (Advancing Reduction in Mortality and Morbidity of Mothers, Children and Neonates)",
+      "entity_type": "Public charitable trust, Bombay Public Trusts Act (Reg. No. E-25192 (Mumbai), PAN AACTA4305N)",
+      "registration_date": "2008 (exact day not found)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://armman.org/wp-content/uploads/2025/03/ARMMAN_Annual_Report_2015-16_compressed.pdf ; https://give.do/discover/18DY/armman-helping-mothers-and-children/",
+      "evidence": "ARMMAN Annual Report 2015-16 timeline: '2008: Registered as a trust'. Its audited accounts for FY ending 31 Mar 2016 carry 'Reg No. E-25192 (MUM)', which shows the trust existed before 2016. Give.do lists Trust, Reg. No. E-25192 (Mumbai). Registered before 2016, so Fail.",
+      "earlier_operations_note": "Founded in 2008 by Dr Aparna Hegde; the trust registration and the founding year coincide."
+    },
+    {
+      "name": "Aditya Birla Education Trust",
+      "website": "",
+      "entity_name": "Aditya Birla Education Trust",
+      "entity_type": "Public charitable trust, Bombay Public Trusts Act 1950 (Reg. No. E-25549, PAN AACTA4967C)",
+      "registration_date": "2009-01-16 (trust formed; 12AA certificate 2009-11-11)",
+      "L2": "Fail",
+      "tier": "T2",
+      "source": "https://taxguru.in/income-tax/marwari-preference-clause-breach-section-131b-itat-mumbai.html ; https://supremetoday.ai/doc/judgement/INDITAT00000079607 ; https://give.do/discover/19WL/aditya-birla-education-trust/ ; https://mpowerminds.com/assets/Impact-Report-October-2022.pdf",
+      "evidence": "ITAT Mumbai order summaries (ITA 4474/MUM/2025) say: 'The trust was formed on dated January 16, 2009. It had obtained certificate u/s. 12AA of the Act on November 11, 2009', and the deed was modified in 2013 with Charity Commissioner approval on 7 Sep 2013. Mpower impact reports describe the trust as registered under the Bombay Public Trusts Act 1950. Registered before 2016, so Fail. Give.do's 'since 1950' refers to the Act, not the trust.",
+      "earlier_operations_note": "Mpower (mental health) is a unit of the trust started around 2016. The host trust's 2009 date governs."
+    },
+    {
+      "name": "Central Square Foundation",
+      "website": "http://centralsquarefoundation.org/",
+      "entity_name": "Central Square Foundation (trust)",
+      "entity_type": "Charitable trust, Delhi (Reg. No. 183, Book No. 4, Vol. No. 1467; PAN AABTC3683L; 12A AABTC3683LE20214; 80G AABTC3683LF20214; FCRA 231661695)",
+      "registration_date": "2012 (exact day not found)",
+      "L2": "Fail",
+      "tier": "T2",
+      "source": "https://give.do/discover/KMO/central-square-foundation/ ; https://res.cloudinary.com/dkvqyxhbm/images/v1703595363/Audited-Financials-FY-22-23/Audited-Financials-FY-22-23.pdf?_i=AA ; https://www.tofler.in/central-square-foundation/company/U74999DL2018NPL335131 ; https://www.infyner.com/company/central-square-foundation/U74999DL2018NPL335131",
+      "evidence": "CSF's operating entity, which holds its 12A, 80G and FCRA registrations, is a TRUST: PAN AABTC3683L (4th letter T = trust), and FY22-23 audited financials list Ashish Dhawan as trustee. Give.do gives 'since 2012', and the trust deed registration (Book 4, Vol 1467) fits 2012. The prior screen's '2018 NPL entity' (CIN U74999DL2018NPL335131, incorporated 11 Jun 2018) is now named SFI IMPACT FOUNDATION per Tofler, with directors from Coinmen (Vikrant Suri, Praveen Khanghta). It is not the entity holding CSF's tax registrations, so it does not reset the age. Trust registered around 2012, so Fail. The exact trust deed date was not found, but the trust's existence before 2016 is consistent across sources (2012 founding, 2018 annual report covering 2012-2018).",
+      "earlier_operations_note": "Founded in 2012 by Ashish Dhawan. A 2018 Section 8 company carried the CSF name (now SFI Impact Foundation) but is a separate entity."
+    },
+    {
+      "name": "Child In Need Institute (CINI)",
+      "website": "https://cini-india.org/",
+      "entity_name": "Child In Need Institute",
+      "entity_type": "Society, West Bengal Societies Registration Act (Reg. No. S/17076/1975-76; PAN AAATC4674N; NGO Darpan WB/2009/0002070)",
+      "registration_date": "1974-1976 (CINI says registered 1974; registration number carries 1975-76)",
+      "L2": "Fail",
+      "tier": "T2",
+      "source": "https://give.do/discover/D6A/child-in-need-institute/ ; https://cini-india.org/our-journey/ ; https://www.devex.com/organizations/child-in-need-institute-cini-36883",
+      "evidence": "Give.do lists society Reg. No. S/17076/1975-76 and Darpan ID WB/2009/0002070. CINI's own timeline says it was registered under the Societies Registration Act in 1974. Either way the date is far before 2016, so Fail.",
+      "earlier_operations_note": "Founded in 1974 by Dr Samir Chaudhuri. A UK charity, CINI UK, is a separate foreign entity."
+    },
+    {
+      "name": "Confederation of Indian Industry (CII)",
+      "website": "http://www.cii.in",
+      "entity_name": "Confederation of Indian Industry",
+      "entity_type": "Society, Societies Registration Act 1860 (industry association)",
+      "registration_date": "Before 2016 (exact date not found; current name since 1992, origins 1895)",
+      "L2": "Fail",
+      "tier": "T2",
+      "source": "https://www.cii.in/About_Us.aspx ; https://en.wikipedia.org/wiki/Confederation_of_Indian_Industry ; https://give.do/discover/3LB/confederation-of-indian-industry/",
+      "evidence": "Multiple sources describe CII as a body registered under the Societies Registration Act 1860, operating as CII since 1992 (previously CEI/AIEI, with origins in 1895). The exact society registration date was not found, but the society has operated under the CII name for over three decades, so it was registered before 2016. Fail. Note: CII is an industry association and would likely fail L1/L2 on other checks as well.",
+      "earlier_operations_note": "Origins in 1895 (Engineering and Iron Trades Association); renamed CII in 1992. A renamed continuation keeps the original date."
+    },
+    {
+      "name": "Council on Energy, Environment and Water",
+      "website": "https://www.ceew.in/",
+      "entity_name": "Council on Energy, Environment and Water (CEEW)",
+      "entity_type": "Charitable trust, Registration Act 1908 / Indian Trusts Act 1882, Delhi (Reg. No. 38, Book No. 4, Vol. No. 1438; NGO Darpan DL/2016/0103644; FCRA 231661640)",
+      "registration_date": "2010 (exact day not found; operations started Aug 2010)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://www.ceew.in/funding ; https://WWW.CEEW.IN/sites/all/themes/ceew/images/Year_in_Review_2013_14.pdf ; https://give.do/discover/3LJ/council-on-energy-environment-and-water/ ; https://www.ceew.in/sites/all/themes/ceew/images/CEEW-FCRA-Registration-Certificate-Jun16.pdf",
+      "evidence": "CEEW states it is 'a registered Trust under The Registration Act, 1908 and governed with The Indian Trust Act 1882' (ceew.in/funding, via search snippet; the page returned 403 on direct fetch). Its Year in Review 2013-14 (T3) says 'Since starting operations in August 2010' and quotes its Founding Trustee (Tarun Das) and trustees (Gautam Thapar, Anil Kakodkar, Deepak Parekh), which shows the trust existed by 2014. Give.do gives trust deed Reg. No. 38, Book 4, Vol 1438. The 2016 dates (Darpan ID DL/2016, FCRA registration 31 May 2016) are later secondary registrations, not the trust's formation. Registered before 2016, so Fail.",
+      "earlier_operations_note": "Founded in 2010; trust registration and start of operations coincide. The FCRA (2016) and Darpan (2016) registrations do not reset the age."
+    }
+  ]
+}
