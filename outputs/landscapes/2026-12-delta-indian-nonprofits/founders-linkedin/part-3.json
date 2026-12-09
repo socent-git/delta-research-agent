@@ -1,0 +1,140 @@
+{
+  "people": [
+    {
+      "org": "Udhyam Learning Foundation",
+      "name": "Krishnan Ranganathan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Co-founder role confirmed on udhyam.org/about-us (founder bio card), but his card has no LinkedIn link (the page links 15 other profiles, none his). Name search returned only other people with similar names.",
+      "source": "udhyam.org/about-us (checked, no link); web search"
+    },
+    {
+      "org": "Health Systems Transformation Platform",
+      "name": "Prof. (Dr.) Maharaj Kishan Bhan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Deceased 26 Jan 2020; no active profile looked for or reported.",
+      "source": "n/a"
+    },
+    {
+      "org": "Health Systems Transformation Platform",
+      "name": "Rajeev Sadanandan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role confirmed as HSTP CEO by Wikipedia and ORF bios. One search result (in.linkedin.com/in/rajeevy2) showed only the first name 'Rajeev' with no HSTP or health details, so it was not accepted. hstp.org.in homepage has no linkedin.com/in links.",
+      "source": "Web search; hstp.org.in"
+    },
+    {
+      "org": "Health Systems Transformation Platform",
+      "name": "Dr. Sita Rama Budaraju",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "No search result with this exact name; only unrelated similar names.",
+      "source": "Web search"
+    },
+    {
+      "org": "Environmental Defense Fund, Incorporated",
+      "name": "Richie Ahuja",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role confirmed by IDR contributor page and GLF 2014 speaker page (EDF Regional Director Asia). No linkedin.com/in result for him.",
+      "source": "Web search"
+    },
+    {
+      "org": "Environmental Defense Fund, Incorporated",
+      "name": "Alok Chandra Misra",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Not searched in this interim pass (non-executive director; the search tool declined several name-based profile lookups).",
+      "source": "Not searched"
+    },
+    {
+      "org": "Environmental Defense Fund, Incorporated",
+      "name": "Sumit Bagaria",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Not searched in this interim pass (non-executive director).",
+      "source": "Not searched"
+    },
+    {
+      "org": "Tata Steel Foundation",
+      "name": "Sourav Roy",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role (Chief CSR, Tata Steel) confirmed by tata.com newsroom; two searches returned only other Tata Steel staff profiles.",
+      "source": "Web search; tata.com newsroom"
+    },
+    {
+      "org": "Tata Steel Foundation",
+      "name": "T V Narendran",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role confirmed (Wikipedia, IIM Calcutta, MarketScreener); site:linkedin.com/in search returned only other people's posts that mention him.",
+      "source": "Web search"
+    },
+    {
+      "org": "Tata Steel Foundation",
+      "name": "Koushik Chatterjee",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Search tool declined the name-based LinkedIn lookup; no URL seen.",
+      "source": "Web search (declined)"
+    },
+    {
+      "org": "Tata Steel Foundation",
+      "name": "Chanakya Chaudhary",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role confirmed (MarketScreener; AIMA mentor page: VP Corporate Services, Tata Steel). No linkedin.com/in result for him.",
+      "source": "Web search"
+    },
+    {
+      "org": "A-PAG",
+      "name": "Vijay Chadda",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Not searched in this interim pass; co-founder link to A-PAG is itself unconfirmed.",
+      "source": "Not searched"
+    },
+    {
+      "org": "A-PAG",
+      "name": "Ashish Dhawan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Identity well documented (Central Square Foundation founder: Ashoka University, CCS, Wikipedia), but no linkedin.com/in URL in results. Link to A-PAG is unconfirmed.",
+      "source": "Web search"
+    },
+    {
+      "org": "A-PAG",
+      "name": "Nipun Matreja, Aashima Arora, Samarth Ayasya",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Search tool removed the names from the query; no matching profiles returned.",
+      "source": "Web search (names stripped)"
+    },
+    {
+      "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+      "name": "Dr. Shirish Sankhe",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Role confirmed (namtech.ac: has led ISEG Foundation since Dec 2022; ex-McKinsey; WEF profile). No linkedin.com/in result for him. ISEG has no known website to check.",
+      "source": "Web search; namtech.ac"
+    },
+    {
+      "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+      "name": "Anant Vardhan Goenka",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Not searched in this interim pass (board director).",
+      "source": "Not searched"
+    },
+    {
+      "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+      "name": "Hanish Yadav",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Not searched in this interim pass (board director).",
+      "source": "Not searched"
+    }
+  ]
+}

@@ -199,6 +199,8 @@ for f in files("founders-linkedin"):
     for r in results(f, "people"):
         if r.get("confidence") in ("High", "Medium") and "linkedin.com/" in (r.get("linkedin") or ""):
             LNK[(norm(r["org"]), norm(r["name"]))] = (r["linkedin"], r["confidence"], r.get("source", ""))
+            for nm in re.split(r"\s+and\s+", r["name"]):  # same person founding several shortlisted orgs (e.g. Ashish Dhawan)
+                LNK.setdefault(("*", norm(nm)), (r["linkedin"], r["confidence"], r.get("source", "")))
 
 founders_rows = []
 for f in files("deep"):
@@ -218,7 +220,7 @@ for f in files("deep"):
     for p in d.get("founders", []):
         li = p.get("linkedin") or ""
         if "linkedin.com/" not in li:
-            fill = LNK.get((norm(o["Organization"]), norm(p.get("name", ""))))
+            fill = LNK.get((norm(o["Organization"]), norm(p.get("name", "")))) or LNK.get(("*", norm(p.get("name", ""))))
             li = f"{fill[0]}" if fill else "Not found publicly"
         founders_rows.append([o["Organization"], p.get("name"), p.get("role"), li, p.get("background"),
                               p.get("full_time"), p.get("full_time_evidence"), " | ".join(p.get("sources", [])[:3])])

@@ -1,0 +1,188 @@
+{
+  "people": [
+    {
+      "org": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)",
+      "name": "Sachin Malhan",
+      "linkedin": "https://in.linkedin.com/in/sachinmalhan",
+      "confidence": "Medium",
+      "match_evidence": "Web search result titled 'Sachin Malhan' (Bangalore, 500+ connections); snippet shows repeated Agami posts. Agami co-founder role confirmed by The Bastion and IDR contributor bios. Headline not seen directly.",
+      "source": "Web search result (query: Sachin Malhan Agami LinkedIn)"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "R. Subrahmanyam",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile.",
+      "source": "crispindia.net/about.html; web search"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "S. M. Vijayanand",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "T. Vijay Kumar",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Sitaram J. Kunte",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Pushpa Subrahmanyam",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Radhey Shyam Julania",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Sandhya Kanneganti",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Brij Kumar Agarwal",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "crispindia.net/about.html names no individuals and links no personal LinkedIn; web search returned no matching profile. Not searched individually because of the time budget.",
+      "source": "crispindia.net/about.html"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Rajeev Sadanandan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Search found ORF, T20 and CRISP bios (CEO, HSTP); LinkedIn results were other people.",
+      "source": "Web search"
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "name": "Dr. Sekhar Bonu",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Search found CSEP and Ashoka bios (ex-DG DMEO, NITI Aayog); LinkedIn results were other people.",
+      "source": "Web search"
+    },
+    {
+      "org": "CEGIS",
+      "name": "Ashish Dhawan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "CEGIS bio page (cegis.org/node/17) links only the CEGIS company page; searches returned Wikipedia, Gates and Ashoka bios, no personal profile.",
+      "source": "cegis.org/node/17; web search"
+    },
+    {
+      "org": "CEGIS",
+      "name": "Karthik Muralidharan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Searches returned no matching profile; UCSD pages do not link one.",
+      "source": "Web search"
+    },
+    {
+      "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "name": "Bikrant Tiwary",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Current grow-trees.com/team page does not list him; Gust profile lists him on the team but has no LinkedIn link.",
+      "source": "grow-trees.com/team; gust.com"
+    },
+    {
+      "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "name": "Supriya Patil",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "grow-trees.com/meetourteam.php lists her as Head of Partnerships & Projects, with no LinkedIn link; search matches were other people.",
+      "source": "grow-trees.com; web search"
+    },
+    {
+      "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "name": "Pradip Shah",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "grow-trees.com/team lists him as Co-Founder & Director, with no personal LinkedIn link (footer links only the company page).",
+      "source": "grow-trees.com/team"
+    },
+    {
+      "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "name": "Karan Shah",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "grow-trees.com/team lists him as Co-Founder, with no personal LinkedIn link.",
+      "source": "grow-trees.com/team"
+    },
+    {
+      "org": "Transforming Rural India Foundation (Transform Rural India, TRI)",
+      "name": "Anish Kumar",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "trif.in/about/people lists him on the Board (Co-Lead TRI); Stanford Impact Labs page says co-founder & MD. Neither links a personal LinkedIn; only the TRI company page.",
+      "source": "trif.in/about/people; impact.stanford.edu/people/anish-kumar"
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "name": "Ashish Dhawan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "AIP founders page (indianphilanthropy.org/about/aip-founders-network) names him with no personal LinkedIn link; searches found no profile.",
+      "source": "indianphilanthropy.org"
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "name": "Rohini Nilekani",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Named on the AIP founders page with no LinkedIn link; search returned no profile.",
+      "source": "indianphilanthropy.org; web search"
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "name": "Amit Chandra",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Named on the AIP founders page; Bain Capital, ISB and Ashoka bios found, no LinkedIn profile.",
+      "source": "indianphilanthropy.org; web search"
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "name": "Vishal Tulsyan",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Named on the AIP founders page; firm and aggregator pages found, no public profile (one paywalled database only, not used).",
+      "source": "indianphilanthropy.org; web search"
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "name": "Harish and Bina Shah",
+      "linkedin": "Not found publicly",
+      "confidence": "Not found",
+      "match_evidence": "Named on the AIP founders page with no LinkedIn link; not searched further.",
+      "source": "indianphilanthropy.org"
+    }
+  ]
+}
