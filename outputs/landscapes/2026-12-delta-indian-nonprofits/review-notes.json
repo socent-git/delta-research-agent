@@ -1,0 +1,185 @@
+{
+  "status": "INTERIM as of 2026-12-09. Hard gates (L1 registered Indian non-profit; L2 registration 2016+; not an incubator) are final for every organization screened. Schedule VII is a flag only. the^delta's own portfolio is excluded. Open items are listed at the bottom of this sheet.",
+  "orgs": [
+    {
+      "org": "Inqui-Lab Foundation",
+      "action": "Priority outreach",
+      "flags": "Public code activity stopped Oct 2024; homepage counters show 0; blog stale since Feb 2024; spend fell from ₹5.3 Cr to ₹4.7 Cr (FY23→FY24). Registry aggregators disagree on legal form and address. UniSolve platform is co-owned with UNICEF/YuWaah (IP question).",
+      "check": "Confirm the platform is still being built (not dormant); confirm the company form on MCA."
+    },
+    {
+      "org": "Open Healthcare Network Foundation",
+      "action": "Priority outreach (confirm age)",
+      "flags": "AGE: Section 8 incorporated Dec 2025, but CARE has been built since 2020 (CoronaSafe volunteers, Pupilfirst, eGov Foundation's 10BedICU). If an older Indian non-profit legally hosted the work, that host's date would count. No evidence of a non-profit host was found.",
+      "check": "Ask who legally held CARE before Dec 2025."
+    },
+    {
+      "org": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)",
+      "action": "Priority outreach (via Agami)",
+      "flags": "PUCAR is not a legal entity; the contracting non-profit is Agami / Vayam Forum for Citizenship (Section 8, 2018). Agami runs innovator programs (incubator-like at entity level). Engineering is largely partner-built (eGov DIGIT). Schedule VII: secondary area (justice access, calibrated as (iii)).",
+      "check": "Would the application come from Agami? Is Agami's primary model incubation?"
+    },
+    {
+      "org": "Udhyam Learning Foundation",
+      "action": "Outreach (large org)",
+      "flags": "Already large (~₹22 Cr/yr; OpenAI/Agency Fund accelerator). AI mentor serves school students, but the privacy policy does not cover minors, consent or AI providers (responsible-AI gap). Reach figures inconsistent (3.7M vs 4.7M). FY26 operating deficit ₹3.2 Cr. Legal form not confirmed (80G + FCRA seen).",
+      "check": "Stage fit for an incubator; confirm Section 8 / trust form."
+    },
+    {
+      "org": "Vowels of the People Association (VOPA)",
+      "action": "Priority outreach",
+      "flags": "Founder 'Prafulla Shashikant' is not on the MCA director list (shows Prafulla Chandrakant Wadmare; probably his legal name). MCA filings look stale (last AGM Sep 2023). Reach figures differ across sources.",
+      "check": "Confirm founder identity and FY24/FY25 MCA compliance."
+    },
+    {
+      "org": "Ally (Ally For Mental Health Foundation)",
+      "action": "Priority outreach (verify entity)",
+      "flags": "LEVEL 1 RISK: no MCA / NGO Darpan record found; L1 rests on its own 'not for profit' label and the ACT Grants listing. Very young (2025). Governance overlap: co-founder Mohit Bhatnagar co-founded ACT Grants (its funder).",
+      "check": "Get the CIN and 12A/80G details before shortlisting formally."
+    },
+    {
+      "org": "Centre for Research in Schemes and Policies",
+      "action": "Review fit",
+      "flags": "Founded by ten retired senior civil servants (several hold other full-time roles); ₹13.5 Cr foreign contributions FY25 (~65% from MSDF). Technology supports the work but is not core.",
+      "check": "Founder-led startup profile? Tech-first fit is moderate."
+    },
+    {
+      "org": "Health Systems Transformation Platform",
+      "action": "Review fit",
+      "flags": "Tech role depends on the National NCD Portal MoU with MoHFW that ran to Oct 2025 (no extension found; government moving it in-house). Founder deceased (2020); CEO change; Tata Trusts-anchored institution, not founder-led.",
+      "check": "Is there an active tech product after the NCD portal handover?"
+    },
+    {
+      "org": "Paani Foundation",
+      "action": "Review fit",
+      "flags": "Celebrity founders (Aamir Khan, Kiran Rao) are not full-time; ~200 staff, statewide government rollout; impact mostly self-reported. Section 8 licence implied by its NPL company number, not seen on an official page.",
+      "check": "Incubator need and stage fit are doubtful."
+    },
+    {
+      "org": "CEGIS",
+      "action": "Likely poor fit",
+      "flags": "Neither founder is full-time (by design); 150+ staff, major philanthropic backing. Schedule VII: secondary area (governance support).",
+      "check": ""
+    },
+    {
+      "org": "Environmental Defense Fund, Incorporated",
+      "action": "Likely poor fit",
+      "flags": "India arm (EDIF, 2022) of a 1967 US NGO; the funder grant went to the US parent. Tech is thin (printed pamphlets). Schedule VII: secondary area (environment vs farmer livelihoods).",
+      "check": ""
+    },
+    {
+      "org": "Generation: You Employed (Generation India Foundation)",
+      "action": "Likely poor fit",
+      "flags": "Affiliate of a large global non-profit; India programs started 2015 under the foreign parent, the Indian entity registered Oct 2016 (passes on registration date only).",
+      "check": ""
+    },
+    {
+      "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "action": "Likely poor fit",
+      "flags": "The brand and staff belong to a for-profit company (Pangea EcoNetAssets Pvt Ltd, 2010); the 2018 Section 8 foundation has ₹1 lakh capital and an unclear own program role. Tree counts conflict. Schedule VII: secondary area.",
+      "check": ""
+    },
+    {
+      "org": "Tata Steel Foundation",
+      "action": "Likely poor fit",
+      "flags": "Corporate CSR arm of Tata Steel (~₹480 Cr/yr), no individual founders. Passes only because the entity was registered in Aug 2016; the CSR programs are decades old.",
+      "check": ""
+    },
+    {
+      "org": "The Nature Conservancy (TNC)",
+      "action": "Likely poor fit",
+      "flags": "India affiliate (2017) of a 1951 global NGO; the flagship project runs through a for-profit subsidiary; the funder grant went to the US parent. Schedule VII: secondary area.",
+      "check": ""
+    },
+    {
+      "org": "Transforming Rural India Foundation (Transform Rural India, TRI)",
+      "action": "Likely poor fit",
+      "flags": "Registered 13 Jan 2016, so it passes age narrowly (turns 10 in Jan 2026). 312 staff, ~₹100 Cr/yr. Legal form not registry-confirmed.",
+      "check": ""
+    },
+    {
+      "org": "A-PAG",
+      "action": "Review (tech not evident)",
+      "flags": "L3 Flagged: no evidence it builds technology. LEVEL 1 RISK: legal entity (FIQL) not verified in a registry. Schedule VII depends on the calibration that air pollution counts as preventive health. Website behind a bot wall; no published impact numbers.",
+      "check": "Verify the entity; ask about any tech they build."
+    },
+    {
+      "org": "Dor Education Foundation (India Leaders for Social Sector, ILSS)",
+      "action": "Likely poor fit",
+      "flags": "Restored after Schedule VII became a flag. Not a tech builder (AI centre is training); sector-capacity intermediary; Schedule VII outside (i)-(iii).",
+      "check": ""
+    },
+    {
+      "org": "Foundation for Accelerating Philanthropy",
+      "action": "Likely poor fit",
+      "flags": "Restored after Schedule VII became a flag. Donor network / intermediary (Accelerate Indian Philanthropy), no technology, founders are philanthropists not operators. Schedule VII outside (i)-(iii).",
+      "check": ""
+    },
+    {
+      "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+      "action": "Likely poor fit",
+      "flags": "Consulting model for government; no tech building; Schedule VII secondary (energy transition, urban plans).",
+      "check": ""
+    }
+  ],
+  "other_flags": [
+    [
+      "Schedule VII flags for team review",
+      "Outside (i)-(iii): ILSS (Dor Education Foundation), Accelerate Indian Philanthropy. Secondary area: PUCAR, CEGIS, EDF India, Grow-Trees, TNC India, ISEG. Calibrated passes: A-PAG (air pollution = preventive health)."
+    ],
+    [
+      "Level 1 entity not confirmed in a registry",
+      "Ally, A-PAG (FIQL); legal form not confirmed: Udhyam, Inqui-Lab, Transform Rural India, Paani (Section 8 licence implied)."
+    ],
+    [
+      "Age decided by registration date, with earlier activity",
+      "Open Healthcare Network (CARE since 2020, entity Dec 2025), Generation India (programs 2015, entity 2016), Transform Rural India (founded 2015, entity Jan 2016), Tata Steel Foundation (CSR programs predate the 2016 entity), TNC / EDF (foreign parents)."
+    ],
+    [
+      "Eliminated with 'registration date not verifiable'",
+      "5 organizations. Only Numinous Foundation (Koita) may deserve a manual MCA check: its entity was incorporated in 2026, but the program ran under Ekam Foundation since 2012-16. The other four are clearly older (Nari Gunjan 1987, YUVA Unstoppable 2005, E2 Foundation operating before 2017, 10BedICU hosted by eGov Foundation c. 2003)."
+    ],
+    [
+      "Overturned at re-check (Level 1)",
+      "International Centre for Clean Water (an IIT Madras research centre) and RMI India (no confirmed Indian non-profit entity; a for-profit RMI Pvt Ltd exists)."
+    ],
+    [
+      "Pragati cohort calibration",
+      "All current-cohort organizations found in the scanned portfolios pass the hard gates except i-Saksham, The Antara Foundation and The Apprentice Project (Indian entities registered before 2016). Saarthi Education and Mantra4Change were not in any scanned portfolio."
+    ]
+  ],
+  "remaining": [
+    [
+      "Founder LinkedIn URLs",
+      "58 of 78 founders/leaders on the Founders sheet have no public LinkedIn URL yet. A targeted search pass was started but stopped at the usage limit; re-run pending."
+    ],
+    [
+      "Koita Foundation portfolio",
+      "Harvest marked incomplete (49 organizations): active and alumni partner lists read; some program pages may list more."
+    ],
+    [
+      "UNICEF Venture Fund",
+      "Portfolio pages are behind a Cloudflare challenge (not bypassed). India presence and status came from the readable company pages; investment years and descriptions were not available."
+    ],
+    [
+      "Rockefeller Foundation",
+      "The public grants database covers 2019-2026 only; older grants were not available."
+    ],
+    [
+      "NVIDIA Foundation",
+      "Publishes no grantee list (employee-giving vehicle). Covered via NVIDIA India CSR partner pages instead (82 organizations)."
+    ],
+    [
+      "Echoing Green",
+      "In the funder registry but not in the confirmed scope of this scan, so not harvested. Can be added."
+    ],
+    [
+      "Similar funders",
+      "25 of 35 candidate funders score at least 70% (Similar Funders sheet; one of them is Meta's Pragati programme itself, marked). Their portfolios have not been scanned yet; good candidates for the next wave."
+    ],
+    [
+      "Schedule VII review",
+      "The program team to review the Schedule VII flags above (now a flag, not an elimination)."
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Dor Education Foundation (India Leaders for Social Sector, ILSS)",
+  "legal_name_note": "Section 8 company Dor Education Foundation, CIN U80904HR2018NPL075363 (Haryana, 2018, NPL), PAN AAGCD8150M, 80G AAGCD8150MF20211. The incorporation date 2018-08-23 comes from the screening input; this pass could not re-check it because Zauba Corp and thecompanycheck were blocked by Cloudflare, but the CIN encodes the year 2018. Programmes started in 2017 under Central Square Foundation incubation.",
+  "website": "https://indialeadersforsocialsector.com/",
+  "one_liner": "Leadership-development non-profit: cohort programmes (corporate-to-social-sector transition, fundraising, board governance, people practices, women's leadership, AI and digital transformation) for social-sector leaders and NGOs.",
+  "sector": "Social-sector capacity building / leadership and talent development",
+  "hq": "51, Okhla Phase-3, New Delhi 110020 (registered in Haryana; founder based in Gurugram)",
+  "product": "Training programmes (Leadership Program, Fundraising, People Practices, Emerging Women's Leadership, Board Governance/Board Leadership, ANLM, Young Leaders, AI & Digital Transformation for Social Impact). Its centres are the Koita Centre for (AI &) Digital Transformation (KCDT/KCADT, launched Feb 2025 with Koita Foundation), the Fundraising CoE, the Harish & Bina Shah Centre for Talent and Leadership, and the Board & Governance CoE. KCDT publishes DT4SI (Digital Toolbook for Social Impact, dt4si.com), a curated directory of third-party tools, vendors, case studies and courses.",
+  "tech_first": {
+    "status": "Not evident: ILSS teaches technology adoption to NGOs but builds no technology product itself",
+    "finding": "ILSS is a training and leadership organisation. Its technology work is KCDT/KCADT, which teaches NGOs digital transformation and AI adoption and runs awards. Its one digital asset, DT4SI, is a curated content site listing third-party tools and solution providers (Kenpath, Dhwani RIS, etc.), with case studies and courses. It is not software that ILSS builds or deploys. No in-house app or platform, GitHub, CTO or engineering team, or engineering job postings were found. Its named leadership team (Anu Prasad, Alpana Gulati, Adil Shah, Archana Ramachandran, Vineet Mittal) includes no tech lead. The 'AI' in the centre's name is subject matter, not product. Checked: homepage, About, Founders, dt4si.com, Give.do profile, and press on KCDT, EkStep and the AI Awards.",
+    "sources": [
+      "https://indialeadersforsocialsector.com/",
+      "https://indialeadersforsocialsector.com/about-us/",
+      "https://dt4si.com/",
+      "https://www.tribuneindia.com/news/business/a-partnership-for-change-ilss-and-koita-foundation-join-efforts-to-accelerate-digital-transformation-in-indias-social-sector",
+      "https://theprint.in/ani-press-releases/ilss-and-ekstep-foundation-join-hands-to-catalyse-digital-capacity-in-indias-social-sector/2642264",
+      "https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The training model is proven at meaningful scale for a capacity-building organisation. The site reports a 1,300+ alumni network, 250+ alumni placed through the Leadership and Board Leadership programmes, and 950+ organisations benefitted (T3, homepage, 2026). The About page still shows older figures (700+ trained), and the claims differ by page. Its 2030 target is 5,000+ leaders and 1,000+ SPOs (T3; Give.do). The model has run since 2017/18 and won multi-year funder commitments: Koita Foundation (5 years, 2025), EkStep (May 2025), Harish & Bina Shah Foundation and A.T.E. Chandra Foundation (T2 press). Annual reports for FY24-FY26 are linked on the site but were not read. No independent evaluation was found. Note: this rates a training programme, not a tech solution.",
+    "sources": [
+      "https://indialeadersforsocialsector.com/",
+      "https://indialeadersforsocialsector.com/about-us/",
+      "https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/",
+      "https://www.tribuneindia.com/news/business/ilss-and-harish-bina-shah-foundation-join-forces-to-strengthen-indias-social-impact-leadership",
+      "https://indiacsr.in/ilss-gets-funding-from-a-t-e-chandra-foundation/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "ILSS does not deploy AI in a product. It teaches AI adoption. Its DT4SI 'Introduction to AI' course covers 'responsible AI practices', and it publishes a piece on personal data protection. That is educational content, not a responsible-AI commitment for its own systems.",
+    "sources": ["https://dt4si.com/"]
+  },
+  "L3_rating": "Flagged",
+  "L3_reason": "Technology building is not evident. ILSS is a leadership and capacity-building training organisation, and its AI/digital centre (KCDT) trains NGOs and curates a third-party tool directory (DT4SI) rather than building technology. Its programme reach is real (1,300+ alumni, 950+ organisations), but it does not meet the tech-first intent. Kept only for human review. It is also a sector-infrastructure organisation (Schedule VII flag) backed by large philanthropists, so it is a poor fit for an incubator applicant profile.",
+  "founders": [
+    {
+      "name": "Anu (Anuradha) Prasad",
+      "role": "Founder and CEO, ILSS",
+      "linkedin": "Not found in search results (no linkedin.com/in URL surfaced for her; aggregator profiles at village.ai and affluense.ai only)",
+      "background": "BA/BCom, HR College Mumbai; MBA, IMI New Delhi. Founding Deputy Dean of the Young India Fellowship and founding member of Ashoka University. Senior Advisor at Central Square Foundation (Jun 2017 to Mar 2018). Earlier roles at American Express and TNT, co-founded and ran a travel company, and consulted for the Dell Foundation on education.",
+      "full_time": "Yes",
+      "full_time_evidence": "Described as Founder-CEO since Jun 2017 to present across the ILSS site, People Matters, Give.do (leadership team) and the Village.ai profile. No other current executive role is listed.",
+      "sources": [
+        "https://indialeadersforsocialsector.com/ilss-founders/",
+        "https://www.peoplematters.in/article/leadership/a-mindset-shift-is-a-must-to-transit-from-the-corporate-to-the-social-sector-says-anu-prasad-of-ilss-37569",
+        "https://www.ashoka.edu.in/profile/anu-and-sanjeev-prasad/",
+        "https://village.ai/person/anu-prasad-NzQ1NDA0NjA2"
+      ]
+    },
+    {
+      "name": "Ashish Dhawan and Manisha Dhawan",
+      "role": "Founding philanthropists listed on the 'ILSS Founders' page (founding funders; CSF incubated ILSS)",
+      "linkedin": "",
+      "background": "Ashish: Yale and HBS MBA; founded ChrysCapital; founder and chair of The Convergence Foundation; founding chair of Ashoka University and Central Square Foundation. Manisha: MA, LSR; MPhil, DU; Trustee at CSF and TCF.",
+      "full_time": "No",
+      "full_time_evidence": "Their primary roles are at TCF/CSF. They are founding donors, not operating founders.",
+      "sources": ["https://indialeadersforsocialsector.com/ilss-founders/"]
+    },
+    {
+      "name": "Amit and Archana Chandra; Harish and Bina Shah; Jaideep Khanna; Rati Forbes; Rekha and Rizwan Koita; Tara Singh Vachani",
+      "role": "Founding philanthropists listed on the 'ILSS Founders' page",
+      "linkedin": "",
+      "background": "Amit and Archana Chandra: A.T.E. Chandra Foundation. Harish and Bina Shah: HBSF (Harish is MD of Signet Capital). Jaideep Khanna: Ananta Family Office, ex-Morgan Stanley. Rati Forbes: Forbes Marshall and Forbes Foundation. Rekha and Rizwan Koita: Koita Foundation (Rizwan co-founded CitiusTech, IIT-B and MIT). Tara Singh Vachani: Antara Senior Care and Max India.",
+      "full_time": "No",
+      "full_time_evidence": "Each holds a primary role elsewhere. They are donor-founders, not operators.",
+      "sources": ["https://indialeadersforsocialsector.com/ilss-founders/"]
+    }
+  ],
+  "contact": "contact@indialeadersforsocialsector.com; https://indialeadersforsocialsector.com/contact-us/",
+  "funding_backers": "Incubated by Central Square Foundation (2017). Its founding philanthropists include Ashish and Manisha Dhawan, A.T.E. Chandra Foundation, Koita Foundation (5-year KCDT commitment, Feb 2025), Harish & Bina Shah Foundation, Jaideep Khanna, Rati Forbes and Tara Singh Vachani. EkStep Foundation is a partner (May 2025). It also earns paid programme fees.",
+  "team_size": "Not stated. Give.do lists a 5-person leadership team. No headcount was found.",
+  "reach_metrics": "1,300+ alumni; 250+ alumni placed; 950+ organisations benefitted (T3, 2026). 2030 target: 5,000+ leaders and 1,000+ SPOs.",
+  "recent_activity": "ILSS-KCADT AI Awards 2026 (Rs 50 lakh pool, applications closed 11 Oct 2026; source is a LinkedIn post, T3/T4). The FY2025-26 annual report is linked on the site. The India Women's Leadership Conference was held on 28 Nov 2025.",
+  "red_flags": [
+    "Not a tech builder. Its AI/digital centre is training and curation, so it does not meet the tech-first intent of this sourcing.",
+    "It is an intermediary or sector-infrastructure organisation (it builds NGO capacity), which is adjacent to the incubator/intermediary model and weak on Schedule VII (i)-(iii). This is the existing team flag.",
+    "It is already heavily backed by top Indian philanthropists (Dhawan, Koita, Chandra, Shah), so incubator support adds little.",
+    "The incorporation date was not re-checked against a registry in this pass (mirrors blocked). The CIN shows 2018, so the age gate holds.",
+    "Impact figures differ between pages (700+ trained on About vs 1,300+ alumni on homepage)."
+  ],
+  "insights": [
+    "Better treated as a channel than a candidate. KCDT/KCADT runs AI Awards and DT4SI case studies (Educate Girls, ARMMAN, FMCH, I-Saksham), which could surface tech-first NGO applicants for The Delta.",
+    "The Koita Foundation is both a sourcing portfolio for this scan and the anchor funder of ILSS's digital centre. A co-sourcing partnership with KCDT may be the most useful outreach.",
+    "Anu Prasad (ex-Young India Fellowship and Ashoka) has a strong network in Indian philanthropy. ILSS alumni (corporate leaders who moved into NGOs) are a pool of potential mentors or board members for incubatees."
+  ],
+  "level1_level2_carried": {
+    "L1": "Pass: Section 8 company, CIN U80904HR2018NPL075363 (site and Give.do).",
+    "L2_age": "Pass: incorporated 2018 (2018-08-23 per screening).",
+    "L2_not_incubator": "Pass with flag: capacity building for NGOs, not incubation.",
+    "L2_schedule_vii": "FLAG (does not eliminate): sector-capacity infrastructure; weak (ii)/(iii) links."
+  },
+  "assessed_on": "2026-12-08",
+  "source_tiers": {
+    "T1": "None reached (Zauba/thecompanycheck blocked). The CIN is quoted on the org site and Give.do.",
+    "T2": "Tribune/ANI, ThePrint, IndiaCSR, People Matters, Ashoka University",
+    "T3": "indialeadersforsocialsector.com, dt4si.com",
+    "T4": "Give.do, village.ai, affluense.ai"
+  }
+}

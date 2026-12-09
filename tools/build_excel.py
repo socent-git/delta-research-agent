@@ -103,7 +103,8 @@ def upsert(name: str, website: str = "", **fields) -> dict:
     if website and not o["Website"]:
         o["Website"], o["_dom"] = website, dom(website)
     for f in fields.pop("funders", []) or []:
-        if f not in o["funders"]:
+        base = re.sub(r"\s*\(.*\)$", "", f)
+        if not any(re.sub(r"\s*\(.*\)$", "", x) == base for x in o["funders"]):
             o["funders"].append(f)
     for kk, v in fields.items():
         if v not in (None, ""):
@@ -193,12 +194,20 @@ for f in files("verify"):
             if r.get("L2_source"):
                 o["L2_source"] = r["L2_source"]
 
+LNK = {}  # (org, person) -> (url, confidence, source) from the LinkedIn gap-fill pass
+for f in files("founders-linkedin"):
+    for r in results(f, "people"):
+        if r.get("confidence") in ("High", "Medium") and "linkedin.com/" in (r.get("linkedin") or ""):
+            LNK[(norm(r["org"]), norm(r["name"]))] = (r["linkedin"], r["confidence"], r.get("source", ""))
+
 founders_rows = []
 for f in files("deep"):
     d = load(f)
     if not d:
         continue
-    o = upsert(d["name"], d.get("website", ""))
+    slug = lambda n: re.sub(r"[^a-z0-9]+", "-", (n or "org").lower()).strip("-")[:60]
+    hit = next((k for k, r in orgs.items() if slug(r["Organization"]) == f.stem), None)  # deep/<slug>.json is named from the screened org's name
+    o = orgs[hit] if hit else upsert(d["name"], d.get("website", ""))
     o.update(Deep=d, L3=d.get("L3_rating"), Outcome="Qualified (L1 + L2 pass)")
     if d.get("name") and len(d["name"]) <= 70 and len(d["name"]) > len(o["Organization"]) and not o["Organization"].startswith(("Centre", "Health")):
         o["Organization"] = d["name"]  # fuller, more recognisable name from the deep research (e.g. "Generation" -> "Generation: You Employed (Generation India Foundation)")
@@ -207,7 +216,11 @@ for f in files("deep"):
     if d.get("hq"):
         o["HQ"] = d["hq"]
     for p in d.get("founders", []):
-        founders_rows.append([o["Organization"], p.get("name"), p.get("role"), p.get("linkedin"), p.get("background"),
+        li = p.get("linkedin") or ""
+        if "linkedin.com/" not in li:
+            fill = LNK.get((norm(o["Organization"]), norm(p.get("name", ""))))
+            li = f"{fill[0]}" if fill else "Not found publicly"
+        founders_rows.append([o["Organization"], p.get("name"), p.get("role"), li, p.get("background"),
                               p.get("full_time"), p.get("full_time_evidence"), " | ".join(p.get("sources", [])[:3])])
 
 # ---- consolidate records that turned out to be the same organization (shared alias or own domain) ----
@@ -258,7 +271,10 @@ for g in groups.values():
             if kk not in b_ or b_[kk] in (None, ""):
                 b_[kk] = v
 
+SCH = {"Fail": "Flag: outside (i)-(iii)", "Unclear": "Flag: unclear"}
 for o in orgs.values():
+    if o.get("L2_schedule") in SCH:
+        o["L2_schedule"] = SCH[o["L2_schedule"]]
     o.setdefault("Outcome", "Not screened (no result returned)")
     if o["Outcome"] == "Advance":
         o["Outcome"] = "Passed L1 + L2 age; not checked further"
@@ -308,6 +324,14 @@ for o in orgs.values():
         if not o["Outcome"].startswith("Eliminated"):
             o["ResultBeforeExclusion"] = o["Outcome"]
             o["Outcome"] = "Excluded: already in the^delta portfolio"
+
+NOTES = load(root / "review-notes.json") or {}
+NOTE_BY = {norm(n["org"]): n for n in NOTES.get("orgs", [])}
+
+
+def note_for(o):
+    return NOTE_BY.get(norm(o["Organization"])) or next((NOTE_BY[a] for a in o["_aliases"] if a in NOTE_BY), {})
+
 
 # ---------------- workbook helpers ----------------
 wb = Workbook()
@@ -360,7 +384,7 @@ for i, o in enumerate(qual, 1):
     fnd = d.get("founders", [])
     srcs = list(dict.fromkeys([*tf[2], *tested[2], *rai[2], o.get("L1_source", ""), o.get("L2_source", "")]))
     rows.append([
-        i, o["Organization"], o.get("Website", ""), ", ".join(o["funders"]), o.get("HQ", ""), o.get("OneLiner", ""),
+        i, o["Organization"], note_for(o).get("action", ""), o.get("Website", ""), ", ".join(o["funders"]), o.get("HQ", ""), o.get("OneLiner", ""),
         o.get("L1_form", ""), o.get("Founded", ""), o.get("L2_schedule", "") or "Not assessed", o.get("L2_items", ""), d.get("L3_rating", ""), d.get("L3_reason", ""),
         f"{tf[0]}: {tf[1]}", f"{tested[0]}: {tested[1]}", d.get("reach_metrics", ""), f"{rai[0]}: {rai[1]}",
         "\n".join(f"{p.get('name')} ({p.get('role')})" for p in fnd),
@@ -368,12 +392,15 @@ for i, o in enumerate(qual, 1):
         d.get("contact", ""), d.get("funding_backers", ""), d.get("team_size", ""), d.get("recent_activity", ""),
         "\n".join(d.get("insights", [])), "\n".join(d.get("red_flags", [])), "\n".join(s for s in srcs if s)[:2000],
     ])
-hdr = ["#", "Organization", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded / registered (L2)", "Schedule VII flag (review later)", "Schedule VII item(s)",
+hdr = ["#", "Organization", "Suggested action", "Website", "Portfolio(s)", "HQ", "What they do", "Legal form (L1)", "Founded / registered (L2)", "Schedule VII flag (review later)", "Schedule VII item(s)",
        "L3 rating", "L3 reasoning", "Tech-first", "Solution tested", "Reach / scale", "Responsible AI",
        "Founders", "Full-time?", "Contact", "Funding / backers", "Team size", "Recent activity", "Insights for outreach",
        "Red flags", "Key sources"]
-table(ws, hdr, rows, [5, 24, 26, 18, 16, 40, 18, 16, 16, 30, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
-      link_cols=(3,), status_cols=(9, 11, 13, 14, 16))
+table(ws, hdr, rows, [5, 24, 20, 26, 18, 16, 40, 18, 16, 16, 30, 11, 40, 40, 40, 30, 36, 28, 20, 26, 28, 12, 28, 40, 28, 50],
+      link_cols=(4,), status_cols=(10, 12, 14, 15, 17))
+_last = len(rows) + 1
+for txt, fill in [("Priority", "green"), ("Outreach", "blue"), ("Review", "amber"), ("Likely poor", "grey")]:
+    ws.conditional_formatting.add(f"C2:C{_last}", FormulaRule(formula=[f'LEFT(C2,{len(txt)})="{txt}"'], fill=FILLS[fill]))
 
 # ---------------- Founders ----------------
 ws = wb.create_sheet("Founders")
@@ -426,24 +453,35 @@ for s in sim:
     if not keys & seen:
         seen |= keys
         simu.append(s)
-attrs = []
-for s in simu:
-    for sc in s.get("scores", []):
-        if sc["attribute"] not in attrs:
-            attrs.append(sc["attribute"])
-attrs = attrs[:10]
-simu.sort(key=lambda s: -sum(float(x.get("score", 0)) for x in s.get("scores", [])))
+attrs = ["Gives grant / philanthropic capital to non-profits", "Actively funds organizations in India (India office or India portfolio)",
+         "Emphasises tech-first, digital or AI solutions in its funding", "Backs early-stage or growth-stage, relatively young organizations",
+         "Focused on scale and measurable, evidence-backed impact", "Funds social sectors such as health, education, livelihoods, climate, justice or governance",
+         "Provides non-financial support (capacity building, tech, mentoring, networks)", "Publishes its portfolio or grantee list publicly (scannable)",
+         "Provides multi-year, unrestricted or catalytic funding", "Engages with responsible AI, digital public goods or tech-for-good ecosystems"]
+
+
+def by_index(sf):
+    """Scores keyed 0-9 by the rubric number at the start of each attribute label (labels were worded differently across batches), else by position."""
+    out = {}
+    for pos, x in enumerate(sf.get("scores", [])):
+        m = re.match(r"\s*(\d+)", x.get("attribute", ""))
+        out[int(m.group(1)) - 1 if m and 1 <= int(m.group(1)) <= 10 else pos] = x
+    return out
+
+
+simu.sort(key=lambda s: -sum(float(x.get("score", 0)) for x in by_index(s).values()))
 sh = ["Funder", "Website", "HQ", "Type", "Portfolio page", *[f"A{i + 1}" for i in range(len(attrs))], "Score /10", "Match %", "≥70% match?", "Summary", "Evidence"]
 srows = []
 first_attr_col = 6
 for i, s in enumerate(simu, 2):
-    byattr = {x["attribute"]: x for x in s.get("scores", [])}
-    vals = [float(byattr.get(a, {}).get("score", 0)) for a in attrs]
+    bi = by_index(s)
+    vals = [float(bi.get(j, {}).get("score", 0)) for j in range(len(attrs))]
     a0, a1 = get_column_letter(first_attr_col), get_column_letter(first_attr_col + len(attrs) - 1)
     tot_col = get_column_letter(first_attr_col + len(attrs))
     pct_col = get_column_letter(first_attr_col + len(attrs) + 1)
-    ev = "\n".join(f"A{j + 1}: {byattr.get(a, {}).get('evidence', '')} {byattr.get(a, {}).get('source', '')}" for j, a in enumerate(attrs))
-    srows.append([s["name"], s.get("website", ""), s.get("hq", ""), s.get("type", ""), s.get("portfolio_url", ""), *vals,
+    ev = "\n".join(f"A{j + 1}: {bi.get(j, {}).get('evidence', '')} {bi.get(j, {}).get('source', '')}" for j in range(len(attrs)))
+    own = " (the^delta's own Pragati funder; shown for reference)" if "pragati" in s["name"].lower() else ""
+    srows.append([s["name"] + own, s.get("website", ""), s.get("hq", ""), s.get("type", ""), s.get("portfolio_url", ""), *vals,
                   f"=SUM({a0}{i}:{a1}{i})", f"={tot_col}{i}/10", f'=IF({pct_col}{i}>=0.7,"Yes","No")', s.get("summary", ""), ev])
 last = table(ws, sh, srows, [26, 26, 14, 18, 30, *[6] * len(attrs), 9, 9, 10, 50, 70], link_cols=(2, 5))
 pct_letter = get_column_letter(first_attr_col + len(attrs) + 1)
@@ -479,15 +517,16 @@ funnel = [
     ("Eliminated at Level 2 (registered before 2016, or an incubator)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Eliminated at L2*")', "Indian entity registered before 1 Jan 2016 or registration date not verifiable; or an incubator / accelerator. Schedule VII does not eliminate (flag only)."),
     ("Passed, but already in the^delta portfolio (excluded)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Excluded*")', "Alumni and current cohort organizations; see the 'Delta Portfolio (excluded)' sheet."),
     ("Qualified for outreach: passed Level 1 and Level 2, independently re-checked", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Qualified*")', "These are on the Shortlist sheet, with Level 3 and founder research."),
-    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
-    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
-    ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
-    ("   of which Level 3 = Flagged (tech not evident; kept for review)", f'=COUNTIF(Shortlist!K2:K{max(len(qual), 1) + 1},"Flagged")', "Passed L1 and L2, but no evidence of building tech was found. Review manually."),
+    ("   of which Level 3 = Strong", f'=COUNTIF(Shortlist!L2:L{max(len(qual), 1) + 1},"Strong")', "Builds tech, tested at scale, responsible AI evidenced (or no AI used)."),
+    ("   of which Level 3 = Good", f'=COUNTIF(Shortlist!L2:L{max(len(qual), 1) + 1},"Good")', "Builds tech and tested, but uses AI without responsible-AI evidence, or only partly tested."),
+    ("   of which Level 3 = Weak", f'=COUNTIF(Shortlist!L2:L{max(len(qual), 1) + 1},"Weak")', "Uses tech tools without building tech, or tech not yet tested."),
+    ("   of which Level 3 = Flagged (tech not evident; kept for review)", f'=COUNTIF(Shortlist!L2:L{max(len(qual), 1) + 1},"Flagged")', "Passed L1 and L2, but no evidence of building tech was found. Review manually."),
     ("Not screened (no result returned; re-run needed)", f'=COUNTIF({AO}!R2:R{ALL_LAST},"Not screened*")', "Should be 0."),
     ("Similar funders scoring ≥ 70%", f"=COUNTIF('Similar Funders'!{yes_letter}2:{yes_letter}{max(last, 2)},\"Yes\")", "See the Similar Funders sheet."),
 ]
 for label, formula, note in funnel:
     ws.cell(row=r, column=1, value=label).font = BODY
+    ws.cell(row=r, column=1).alignment = WRAP
     c = ws.cell(row=r, column=2, value=formula)
     c.font, c.alignment = BOLD, Alignment(horizontal="center")
     ws.cell(row=r, column=3, value=note).font = Font(name=FONT, size=9, color="595959")
@@ -508,7 +547,7 @@ for a, b in levels:
     ws.cell(row=r, column=1, value=a).font = BOLD
     c = ws.cell(row=r, column=3, value=b)
     c.font, c.alignment = BODY, WRAP
-    ws.row_dimensions[r].height = 42
+    ws.row_dimensions[r].height = 14 * (len(b) // 95 + 1) + 4
     r += 1
 
 r += 1
@@ -517,9 +556,10 @@ r += 1
 for h in harvest_meta:
     ws.cell(row=r, column=1, value=h["funder"]).font = BOLD
     ws.cell(row=r, column=2, value=h["count"]).font = BODY
-    c = ws.cell(row=r, column=3, value=f"complete={h['complete']}. {h['note']} Sources: {h['sources']}")
+    txt = f"complete={h['complete']}. {h['note']} Sources: {h['sources']}"
+    c = ws.cell(row=r, column=3, value=txt)
     c.font, c.alignment = BODY, WRAP
-    ws.row_dimensions[r].height = 42
+    ws.row_dimensions[r].height = min(14 * (len(txt) // 95 + 1) + 4, 400)
     r += 1
 ws.cell(row=r, column=1, value="Gates Foundation (India grantees)").font = BOLD
 ws.cell(row=r, column=2, value=meta.get("india_grantees", "")).font = BODY
@@ -535,6 +575,46 @@ for a, b in [("T1", "Official records: Gates grants database, MCA company data (
     ws.cell(row=r, column=3, value=b).font = BODY
     r += 1
 ws.cell(row=r + 1, column=1, value="Colour key: green = pass / strong · blue = good / likely · amber = unclear / partial / weak · red = fail · grey = not checked or N/A").font = Font(name=FONT, size=9, italic=True)
+
+if NOTES:
+    ws = wb.create_sheet("Review Notes", 1)
+    ws["A1"] = "Review notes: what is flag-worthy and what is remaining"
+    ws["A1"].font = TITLE
+    ws["A2"] = NOTES.get("status", "")
+    ws["A2"].font, ws["A2"].alignment = Font(name=FONT, size=10, italic=True, color="C00000"), WRAP
+    ws.merge_cells("A2:E2")
+    ws.row_dimensions[2].height = 44
+    ws["A4"] = "1. Shortlisted organizations: flags and suggested action"
+    ws["A4"].font = SUB
+    nrows = []
+    for o in qual:
+        n = note_for(o)
+        nrows.append([o["Organization"], o.get("L3", ""), n.get("action", ""), n.get("flags", ""), n.get("check", "")])
+    last_n = table(ws, ["Organization", "L3 rating", "Suggested action", "Flags", "To check before outreach"], nrows, [34, 11, 24, 95, 50],
+                   start_row=5, status_cols=(2,))
+    for txt, fill in [("Priority", "green"), ("Outreach", "blue"), ("Review", "amber"), ("Likely poor", "grey")]:
+        ws.conditional_formatting.add(f"C6:C{last_n}", FormulaRule(formula=[f'LEFT(C6,{len(txt)})="{txt}"'], fill=FILLS[fill]))
+    ws.freeze_panes = None
+    ws.auto_filter.ref = None
+    rr = last_n + 2
+    for title, items in [("2. Other flag-worthy points", NOTES.get("other_flags", [])), ("3. Remaining / not yet covered", NOTES.get("remaining", []))]:
+        ws.cell(row=rr, column=1, value=title).font = SUB
+        rr += 1
+        for a, b in items:
+            c1 = ws.cell(row=rr, column=1, value=a)
+            c1.font, c1.alignment, c1.border = BOLD, WRAP, BORDER
+            c2 = ws.cell(row=rr, column=2, value=b)
+            c2.font, c2.alignment, c2.border = BODY, WRAP, BORDER
+            ws.merge_cells(start_row=rr, start_column=2, end_row=rr, end_column=5)
+            ws.row_dimensions[rr].height = max(30, 15 * (len(b) // 150 + 1))
+            rr += 1
+        rr += 1
+    ws.cell(row=rr, column=1, value="Suggested action key: Priority outreach = young, founder-led, building tech · Outreach = strong but large/established · Review = check fit or a flag first · Likely poor fit = passes the hard gates but is an affiliate, CSR arm, intermediary or large institution").font = Font(name=FONT, size=9, italic=True)
+    wb["Summary"]["A3"] = NOTES.get("status", "")
+    wb["Summary"]["A3"].font = Font(name=FONT, size=10, bold=True, color="C00000")
+    wb["Summary"]["A3"].alignment = WRAP
+    wb["Summary"].merge_cells("A3:C3")
+    wb["Summary"].row_dimensions[3].height = 44
 
 for s in wb.worksheets:
     s.sheet_view.showGridLines = False if s.title == "Summary" else True

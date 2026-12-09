@@ -1,0 +1,98 @@
+{
+  "name": "Environmental Defense Fund, Incorporated (Indian entity: Environmental Defense India Foundation, EDIF)",
+  "website": "https://www.edf.org/place/india",
+  "one_liner": "India arm of the US Environmental Defense Fund. EDIF is a Section 8 company incorporated 25 Jan 2022 and registered as a subsidiary of a foreign company. It runs climate-smart agriculture, dairy, fisheries, carbon-market and climate-workforce programs with partners. It provides science, economic models and field partnerships, plus one in-house nitrogen calculator (N Balance).",
+  "sector": "Climate and environment, with livelihoods for small farmers, dairy producers and fishers",
+  "hq": "New Delhi (EDIF registered office: Shop 220 Anar Kali Bazar, Jhande Walan, Delhi 110005, per Tofler)",
+  "product": "No software product. Programs: N Balance nitrogen-loss tool and per-farmer fertiliser advisories delivered by local Climate Smart Entrepreneurs; Climate Smart Dairy Entrepreneurship Programme (with Kumaraguru Institutions, Tamil Nadu); Resilient Dairy Alliance; dairy methane reduction; fish drying and women in fisheries; groundwater recharge; carbon-market design reports; Ashoka-EDF Climate Corps fellowship.",
+  "tech_first": {
+    "status": "Tech-enabled only (borderline: one in-house calculation tool, N Balance)",
+    "finding": "EDF India delivers science, economic models, policy work and partner-run field programs. The one tool it built is N Balance, an algorithm that estimates nitrogen loss and generates a printed advisory pamphlet for each farmer. Local entrepreneurs deliver these pamphlets in person. No N Balance app has been released. Plugging the algorithm into existing agri-digital platforms is stated as a future goal, with no evidence it has happened. No India tech team, CTO, GitHub repos, app-store listings or engineering job postings were found. The 'Digital Dairy Dashboard' on an EDF Business page reads as a recommendation, not a launched product. Air Tracker and MethaneSAT are US-parent assets with no India deployment shown on the India page. EDF's own India page describes no India-specific software or data system.",
+    "sources": [
+      "https://www.edf.org/place/india",
+      "https://vitalsigns.edf.org/story/indias-new-green-revolution",
+      "https://thebetterindia.com/farming/environmental-defense-fund-indian-farmers-climate-smart-agriculture-n-balance-10946638",
+      "https://www.edf.org/n-balance",
+      "https://blogs.edf.org/growingreturns/2026/10/07/women-entrepreneurs-dairy-india/"
+    ]
+  },
+  "tested": {
+    "status": "Partial",
+    "finding": "The N Balance pilot started in 2023 with a 13-question survey of 20,000 farmers. It grew to about 50,000 farmers in Maharashtra, Bihar and Tamil Nadu by 2024 (The Better India, 1 Jan 2026) and about 60,000 farmers per EDF Vital Signs (9 Jul 2026). The three-year trial ended after the 2025 cycle. EDF reports about 9,500 entrepreneurs trained across India. Partners include PRADAN, SSEVS, ITC, Shakti Sugar and PDKV Akola. The dairy entrepreneurship programme (2024–) reports individual enterprises serving 400–1,000 farmers each. All reach figures come from EDF or EDF-sourced media, with no independent evaluation. Outcome evidence is anecdotal, for example one Bihar farmer who cut urea use with stable yields.",
+    "sources": [
+      "https://vitalsigns.edf.org/story/indias-new-green-revolution",
+      "https://thebetterindia.com/farming/environmental-defense-fund-indian-farmers-climate-smart-agriculture-n-balance-10946638",
+      "https://blogs.edf.org/growingreturns/2026/10/07/women-entrepreneurs-dairy-india/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No AI use found in EDF India's work. N Balance is described as a calculation or algorithm, with no mention of AI or ML.",
+    "sources": [
+      "https://vitalsigns.edf.org/story/indias-new-green-revolution",
+      "https://thebetterindia.com/farming/environmental-defense-fund-indian-farmers-climate-smart-agriculture-n-balance-10946638"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "Mostly science, policy and partner-run field programs. The only tech built in-house is the N Balance calculator, and its advisories reach farmers as printed pamphlets. Reach (about 50–60k farmers in 3 states) is self-reported only. No AI, so responsible AI is N/A. This is not a tech-building organization in the sense the criteria intend.",
+  "founders": [
+    {
+      "name": "Hisham Mundol",
+      "role": "Founding director of EDIF (DIN 09516898); Chief Advisor, India, Environmental Defense Fund; EDIF's registry contact email is his",
+      "linkedin": "https://www.linkedin.com/in/hisham-mundol (listed on a conference speaker page; not verified directly)",
+      "background": "Economics graduate (Aligarh Muslim University); management degree (JBIMS). Worked at Unilever, WorldTel, Accenture and Infosys. Headed the national condoms programme in India's National AIDS Control Programme. Set up the Wikimedia Foundation's India operations. Led the Children's Investment Fund Foundation's India work before joining EDF.",
+      "full_time": "Yes",
+      "full_time_evidence": "EDF staff page lists him as Chief Advisor, India, a full-time EDF role. Quoted as EDF staff in Nov 2025 and Jan 2026.",
+      "sources": ["https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850", "https://www.edf.org/people/hisham-mundol", "https://et-edge.com/conferences/gsa/annual-meeting/2025/?p=7339"]
+    },
+    {
+      "name": "Richie Ahuja",
+      "role": "Founding director of EDIF (DIN 09479428); described in older sources as EDF Regional Director, Asia (current title not confirmed)",
+      "linkedin": "Not found",
+      "background": "Led EDF's engagement in Asia (India, Korea, Vietnam), with a focus on climate finance under the UNFCCC and on climate-smart agriculture, including the Global Alliance for Climate-Smart Agriculture. Sources date from 2014 and 2016.",
+      "full_time": "Unclear",
+      "full_time_evidence": "His EDF role is documented only in 2014–2016 sources. His current title is unverified.",
+      "sources": ["https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850", "https://archive.globallandscapesforum.org/glf-2014/speaker/richie-ahuja", "https://idronline.org/contributor/richie-ahuja"]
+    },
+    {
+      "name": "Alok Chandra Misra",
+      "role": "Director of EDIF (DIN 01542028); non-executive",
+      "linkedin": "Not found",
+      "background": "Chartered accountant (FCA) with a B.Com (Hons) from Calcutta University. Former public-company CFO. Worked at General Atlantic. Independent director on corporate boards (e.g. Hexaware). Co-founded Guvrn, a board network. Matched to the EDIF directorship by name and DIN on Tofler; check that the DIN matches the same person before outreach.",
+      "full_time": "No",
+      "full_time_evidence": "Holds several independent directorships. EDIF is a board role.",
+      "sources": ["https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850", "https://hexaware.com/leadership/alok-chandra-misra/"]
+    },
+    {
+      "name": "Sumit Bagaria",
+      "role": "Director of EDIF (DIN 00030584); non-executive",
+      "linkedin": "Not found",
+      "background": "Holds about 18 directorships per an MCA-data aggregator, including Indian Foundation for Safe Blood, Film Heritage Foundation and Gainwell Medimart. No further career detail found.",
+      "full_time": "No",
+      "full_time_evidence": "Holds many concurrent directorships. EDIF is a board role.",
+      "sources": ["https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850", "https://qorpiq.com/director/sumit-bagaria/00030584"]
+    }
+  ],
+  "contact": "EDIF registry email hmundol@edf.org (Tofler). India media contact Tejas Patel, via the email link on https://www.edf.org/place/india",
+  "funding_backers": "The US parent EDF funds and steers the work: EDIF is registered as a subsidiary of a foreign company. Rohini Nilekani Philanthropies lists EDIF as a grantee (climate resilience, livelihoods, food security). The portfolio funder's grant went to the US parent, Environmental Defense Fund, Inc. EDIF's financials are behind a registry paywall, and FCRA status was not confirmed.",
+  "team_size": "Unknown for EDIF. Named India staff include Hisham Mundol, Ajeet Singh (Manager, Climate-Smart Agriculture), Abhinav Gaurav (Lead Advisor, Sustainable Dairy), Samir Mirza, Milloni Doshi and Abhinand Krishnashankar. EDF India's page says it has worked in India since 2007.",
+  "reach_metrics": "N Balance: 20,000 farmers surveyed (2023); about 50,000–60,000 farmers in Maharashtra, Bihar and Tamil Nadu; about 9,500 entrepreneurs trained in India (EDF Vital Signs, Jul 2026). Dairy programme: enterprises serving 400–1,000+ farmers each in Tamil Nadu. All figures are self-reported.",
+  "recent_activity": "7 Oct 2026: EDF blog on women dairy agri-entrepreneurs in Tamil Nadu. 9 Jul 2026: Vital Signs story on N Balance. 1 Nov 2025: Climate Workforce Summit with Ashoka University in Mumbai. Tofler record updated 6 Nov 2026, status Active.",
+  "red_flags": [
+    "Entity mismatch: the funder grant went to the US parent, Environmental Defense Fund, Inc. (founded 1967). The Indian entity, EDIF (CIN U85300DL2022NPL392850), passes the 2016+ age gate only as a 2022 subsidiary of a foreign company. EDF itself has worked in India since 2007.",
+    "It is not an independent young Indian non-profit. It is the India arm of a large US NGO, and its board is EDF staff plus non-executive corporate directors, not founders.",
+    "Tech is thin: N Balance is delivered on printed pamphlets, with no app or platform found.",
+    "All reach figures come from EDF or EDF-sourced media. No independent evaluation was found.",
+    "Schedule VII: the headline framing is environment (iv). It passes under (i)/(ii) only through calibration for livelihood work, and is flagged for later review (does not affect the L3 rating)."
+  ],
+  "insights": [
+    "EDIF is the legal vehicle for EDF's India programmes, created in 2022, probably so that Indian CSR and philanthropic money can flow to it. Any engagement would be with EDF India leadership (Hisham Mundol), not a founder-led startup.",
+    "N Balance is the most tech-like asset. EDF says it wants to plug the algorithm into existing agri-digital platforms after the 2025 trial. That integration is a possible partnership angle for tech-first Delta portfolio organizations, rather than a reason to make EDIF an incubatee.",
+    "EDF India runs entrepreneur pipelines of its own: Climate Smart Entrepreneurs (about 9,500 trained), Climate Smart Dairy Entrepreneurship with Kumaraguru Institutions, and the Ashoka-EDF Climate Corps fellowship. These could be a source of referrals for younger climate-livelihood non-profits."
+  ],
+  "sources_registry": [
+    "https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850",
+    "https://www.instafinancials.com/company/environmental-defense-india-foundation/U85300DL2022NPL392850"
+  ],
+  "researched_on": "2026-12-08"
+}

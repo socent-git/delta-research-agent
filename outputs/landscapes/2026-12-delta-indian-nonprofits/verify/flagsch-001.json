@@ -1,0 +1,60 @@
+{
+  "batch": "flagsch-001",
+  "verified_on": "2026-12-08",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "exclusion_check": "None of the 4 orgs appear in sources/delta-portfolio.json (Delta alumni list).",
+  "reviews": [
+    {
+      "name": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: GrowTrees Ecosystem Foundation, CIN U93030MH2018NPL310124 (NPL = licensed non-profit), Maharashtra",
+      "L1_note": "Own site states it is a Section 8 company (T3). Registry aggregators give CIN U93030MH2018NPL310124, incorporated 30 May 2018, Active (T4 aggregators, but the CIN format corroborates it). One aggregator mislabels it 'limited by shares'; the NPL CIN outweighs that. The Grow-Trees.com brand belongs to a separate for-profit, Pangea EcoNetAssets Pvt Ltd (CIN U74900MH2010PTC201683). The foundation is a legally distinct non-profit, but it is effectively the charitable arm of a 2010 for-profit social enterprise. No 12A/80G/CSR-1 numbers are shown on its site.",
+      "L1_source": "https://grow-trees.com/foundation ; https://qorpiq.com/company/growtrees-ecosystem-foundation/U93030MH2018NPL310124 ; https://paperli.ai/company/growtrees-ecosystem-foundation-U93030MH2018NPL310124",
+      "L2": "Pass",
+      "L2_founded": "30 May 2018 (Section 8 incorporation)",
+      "L2_note": "Age: the non-profit entity was registered in 2018, so it passes. The 2010 for-profit Pangea EcoNetAssets is not a non-profit host, and the age rule counts only an older Indian NON-PROFIT host, so it does not fail. FLAG: the operations and brand date from 2010 under that for-profit. This is not a young venture in substance, and the program team may choose to drop it. Incubator: it runs its own plantation, beehive-fence, water and habitat projects, so it passes. Schedule VII (flag only): mainly (iv) environment, with a secondary (i)/(ii) link through plantation jobs, beehive-fence honey income and farm water structures. Borderline, so it passes with a flag.",
+      "L2_source": "https://grow-trees.com/foundation",
+      "reason": "Upheld on the letter of the rules: a Section 8 entity incorporated in 2018 and not an incubator. Strong caveat: it is the charitable arm of the Grow-Trees.com for-profit, which has operated since 2010."
+    },
+    {
+      "name": "International Centre for Clean Water",
+      "upheld": false,
+      "L1": "Fail",
+      "L1_legal_form": "Society registered 25 June 2018 under the Tamil Nadu Societies Registration Act; an initiative of IIT Madras",
+      "L1_note": "A society exists: the ICCW Story page says 'registered on June 25, 2018, under the Tamil Nadu Societies Act'. In substance, though, it is an IIT Madras institute research centre. IIT Madras lists it under 'Research > Institute Research Centres' (T2/official). Its 2025 annual report is branded 'AN INITIATIVE OF IIT MADRAS'. The IITM Board of Governors permitted its creation, and the HT Parekh Foundation grant went to IIT Madras. The governing board is chaired by V. Kamakoti (Director, IIT Madras), and every other member is IIT Madras faculty. Donations route through the IIT Madras alumni portal. The criteria exclude universities and public research institutes (program team rule), and a society wrapper controlled by IIT Madras falls within that exclusion. If the team chooses to count IIT-hosted societies, the age (2018) would pass.",
+      "L1_source": "https://iccw.world/iccw-story/ ; https://iccw.world/governing-board/ ; https://www.iitm.ac.in/research/institute-research-centres/international-centre-for-clean-water ; https://iccw.world/wp-content/uploads/2025/annual/annualreport2025.pdf",
+      "L2": "Pass",
+      "L2_founded": "25 June 2018 (society registration)",
+      "L2_note": "Not reached because L1 fails. For reference: age 2018 passes. Incubator is borderline: Waterpreneur Studio's portfolio has grown to 36 startups, plus Akamai incubation cohorts, but R&D and village drinking-water deployments are also core, so it does not clearly fail. Schedule VII (flag only): (i) safe drinking water, which passes.",
+      "L2_source": "https://iccw.world/wp-content/uploads/2025/annual/annualreport2025.pdf",
+      "reason": "Eliminated at L1: an IIT Madras institute research centre in society form, chaired by the IITM Director with an all-IITM-faculty board. Universities and public research institutes are excluded."
+    },
+    {
+      "name": "The Nature Conservancy (TNC)",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: TNC-The Nature Conservancy Centre, CIN U74999DL2017NPL319416, Delhi; 12A AAGCT3086NE20175, 80G AAGCT3086NF20173",
+      "L1_note": "Several sources confirm the Indian Section 8 entity: TNC India's accountability page (T3) says it is registered under Section 8 of the Companies Act, 2013; Give.do lists it as Section 8 with 12A/80G numbers (T2/T4); Tofler and RegistrationWala give the CIN and a 20 June 2017 incorporation date (T1 aggregators). It is the Indian affiliate of a US organization founded in 1951. The funder's grant went to the US parent, not to the Indian entity.",
+      "L1_source": "https://www.tncindia.in/accountability ; https://give.do/discover/19RN/the-nature-conservancy-india/ ; https://www.tofler.in/tnc-the-nature-conservancy-centre/company/U74999DL2017NPL319416",
+      "L2": "Pass",
+      "L2_founded": "20 June 2017 (Section 8 incorporation)",
+      "L2_note": "Age: the Indian non-profit was registered in 2017, so it passes. The criteria say foreign parent entities do not count, and no older Indian non-profit host was found. One press item claims India projects 'since 2015', which would have been run by the US parent and does not count. There is also a for-profit subsidiary, Nature Conservancy India Solutions Pvt Ltd. FLAG: in substance this is the country office of a 75-year-old global INGO, not a young venture. Incubator: it is a conservation implementer, so it passes. Schedule VII (flag only): mainly (iv). PRANA's no-burn programme links to preventive health (air pollution) under (i) and to farmer incentives under (i)/(ii), so it passes with a flag.",
+      "L2_source": "https://www.tncindia.in/about-us ; https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/prana/",
+      "reason": "Upheld on the letter of the rules: a Section 8 entity incorporated in 2017 and not an incubator. Strong caveat: it is the country affiliate of a global INGO founded in 1951, and the funder's grant went to the US parent."
+    },
+    {
+      "name": "Rocky Mountain Institute",
+      "upheld": false,
+      "L1": "Unclear",
+      "L1_legal_form": "Possible Indian entity: RMI Energy Solutions India Foundation, CIN U74999DL2019NPL347608 (Delhi, 25 Mar 2019, company limited by guarantee). Link to RMI not confirmed by any T1-T3 source.",
+      "L1_note": "RMI's India pages (T3) describe the India programme as part of the Boulder-based US non-profit. They state no Indian legal entity and no non-profit registration. Registry aggregators (T4) show an NPL company named 'RMI Energy Solutions India Foundation' (2019). They also show a FOR-PROFIT 'RMI Clean Energy Innovations Private Limited' (CIN U74999DL2019PTC346923), also with a Saket, New Delhi address. Which entity carries out the India work is not established. Neither RMI nor any funder states that the India programme operates through a registered Indian non-profit. Under unknown_policy = eliminate ('if not stated as a registered non-profit -> removed'), it does not survive. It can be reinstated if RMI or an MCA record confirms that the Foundation is its operating Indian entity.",
+      "L1_source": "https://rmi.org/our-work/india-program ; https://qorpiq.com/company/rmi-energy-solutions-india-foundation/U74999DL2019NPL347608 ; https://evtech.news/ev-companies/rmi-clean-energy-innovations-private-limited-u74999dl2019ptc346923.html",
+      "L2": "Pass",
+      "L2_founded": "25 Mar 2019 (RMI Energy Solutions India Foundation, if it is the RMI entity); parent founded 1982",
+      "L2_note": "Not decisive because L1 is unclear. If the 2019 Foundation is confirmed as RMI's entity, age would pass on the letter of the rules, since the 1982 foreign parent does not count. Incubator: it is a think tank and advisory body, so it passes. Schedule VII (flag only): outside (i)-(iii). The work is clean-energy policy advisory, and clean air is only a co-benefit. This flag does not eliminate it.",
+      "L2_source": "https://rmi.org/our-work/india-program",
+      "reason": "Not upheld. L1 is unclear: no T1-T3 source shows that RMI's India programme is run through a registered Indian non-profit. A for-profit RMI Pvt Ltd also exists in Delhi, and the funder's grant went to the US parent."
+    }
+  ]
+}
