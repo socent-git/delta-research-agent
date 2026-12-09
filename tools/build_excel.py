@@ -210,7 +210,7 @@ for f in files("deep"):
     slug = lambda n: re.sub(r"[^a-z0-9]+", "-", (n or "org").lower()).strip("-")[:60]
     hit = next((k for k, r in orgs.items() if slug(r["Organization"]) == f.stem), None)  # deep/<slug>.json is named from the screened org's name
     o = orgs[hit] if hit else upsert(d["name"], d.get("website", ""))
-    o.update(Deep=d, L3=d.get("L3_rating"), Outcome="Qualified (L1 + L2 pass)")
+    o.update(Deep=d, DeepFile=f.stem, L3=d.get("L3_rating"), Outcome="Qualified (L1 + L2 pass)")
     if d.get("name") and len(d["name"]) <= 70 and len(d["name"]) > len(o["Organization"]) and not o["Organization"].startswith(("Centre", "Health")):
         o["Organization"] = d["name"]  # fuller, more recognisable name from the deep research (e.g. "Generation" -> "Generation: You Employed (Generation India Foundation)")
     if d.get("one_liner"):
@@ -274,10 +274,26 @@ for g in groups.values():
                 b_[kk] = v
 
 SCH = {"Fail": "Flag: outside (i)-(iii)", "Unclear": "Flag: unclear"}
+# Schedule VII review (flag only) of the qualified orgs: reviewer verdict, overridden by the independent challenge where it disagrees
+S7 = {}
+for f in sorted((root / "schedule-vii").glob("part-*.json")) if (root / "schedule-vii").exists() else []:
+    for rv in load(f) or []:
+        rv["final"] = rv["verdict"]
+        S7[rv["deep_file"].removesuffix(".json")] = rv
+for ch in (load(root / "schedule-vii" / "challenge.json") or []) if (root / "schedule-vii").exists() else []:
+    rv = S7.get((ch.get("deep_file") or "").removesuffix(".json"))
+    if rv:
+        rv["challenge"] = ch
+        if ch.get("final_verdict"):
+            rv["final"] = ch["final_verdict"]
 for o in orgs.values():
     if o.get("L2_schedule") in SCH:
         o["L2_schedule"] = SCH[o["L2_schedule"]]
     o.setdefault("Outcome", "Not screened (no result returned)")
+    rv = S7.get(o.get("DeepFile"))
+    if rv:
+        o["S7"], o["L2_schedule"] = rv, rv["final"]
+        o["L2_items"] = ", ".join(rv.get("items") or []) + (f"; other: {', '.join(rv.get('other_items') or [])}" if rv.get("other_items") else "")
     if o["Outcome"] == "Advance":
         o["Outcome"] = "Passed L1 + L2 age; not checked further"
 
@@ -610,6 +626,36 @@ grouped_table(ws, FD_COLS, fd_groups, start_row=1, collapse_from=8,
               note="Grouped by organization (same order as the Shortlist). Full-time: Yes / Likely / Unclear / No, with evidence. Full text is in the collapsed columns (click + above column H).",
               sec_cols=7)
 
+# ---------------- Schedule VII review (qualified orgs; flag only) ----------------
+S7_ORDER = ["Pass", "Pass (flagged: secondary area)", "Flag: unclear", "Flag: outside (i)-(iii)"]
+S7_TITLES = {"Pass": "Pass: core program is (i)-(iii)", "Pass (flagged: secondary area)": "Pass, flagged: (i)-(iii) is a secondary area",
+             "Flag: unclear": "Flag: evidence too thin to decide", "Flag: outside (i)-(iii)": "Flag: outside (i)-(iii) (does not eliminate)"}
+if S7:
+    ws = wb.create_sheet("Schedule VII Review")
+    S7_COLS = [("Organization (→ website)", 32, "org"), ("Verdict (final)", 22, "status"), ("Changed?", 12, "status"), ("Items", 10, "text"),
+               ("Primary program", 36, "text"), ("Who benefits", 30, "text"), ("Share in (i)-(iii)", 16, "unsure"), ("Why", 50, "unsure"),
+               ("Confidence", 11, "status"), ("Independent check", 40, "unsure"), ("Source 1", 16, "link"), ("Source 2", 16, "link"), ("Source 3", 16, "link"),
+               ("Other Schedule VII items", 30, "text"), ("Screening value", 22, "text"), ("Reviewer verdict", 22, "text"), ("All sources", 60, "text")]
+    s7g = {}
+    for o in sorted(qual, key=lambda o: o["Organization"].lower()):
+        rv = o.get("S7")
+        if not rv:
+            continue
+        ch = rv.get("challenge") or {}
+        prev = SCH.get(rv.get("previous"), rv.get("previous") or "")
+        changed = "Same" if rv["final"] == prev else f"Was: {prev.replace('Pass (flagged: secondary area)', 'Pass (flag)')}"
+        chk = ("Agrees" if ch.get("agree") else "Disagrees") + (f": {crisp(ch.get('note', ''), 120)}" if ch.get("note") else "") if ch else "Not challenged"
+        srcs = [x.get("url", "") for x in rv.get("sources", []) if str(x.get("url", "")).startswith("http")]
+        s7g.setdefault(rv["final"], []).append([
+            (o["Organization"], o.get("Website", "")), rv["final"], changed, ", ".join(rv.get("items") or []) or "—",
+            crisp(rv.get("primary_program", ""), 110), crisp(rv.get("beneficiaries", ""), 90), crisp(rv.get("share_in_i_iii", ""), 40),
+            crisp(rv.get("reasoning", ""), 220), (rv.get("confidence") or "").capitalize(), chk, *(srcs + ["", "", ""])[:3],
+            ", ".join(rv.get("other_items") or []), prev, rv.get("verdict", ""),
+            "\n".join(f"[{x.get('n')}] {x.get('tier', '')} {x.get('date', '')}: {x.get('url', '')} | {x.get('evidence', '')}" for x in rv.get("sources", []))])
+    grouped_table(ws, S7_COLS, [(S7_TITLES.get(g, g), s7g[g]) for g in [*S7_ORDER, *[g for g in s7g if g not in S7_ORDER]] if g in s7g],
+                  start_row=1, collapse_from=14, sec_cols=13,
+                  note="Schedule VII (Companies Act 2013) items (i)-(iii), judged by who benefits and how (program-team calibration). FLAG ONLY: never removes an org. Each verdict was re-checked by an independent skeptic.")
+
 # ---------------- Eliminated at Level 2 (all of them, grouped by reason) ----------------
 ws = wb.create_sheet("Eliminated at L2")
 L2_ORDER = ["L2: Registered before 2016", "L2: Gates grant before 2016 (official record)", "L2: Registration date not verifiable", "L2: Incubator / accelerator"]
@@ -815,6 +861,10 @@ line("Qualified for outreach (passed L1 + L2, independently re-checked)", f'=COU
 for lab, note in [("Strong", "Builds tech, tested at scale, responsible AI evidenced (or no AI)."), ("Good", "Builds tech and tested; AI without responsible-AI evidence, or partly tested."),
                   ("Weak", "Uses tech tools without building tech, or untested."), ("Flagged", "No evidence of building tech found; kept for review.")]:
     line(f"Level 3 = {lab}", f'=COUNTIF({SL}!{SL_L3}:{SL_L3},"{lab}")', note, indent=True)
+if S7:
+    line("Schedule VII review of the qualified orgs (flag only)", "", "Re-checked by an independent skeptic. Never eliminates.", "Schedule VII Review", bold=True)
+    for g in S7_ORDER:
+        line(S7_TITLES[g], f"=COUNTIF('Schedule VII Review'!B:B,\"{g}\")", indent=True)
 line("Not screened (should be 0)", f'=COUNTIF({AO}!{AO_RES}:{AO_RES},"Not screened*")')
 line("Similar funders scoring ≥ 70%", f"=COUNTIF('Similar Funders'!{YES}:{YES},\"Yes\")", "Next-wave candidates.", "Similar Funders")
 
@@ -823,7 +873,7 @@ section("LEVELS APPLIED (in order)")
 for a, b in [("Level 1 · Registered Indian non-profit", "HARD. Trust, Society or Section 8 company, stated by the funder, the org (12A/80G/FCRA) or a registry. Not stated → out."),
              ("Level 2 · Age", "HARD. Indian entity registered on or after 1 Jan 2016. Earlier informal work or foreign parents don't count; a Gates grant before 2016 proves it's older."),
              ("Level 2 · Not an incubator / accelerator", "HARD."),
-             ("Level 2 · Schedule VII (i)-(iii)", "FLAG ONLY, for the team's later review. Never eliminates."),
+             ("Level 2 · Schedule VII (i)-(iii)", "FLAG ONLY. Reviewed in depth for the qualified orgs (see Schedule VII Review sheet). Never eliminates."),
              ("Independent re-check", "A second reviewer tries to refute every pass (older registration, no real Indian entity, actually an incubator)."),
              ("Exclusion", "the^delta's own portfolio (alumni + current cohort) is listed separately, not on the Shortlist."),
              ("Level 3 · Tech-first · Tested · Responsible AI", "RANKS, never removes. Tech-first = builds technology itself (not necessarily AI), judged from what it actually does."),
