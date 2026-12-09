@@ -16,7 +16,7 @@
     {
       "org": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)",
       "action": "Priority outreach (via Agami)",
-      "flags": "PUCAR is not a legal entity; the contracting non-profit is Agami / Vayam Forum for Citizenship (Section 8, 2018). Agami runs innovator programs (incubator-like at entity level). Engineering is largely partner-built (eGov DIGIT). Schedule VII: secondary area (justice access, calibrated as (iii)).",
+      "flags": "PUCAR is not a legal entity; the contracting non-profit is Agami / Vayam Forum for Citizenship (Section 8, 2018). Agami runs innovator programs (incubator-like at entity level). Engineering is largely partner-built (eGov DIGIT). Schedule VII: secondary area (justice access, calibrated as (iii)). Schedule VII review: co-founder's May 2026 column says ~70% of ON Court cheque-dishonour filings are by banks/institutional lenders, so the (iii) link is weak.",
       "check": "Would the application come from Agami? Is Agami's primary model incubation?"
     },
     {
@@ -124,8 +124,8 @@
   ],
   "other_flags": [
     [
-      "Schedule VII flags for team review",
-      "Outside (i)-(iii): ILSS (Dor Education Foundation), Accelerate Indian Philanthropy. Secondary area: PUCAR, CEGIS, EDF India, Grow-Trees, TNC India, ISEG. Calibrated passes: A-PAG (air pollution = preventive health)."
+      "Schedule VII review (done 2026-12-09; flag only)",
+      "All 20 reviewed in depth and re-checked by an independent skeptic, who agreed with every verdict: 12 Pass, 6 secondary area (PUCAR, CEGIS, EDF India, Grow-Trees, TNC India, ISEG), 2 outside (i)-(iii) (ILSS/Dor, Accelerate Indian Philanthropy). Worth a team look: PUCAR (co-founder says ~70% of its cheque-bounce cases are filed by banks/lenders, weakening the inequality link); A-PAG (passes only via the air-pollution = preventive-health calibration); TNC (farmer program PRANA run by a for-profit subsidiary, not the Section 8 entity). See the Schedule VII Review sheet."
     ],
     [
       "Level 1 entity not confirmed in a registry",
@@ -178,8 +178,8 @@
       "25 of 35 candidate funders score at least 70% (Similar Funders sheet; one of them is Meta's Pragati programme itself, marked). Their portfolios have not been scanned yet; good candidates for the next wave."
     ],
     [
-      "Schedule VII review",
-      "For the program team: review the Schedule VII flags above (a flag, not an elimination)."
+      "Schedule VII decisions",
+      "Review done; the program team decides whether the 2 'outside' and 6 'secondary area' flags matter for outreach (flags never eliminate)."
     ]
   ]
 }
