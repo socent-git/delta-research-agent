@@ -1,0 +1,80 @@
+{
+  "name": "A-PAG (Air Pollution Action Group; legal entity reported as FIQL, Foundation for Improving the Quality of Life)",
+  "website": "http://www.a-pag.org",
+  "one_liner": "Delhi-based non-profit that works inside governments, through project management units and municipal pilots, to cut air pollution in Delhi NCR and the Indo-Gangetic plain across dust, industrial, domestic, biomass and vehicle sources.",
+  "sector": "Air quality / environmental health (Schedule VII (i) preventive health care under the program team's 2026-12-07 calibration; headline sector is (iv))",
+  "hq": "Delhi NCR, India",
+  "product": "Government-embedded execution and advisory: PMUs and pilots with state and municipal bodies (a dust and garbage pilot being scaled with governments; Punjab Agriculture Department crop-residue work since 2020), plus public awareness work (early YouTube series 'Pollution Ka Kya Plan Hai?'). No in-house software, app or data platform found.",
+  "tech_first": {
+    "status": "Not evident - no in-house technology found. A-PAG is a policy-implementation and government-PMU organization. Its awareness work uses off-the-shelf channels (YouTube).",
+    "finding": "Checked: a-pag.org (blocked by a bot-verification page, so the site could not be read and was not bypassed), the Brandfetch profile, the Convergence Foundation Notion page (empty when fetched), YourStory 2019 (x2), ILSS 2019, The Ken (31 Jan 2025), Forbes India (19 Nov 2026), the Mulago fellow page (2026), and searches for an A-PAG app, dashboard, data platform or command centre. Every description shows a government-embedded execution model (PMUs, pilots with municipal bodies, five pollution sources). YourStory 2019 says the main tool was a YouTube channel and mentions no technology. No GitHub, CTO or tech team, engineering jobs, app-store listing or product documentation was found. Caveat: the official site could not be read, so an internal data or monitoring tool there cannot be ruled out.",
+    "sources": ["https://brandfetch.com/a-pag.org (T4)", "https://yourstory.com/2019/12/startups-fighting-air-pollution-india (T2)", "https://www.forbesindia.com/life/climate-sustainability/whats-really-driving-delhis-pollution-crisis-article/3000758 (T2)", "https://the-ken.com/newsletters/two-by-two/who-and-how-do-you-incentivise-to-solve-indias-air-pollution-problem/ (T2)", "https://www.mulagofoundation.org/fellows/mohit-beotra (T2)", "https://www.a-pag.org (T3, unreadable: bot check)"]
+  },
+  "tested": {
+    "status": "Partial",
+    "finding": "There is real government engagement but no quantified public reach. YourStory (Dec 2019) says it had begun work with the Punjab and Delhi governments. A search-result summary (ILSS/YourStory, not independently confirmed) says Punjab Agriculture Department crop-residue work has run since 2020 and that a dust and garbage pilot is being scaled with governments. Brandfetch states a goal of a 20-30% pollution cut by 2025 but gives no reported result. In 2025-2026 the CEO speaks publicly as an expert: a Chintan roundtable on 21 May 2025 (report June 2025) and Forbes India on 19 Nov 2026. No numbers on population covered, PM reductions, number of municipal partners or evaluations were found. Mulago, which picks fellows rigorously, chose the founder for a 2026 fellowship, a positive signal on traction.",
+    "sources": ["https://yourstory.com/2019/12/startups-fighting-air-pollution-india (T2)", "https://www.chintan-india.org/wp-content/uploads/2025/06/Pollution-Ka-Solution-FINAL.pdf (T2)", "https://www.forbesindia.com/life/climate-sustainability/whats-really-driving-delhis-pollution-crisis-article/3000758 (T2)", "https://www.mulagofoundation.org/fellows/mohit-beotra (T2)", "https://brandfetch.com/a-pag.org (T4)"]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No AI use found in any source checked.",
+    "sources": ["https://www.forbesindia.com/life/climate-sustainability/whats-really-driving-delhis-pollution-crisis-article/3000758 (T2)", "https://brandfetch.com/a-pag.org (T4)"]
+  },
+  "L3_rating": "Flagged",
+  "L3_reason": "Tech building is not evident. A-PAG is a government-embedded policy-execution organization (PMUs, municipal pilots, awareness), not a tech builder. It works with real governments (Punjab, Delhi) and its founder became a Mulago fellow in 2026, but no reach numbers are public. It stays on the list for human review. The official site was behind a bot check and could not be read, so a human should confirm that A-PAG has no internal data or monitoring tooling.",
+  "founders": [
+    {
+      "name": "Mohit Beotra",
+      "role": "Founder / Co-founder and CEO (also titled Managing Director on the Convergence Foundation page)",
+      "linkedin": "https://www.linkedin.com/in/mohit-beotra-3174504/",
+      "background": "About 20 years in corporate brand and marketing. Former Chief Brand Officer at Bharti Airtel. ILSS (India Leaders for Social Sector) alumnus. Left corporate work in 2019 to found A-PAG (age 51 in Dec 2019 per YourStory). Mulago Foundation fellow (2026). Education not found in public sources.",
+      "full_time": "Yes",
+      "full_time_evidence": "YourStory 2019: he quit his corporate job to start A-PAG. The LinkedIn search title is 'Mohit Beotra - A-PAG'. Forbes India (Nov 2026) calls him CEO of A-PAG. The Mulago fellowship (2026) is for leaders of the organization.",
+      "sources": ["https://yourstory.com/2019/12/startups-fighting-air-pollution-india (T2)", "https://indialeadersforsocialsector.com/ilsschampionsofchange-mohit-beotras-journey-from-building-brands-to-tackling-air-pollution/ (T2)", "https://the-ken.com/newsletters/two-by-two/who-and-how-do-you-incentivise-to-solve-indias-air-pollution-problem/ (T2)", "https://www.forbesindia.com/life/climate-sustainability/whats-really-driving-delhis-pollution-crisis-article/3000758 (T2)", "https://www.mulagofoundation.org/fellows/mohit-beotra (T2)", "https://www.linkedin.com/in/mohit-beotra-3174504/ (T3, search snippet)"]
+    },
+    {
+      "name": "Vijay Chadda",
+      "role": "Reported co-founder (unconfirmed; likely board or patron level)",
+      "linkedin": "",
+      "background": "Former CEO of Bharti Foundation (per a search-result summary).",
+      "full_time": "Unclear",
+      "full_time_evidence": "Named as co-founder only in a search-engine summary whose underlying page could not be identified. No primary source confirms an operating role.",
+      "sources": ["https://www.linkedin.com/in/mohit-beotra-3174504/ (T3, search snippet, unconfirmed)"]
+    },
+    {
+      "name": "Ashish Dhawan",
+      "role": "Reported co-founder / founding backer (unconfirmed)",
+      "linkedin": "",
+      "background": "Founder of ChrysCapital and co-founder of Ashoka University. He founded The Convergence Foundation, which incubated A-PAG.",
+      "full_time": "No",
+      "full_time_evidence": "He leads The Convergence Foundation and other ventures. Any A-PAG role is as a backer, not an operator. The co-founder label comes from an unconfirmed search summary.",
+      "sources": ["https://theconvergencefoundation.notion.site/Air-Pollution-Action-Group-32d3ec3b856347f6b7fd85b2fe64f026 (T3/T4)"]
+    },
+    {
+      "name": "Nipun Matreja, Aashima Arora, Samarth Ayasya",
+      "role": "Founding team members who joined about a month after launch in 2019 (not named co-founders)",
+      "linkedin": "",
+      "background": "Left corporate jobs to join A-PAG in 2019 (YourStory). Current roles not verified.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Full-time in 2019 per YourStory. Current status not checked.",
+      "sources": ["https://yourstory.com/2019/12/startups-fighting-air-pollution-india (T2)"]
+    }
+  ],
+  "contact": "Website contact page at https://www.a-pag.org (unreadable, behind a bot check). X/Twitter: https://x.com/apagindia. LinkedIn: https://www.linkedin.com/company/apag/. No public org email found.",
+  "funding_backers": "Incubated by The Convergence Foundation (Ashish Dhawan). ACT Grants portfolio (per the ACT listing in the harvest). Mulago Foundation fellowship for the founder (2026; Mulago leads Sanat Daga and Rohit Gawande). Early funding from a friend of the founder (YourStory 2019). No amounts found.",
+  "team_size": "11-50 (Brandfetch, T4). 5 people in Dec 2019 (YourStory).",
+  "reach_metrics": "No quantified reach published in the sources found. Works with the Punjab and Delhi governments and with municipal bodies in Delhi NCR.",
+  "recent_activity": "19 Nov 2026: CEO Mohit Beotra quoted as an expert in Forbes India on Delhi's pollution sources. 2026: Mulago Foundation fellowship begun. 21 May 2025: Chintan / High Commission of Canada roundtable.",
+  "red_flags": [
+    "Legal entity (FIQL) not verified in a registry: Zauba and Tofler returned 403 at screening. L1 rests on the ACT listing and the LinkedIn non-profit statement.",
+    "Schedule VII (i) pass depends on the program team's calibration that air pollution counts as preventive health care. The headline sector is (iv).",
+    "Official site a-pag.org is behind a bot-verification wall, so Team, Impact and Annual Report pages could not be read.",
+    "No published impact numbers or evaluation found. The 2025 target of a 20-30% pollution cut (Brandfetch) has no reported outcome.",
+    "Co-founder list is inconsistent across sources: some name Vijay Chadda and Ashish Dhawan, others name only Beotra."
+  ],
+  "insights": [
+    "Mulago, a selective funder, picked Beotra as a fellow in 2026, and its page says the fellowship work is on design, strategy and communications. A-PAG is now refining its scaling model, which is a good moment for a Delta conversation about adding a data or tech layer, such as source-apportionment dashboards or enforcement tracking, to its government PMUs.",
+    "Beotra is a former Airtel Chief Brand Officer and a frequent media voice (Forbes India, Nov 2026), so outreach can lean on communications and public-narrative strengths. The tech-first gap is the main mismatch with Delta's thesis and should be raised directly.",
+    "A-PAG belongs to the Ashish Dhawan / Convergence Foundation network (Convergence incubated it). A warm introduction through Convergence or ACT Grants is probably the fastest route."
+  ]
+}

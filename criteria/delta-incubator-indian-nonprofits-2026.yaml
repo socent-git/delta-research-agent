@@ -1,0 +1,95 @@
+# Criteria as given by the program team on 2026-12-06. Interpretations are marked [INTERPRETATION].
+id: delta-incubator-indian-nonprofits-2026
+title: "The Delta: incubator applicant sourcing from peer funder portfolios"
+purpose: >
+  Find Indian non-profits that are young (operating since 2016 or later), tech-first,
+  and already testing their solution at meaningful scale. Candidates come from
+  the portfolios of ACT Grants, DRK Foundation, the Gates Foundation and the Koita Foundation.
+  Founders of qualifying organizations are profiled as the second part of the research.
+
+order: sequential   # Level 1 -> Level 2 -> Level 3; failing Level 1, L2 age or L2 not-incubator eliminates (Schedule VII = flag)
+exclude: sources/delta-portfolio.json   # the program team's own portfolio/alumni are never outreach targets
+
+levels:
+  - level: 1
+    name: "Registered Indian non-profit"
+    gate: hard
+    unknown_policy: eliminate   # "if not stated as a registered non-profit -> automatically removed"
+    checks:
+      - id: L1.indian_nonprofit
+        question: "Is it a registered non-profit in India?"
+        pass_definition: >
+          An Indian-registered non-profit entity: Trust, Society, or Section 8 (formerly Section 25) company.
+          Stated by the funder's portfolio listing or by the organization itself (registration
+          details such as 12A/80G/FCRA/CSR-1 or NGO Darpan), or shown in a registry
+          (MCA Section 8 licence, NGO Darpan).
+        fail_definition: >
+          A for-profit company (Pvt Ltd/LLP), a government body, a university or public research
+          institute, a foreign organization with no Indian non-profit entity, or no statement of
+          non-profit registration found.
+        notes: "Confirmed by the program team: government bodies, universities and public research institutes are not counted."
+
+  - level: 2
+    name: "Age, not an incubator, Schedule VII (i)-(iii) area"
+    gate: hard   # age and not-incubator eliminate; Schedule VII is a FLAG only (program team, 2026-12-08: "non profit pass and age is a hard pass - schedules u can work around; we can check that later")
+    unknown_policy: eliminate_and_flag
+    checks:
+      - id: L2.age
+        question: "Is the registered Indian non-profit entity under 10 years old (registered in 2016 or later)?"
+        pass_definition: "The Indian non-profit entity (trust, society or Section 8 company) was registered or incorporated on or after 1 Jan 2016."
+        fail_definition: "The Indian non-profit entity was registered before 2016, including under an earlier name (a renamed or re-registered continuation of the same entity keeps its original date)."
+        notes: >
+          Decided by the program team on 2026-12-07, matching the Pragati eligibility wording "registered Indian non-profit ... 1-10 years old":
+          the REGISTRATION date of the Indian entity counts. Earlier informal operations, student projects, volunteer phases, foreign parent entities
+          or pre-registration pilots do not count. If a separate, older Indian non-profit is the legal host (e.g. a program run under a parent trust),
+          the host's registration date counts. A Gates grant committed before 2016 proves the grantee entity was registered before 2016.
+      - id: L2.not_incubator
+        question: "Is it NOT an incubator or accelerator?"
+        pass_definition: "Its own work is delivering a solution or program. Running a fellowship or capacity-building program for its own beneficiaries is fine."
+        fail_definition: "Its primary model is incubating, accelerating or investing in other ventures or organizations (incubators, accelerators, venture-philanthropy platforms, technology business incubators, including government-promoted ones)."
+      - id: L2.schedule_vii
+        eliminates: false   # flag only since 2026-12-08; reviewed later by the program team
+        question: "Does its work fall under activities (i), (ii) or (iii) of Schedule VII of the Companies Act, 2013?"
+        pass_definition: >
+          A core program substantially falls under:
+          (i) eradicating hunger, poverty and malnutrition; promoting health care, including preventive health care and sanitation; making safe drinking water available;
+          (ii) promoting education, including special education and employment-enhancing vocational skills, especially among children, women, the elderly and the differently abled; livelihood enhancement projects;
+          (iii) promoting gender equality and empowering women; setting up homes and hostels for women and orphans; old-age homes, day-care centres and similar facilities for senior citizens; measures to reduce inequalities faced by socially and economically backward groups.
+        fail_definition: "Its work falls only under other Schedule VII items, such as environment, animal welfare, agroforestry or water conservation (iv), heritage and culture (v), armed forces (vi), sports (vii), PM relief funds (viii), research and technology incubators (ix), rural development (x), slum development (xi) or disaster management (xii), or outside Schedule VII entirely, such as philanthropy infrastructure or think-tank work."
+        notes: >
+          The program team wrote "Companies Act 2007"; Schedule VII (CSR activities) belongs to the Companies Act, 2013, so that is applied.
+          If items (i)-(iii) are a significant secondary area rather than the primary one, the organization passes with a flag naming the item.
+          CALIBRATION (program team, 2026-12-07): read (i)-(iii) by who benefits and how, not by headline sector. Current-cohort organizations
+          such as Farmers for Forests and Adalat AI PASS. Justice, civic and public-service tech that reduces inequalities for disadvantaged people counts under (iii);
+          environmental work that raises farmer or community incomes counts under (i)/(ii); environmental health such as air pollution counts as preventive health care (i).
+          Fail only with no plausible direct link to (i)-(iii) beneficiaries; borderline cases pass with a flag.
+
+  - level: 3
+    name: "Tech-first, tested solution, responsible AI"
+    gate: ranking   # confirmed: applied only to organizations passing L1 and L2; RANKS, never removes
+    checks:
+      - id: L3.tech_first
+        question: "Is the organization building in the technology space alongside its social-sector work?"
+        pass_definition: >
+          It builds technology itself: an in-house app, platform, software, data system or digital public good, open-source code,
+          a tech team or CTO, or deployments of its own tech. A product need not be AI. Judged by understanding what the organization
+          does, not by keywords in a portfolio blurb. Levels: Tech-first (core) / Tech-building / Tech-enabled only / Not evident.
+        notes: "Confirmed: if tech building is not evident, the organization is FLAGGED, not removed."
+      - id: L3.tested
+        question: "Is the solution already tested, with meaningful reach (not small or low-impact)?"
+        pass_definition: "Live deployments or pilots with reported reach or outcomes (users, beneficiaries, partner states or institutions), or independent evaluation."
+      - id: L3.responsible_ai
+        question: "Does it show a commitment to building AI responsibly?"
+        pass_definition: "Public evidence such as AI or ethics principles, data privacy and consent practices, bias or safety evaluation, human-in-the-loop design, openness, or responsible-AI initiatives."
+        notes: "Confirmed: organizations without AI are not penalised (N/A)."
+    rating: >
+      Strong = Tech-first (core) or Tech-building + tested + (responsible AI evidenced, or N/A);
+      Good = tech present + tested or partly tested, but AI used without responsible-AI evidence;
+      Weak = tech-enabled only, or tech not yet tested;
+      Flagged = tech building not evident (kept for human review).
+
+second_part:
+  founders: >
+    For every organization passing L1 and L2: list the founders and co-founders (name, role, public LinkedIn URL),
+    their background (education, prior work and ventures), and signals of full-time commitment
+    (the current role is the only role listed, statements in interviews or bios). Mark full-time as Yes / Likely / Unclear / No.

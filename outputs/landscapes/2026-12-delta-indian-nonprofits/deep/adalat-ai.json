@@ -1,0 +1,118 @@
+{
+  "name": "Adalat AI",
+  "legal_name_note": "Operating entity reported as 'Legsys AI Technology Foundation' (tax-appeal page, unverified); portfolio data listed 'LegsysAI Technology Foundation'. CIN/NGO Darpan record not found in this pass.",
+  "website": "https://www.adalat.ai",
+  "one_liner": "Non-profit justice-tech organisation that builds and runs its own AI stack for Indian courts: real-time courtroom speech-to-text, case-flow management, legal document OCR, and a WhatsApp litigant helpline. Free to courts.",
+  "sector": "Justice / access to justice (court digitisation, legal AI)",
+  "hq": "New Delhi, India (team works remotely across India)",
+  "product": "Real-Time Transcription (speech models tuned for Indian accents, regional languages and legal jargon); Live Case Flow Management; Legal Document Intelligence (OCR and document automation); AI-Powered Legal Summarisation; WhatsApp chatbot for litigants (case status, hearing dates, order summaries in English, Hindi, Kannada and Malayalam, built on Claude Sonnet/Haiku 4.5); AI Indic Keyboard; dashboard at dashboard.adalat.ai.",
+  "tech_first": {
+    "status": "Tech-first (core): technology it builds itself is how it delivers its work",
+    "finding": "Adalat AI's only delivery mechanism is software it builds. A co-founder is CTO (Arghya Bhattacharya, an IIIT-H NLP researcher). It trains its own speech and legal models with synthetic data and linguists, and runs them on its own GPU infrastructure in India. It hires for Engineering, Machine Learning and Product, and its interview process includes an open-sourced challenge task. Courts deploy its software formally: the Kerala High Court mandated it for depositions, Andhra Pradesh HC issued a notification, and Sikkim used it to become the first paperless state judiciary. The media call this a 'twin-engine' model: a tech team plus a court-partnerships team. No public GitHub repositories could be confirmed (a 'adalat-ai-tech' account exists but showed nothing public).",
+    "sources": [
+      "https://www.adalat.ai/about-us",
+      "https://www.adalat.ai/security",
+      "https://www.adalat.ai/careers",
+      "https://analyticsindiamag.com/ai-features/yc-backs-indias-legal-tech-nonprofit-adalat-ai-as-it-takes-courtroom-ai-global",
+      "https://ssir.org/articles/entry/legal-tech-nonprofit-court-ai-injustices-india-court-system",
+      "https://aphc.gov.in/docs/notification_1785225296_0.pdf"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The solution is tested at large scale, and governments have adopted it. Reach figures by date: 2,500 courtrooms in 8 states (MIT Solve, 2024). 3,000+ courts (IIIT-H, Sep 2025). 4,000+ courts in 9 states (ThePrint, 27 Oct 2025). 11 states, 6,000+ judges and about 20-25% of courtrooms (AIM, 3 Sep 2026). 13 partner states, 6,500+ judges and 25-30% courtroom coverage (own site, Nov 2026). Institutional adoption: the Kerala HC mandated it for witness depositions in district courts (Nov 2025); Sikkim became the first paperless High Court; Andhra Pradesh announced a statewide rollout. It has expanded to Ghana and run pilots in Nigeria, Kenya and Bangladesh (SSIR, Spring 2025). Caveat: the reported 30-50% cut in case timelines and 2-3x productivity gains are self-reported and preliminary. A randomised controlled trial is underway but has not been published (AIM). Accuracy ('95%') is also self-reported.",
+    "sources": [
+      "https://theprint.in/ground-reports/4000-indian-courts-have-done-away-with-typing-an-ai-revolution-is-on/2770297",
+      "https://analyticsindiamag.com/ai-features/yc-backs-indias-legal-tech-nonprofit-adalat-ai-as-it-takes-courtroom-ai-global",
+      "https://solve.mit.edu/challenges/2024-global-economic-prosperity-challenge/solutions/92285",
+      "https://blogs.iiit.ac.in/?p=28847",
+      "https://ssir.org/articles/entry/legal-tech-nonprofit-court-ai-injustices-india-court-system",
+      "https://www.adalat.ai/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "Uses AI throughout. Public evidence of responsible-AI practice: (1) the Security page says it does not train models on user data, uses synthetic and linguist-made training data, does not send private judicial content to third-party AI APIs, encrypts each document with AES-256-GCM under per-user keys, keeps data in India, and plans to move onto judiciary-run infrastructure; (2) human-in-the-loop by design: it does not decide cases, predict outcomes or recommend sentences, and lawyers and typists review every transcript line; (3) it is running an RCT to test its impact claims; (4) it chose its LLM for faithfulness to source documents and for not giving legal advice. Gaps: no published AI or ethics principles, no bias or accuracy evaluation across languages, no consent or data-retention policy on the Security page, and no ISO 27001 or SOC 2 yet (both 'planned'). Possible tension to check: the Security page says no private judicial content goes to third-party AI APIs, yet the WhatsApp helpline uses the Claude API to summarise court orders. Court orders may be public documents, so this may not conflict, but it should be clarified.",
+    "sources": [
+      "https://www.adalat.ai/security",
+      "https://analyticsindiamag.com/ai-features/yc-backs-indias-legal-tech-nonprofit-adalat-ai-as-it-takes-courtroom-ai-global",
+      "https://claude.com/customers/adalat-ai",
+      "https://ssir.org/articles/entry/legal-tech-nonprofit-court-ai-injustices-india-court-system"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): it builds its own speech and legal AI models and court software, with a CTO co-founder. Tested at very large scale: 13 partner states, 6,500+ judges, and formal mandates or notifications from the Kerala and Andhra Pradesh High Courts. Responsible-AI evidence is Partial but real: no training on user data, in-country encrypted storage, human review of every transcript, and an RCT underway. Impact numbers are self-reported until the RCT is published.",
+  "founders": [
+    {
+      "name": "Utkarsh Saxena",
+      "role": "Co-founder & CEO",
+      "linkedin": "Not found (no LinkedIn profile URL surfaced in search snippets; theorg.com lists one but it could not be extracted)",
+      "background": "Lawyer. BA LLB (University of Delhi). LLM (Harvard Law School, Inlaks scholar). MPA/ID (Harvard Kennedy School, 2020). Completing a DPhil in public policy at Oxford. Clerked for Justice D.K. Jain at the Supreme Court (2012). Worked at the Law Commission and the Office of the Chief Economic Adviser, where he co-authored a chapter of the Economic Survey 2017-18. Also worked at the World Bank and BCG, and practised law. Fellowships and awards: Echoing Green Global Fellow (2024), Mulago Rainer Arnhold Fellow, ElevatePrize winner (2026), TIME100 AI (2026).",
+      "full_time": "Likely",
+      "full_time_evidence": "Every public bio from 2024-2026 names Adalat AI CEO as his current role, and he is leading the organisation through YC Fall 2026 in San Francisco. The open Oxford PhD is a possible competing commitment. No explicit 'full-time' statement was found.",
+      "sources": [
+        "https://www.adalat.ai/about-us",
+        "https://elevateprize.org/winner/2026-utkarsh-saxena/",
+        "https://www.hks.harvard.edu/alumni/stories-of-impact/faster-justice-utkarsh-saxena",
+        "https://www.mulagofoundation.org/fellows/utkarsh-saxena",
+        "https://time.com/collection/time100-ai/2026/utkarsh-saxena/"
+      ]
+    },
+    {
+      "name": "Arghya Bhattacharya",
+      "role": "Co-founder & CTO",
+      "linkedin": "Not found in search snippets",
+      "background": "AI/ML and NLP researcher. Bachelor's and master's in AI-related fields from IIIT Hyderabad, with publications at ACL, EMNLP, CoNLL and EAMT. First founding engineer at Enterpret, and earlier did ML and identity-verification work at Equal. Forbes 30 Under 30 Asia (Social Impact, 2025). Mozilla Foundation expert-hub profile. Speaker at the Stanford Codex / UN AI for Good law track.",
+      "full_time": "Likely",
+      "full_time_evidence": "Profiles at Mozilla, IIIT-H and Stanford Codex list only Adalat AI CTO as his current role. The media describe him leading the tech team and redeveloping the product.",
+      "sources": [
+        "https://www.adalat.ai/about-us",
+        "https://www.mozillafoundation.org/en/meet-mozilla/expert-hub/arghya-bhattacharya/",
+        "https://blogs.iiit.ac.in/?p=28847",
+        "https://law.stanford.edu/2025/10/16/adalat-ai-codex-group-meeting-october-16-2025/"
+      ]
+    }
+  ],
+  "contact": "support@adalat.ai (general); security@adalat.ai (security). Founders reachable via the site; the company LinkedIn is https://www.linkedin.com/company/adalat-in/",
+  "funding_backers": "Funded through CSR partnerships, fellowships and prize money rather than venture capital (AIM, Sep 2026). Named backers and supporters: Y Combinator (Fall 2026 batch), MIT Solve, Echoing Green, Mulago (Rainer Arnhold Fellowship), Fast Forward, The/Nudge Institute, ElevatePrize, the Google for Startups Accelerator India 2026 cohort, and the ACT Grants portfolio. Annual operating budget reported at USD 238k-358k (SSIR, Spring 2025; probably larger now). Incubated at MIT and Oxford and supported by Harvard Innovation Labs. DRK Foundation support appeared in a search result, but the page returned 404 and could not be verified.",
+  "team_size": "About 69 employees per Inc42 (T4, unverified). Its careers page lists 8 functions (Engineering, ML, Product, Ops, Legal, Strategy, HR, Leadership). Hiring is remote within India.",
+  "reach_metrics": "13 partner states, 6,500+ judges, 25-30% of courtrooms nationwide (own site, Nov 2026). Independent figures: 4,000+ courts in 9 states (ThePrint, Oct 2025); 11 states and 6,000+ judges (AIM, Sep 2026). International pilots in Ghana, Nigeria, Kenya and Bangladesh.",
+  "recent_activity": "Selected for Y Combinator Fall 2026 (announced late Aug/early Sep 2026, per AIM, 3 Sep 2026). Website updated 30 Nov 2026 with 13 states. Utkarsh Saxena named to TIME100 AI 2026 and won the 2026 ElevatePrize. Google for Startups Accelerator India 2026 cohort. Linked from its site: the PM's roundtable with AI/deeptech startup CEOs.",
+  "red_flags": [
+    "Legal entity not verified against a registry in this pass: the name appears as 'Legsys AI Technology Foundation' on a tax-appeal (ITAT Mumbai) page that could not be read, and no CIN or NGO Darpan record was found. Confirm Section 8 status and 12A/80G before funding.",
+    "Founding year differs across sources (2023 per ThePrint and CB Insights; 'early 2024' per IIIT-H; SSIR says it launched January 2024). Both are well within the 2016+ window.",
+    "Impact claims (30-50% shorter timelines, 95% accuracy) are self-reported; the RCT has not been published.",
+    "Possible inconsistency between the Security-page claim that no judicial content goes to third-party AI APIs and the Claude-API-based helpline. Probably limited to public orders; worth clarifying.",
+    "Funding and visibility are very high (YC, TIME100, ElevatePrize). An incubator's marginal value may be limited, and the organisation may be stretched by the YC programme in the US through December 2026.",
+    "On the 'About' page, every advisory-board bio repeats the CEO's bio text (a website quality issue, not a substantive one)."
+  ],
+  "insights": [
+    "The organisation is already part of the current cohort, according to the program team. Outreach should be framed as continuity or deepening (e.g. a scale-stage track) rather than a cold application.",
+    "Its biggest open needs look like independent evidence (the RCT), security certification (ISO 27001 and SOC 2 are 'planned'), and moving onto judiciary-run infrastructure. Support on evaluation, compliance and government partnerships would fit better than generic incubation.",
+    "Its non-profit, no-equity model ('No equity, no sushi bar') and YC backing are unusual. It is a reference case for other tech non-profits in the pipeline and could act as a peer mentor or showcase for justice-tech or DPG applicants."
+  ],
+  "level1_level2_carried": "L1 (registered Indian non-profit, per the ACT Grants listing) and L2 (founded 2023, not an incubator, Schedule VII (iii)) passed upstream. The program team names Adalat AI as a current-cohort organisation that passes.",
+  "assessed_on": "2026-12-07",
+  "source_tiers": {
+    "T1": [],
+    "T2": [
+      "https://ssir.org/articles/entry/legal-tech-nonprofit-court-ai-injustices-india-court-system",
+      "https://theprint.in/ground-reports/4000-indian-courts-have-done-away-with-typing-an-ai-revolution-is-on/2770297",
+      "https://analyticsindiamag.com/ai-features/yc-backs-indias-legal-tech-nonprofit-adalat-ai-as-it-takes-courtroom-ai-global",
+      "https://solve.mit.edu/challenges/2024-global-economic-prosperity-challenge/solutions/92285",
+      "https://www.actgrants.in/portfolio",
+      "https://elevateprize.org/winner/2026-utkarsh-saxena/",
+      "https://aphc.gov.in/docs/notification_1785225296_0.pdf"
+    ],
+    "T3": [
+      "https://www.adalat.ai/about-us",
+      "https://www.adalat.ai/security",
+      "https://www.adalat.ai/careers",
+      "https://claude.com/customers/adalat-ai"
+    ],
+    "T4": [
+      "https://inc42.com/company/adalat-ai/people/",
+      "https://www.cbinsights.com/company/adalat-ai/"
+    ]
+  }
+}

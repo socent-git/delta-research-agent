@@ -1,0 +1,72 @@
+{
+  "step": "independent skeptic verify of L1 + L2 passes (batch final-001)",
+  "date": "2026-12-08",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "reviews": [
+    {
+      "name": "ISTEM",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: Inclusive Science Technology Engineering and Mathematics Foundation (CIN U80902DL2019NPL351194), 12A/80G",
+      "L1_source": "https://www.quickcompany.in/company/inclusive-science-technology-engineering-and-mathematics-foundation (T1); https://www.inclusivestem.org/donate (T3)",
+      "L1_note": "Its MCA record lists founder Kartik Sawhney as a director. The registered address matches the site's privacy page. It is not a for-profit, a foreign entity or a government body.",
+      "L2": "Pass",
+      "L2_founded": "2019-06-11 (Section 8 incorporation)",
+      "L2_source": "https://www.quickcompany.in/company/inclusive-science-technology-engineering-and-mathematics-foundation (T1); https://itic.iith.ac.in/StartUp/i-Stem.html (T2, 'Est. October 2019'); https://analyticsindiamag.com/this-visually-impaired-co-founder-duo-is-challenging-disability-with-ai/ (T2, advocacy group 2018)",
+      "L2_note": "Before 2019 there was only an informal student and advocacy group (Project STEMAccess, and an I-Stem advocacy group around 2018). Informal phases do not count, and no older registered host was found. The CIN year 2019 rules out a renamed older company. Not an incubator: it builds its own accessibility tech and runs employment programmes. Its incubation at IIT-H iTIC was as an incubatee, not as an incubator. Schedule VII (ii): skills and employment for the differently abled; (iii): reducing inequalities.",
+      "reason": "Upheld. Registry shows a 2019 Section 8 company that runs its own disability-inclusion tech and employment programmes. Schedule VII (ii) explicitly names the differently abled."
+    },
+    {
+      "name": "MakerGhat",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: JAGRITRESEARCH FOUNDATION (MakerGhat), CIN U73200MH2018NPL318240, RoC Mumbai; 12A MUMBAI/12AA/2019-20/A/10232; 80G MUMBAI/80G/2019-20/A/10107",
+      "L1_source": "https://www.tofler.in/jagritresearch-foundation/company/U73200MH2018NPL318240 (T1, snippet); https://www.InstaFinancials.com/company/jagritresearch-foundation/U73200MH2018NPL318240 (T1, snippet); https://qorpiq.com/company/jagritresearch-foundation/U73200MH2018NPL318240 (T1); https://give.do/discover/19P1/makerghat/ (T2: Section 8, same CIN, 12A/80G)",
+      "L1_note": "The upstream gap is now resolved. Give.do lists MakerGhat as Section 8 with CIN U73200MH2018NPL318240. MCA aggregators name that CIN JAGRITRESEARCH FOUNDATION, registered office in Chandivali, Powai, Mumbai, with MakerGhat founder Aditya Vishwanath as a director. The PAN AAECJ4189L, whose 5th character J matches 'Jagrit', is consistent. The PJMF grant went through a US fiscal sponsor (Mantra4Change US), but that is a funding channel and does not affect the Indian entity.",
+      "L2": "Pass",
+      "L2_founded": "2018-12-13 (Section 8 incorporation, per Tofler and InstaFinancials)",
+      "L2_source": "https://www.tofler.in/jagritresearch-foundation/company/U73200MH2018NPL318240 ; https://www.InstaFinancials.com/company/jagritresearch-foundation/U73200MH2018NPL318240 (T1, search snippets; the pages themselves are behind bot challenges)",
+      "L2_note": "Age: the CIN year 2018 and an incorporation date of 13 Dec 2018 match the org's 'founded 2018 in Powai'. The neighbouring CIN serial U85320MH2018NPL318006 (Crowdera Foundation, Dec 2018) confirms the timing. One aggregator snippet gives conflicting text ('2019, Andhra Pradesh'), but either date is 2016 or later. No older host entity was found. Not an incubator: it runs makerspaces and STEM curriculum for its own youth beneficiaries. The 'incubator' wording is an aspiration only. FLAG for L3: re-check for a youth-venture incubation arm. Schedule VII (ii): education among children in government schools.",
+      "reason": "Upheld, and the upstream age gap is now closed. Registry shows JAGRITRESEARCH FOUNDATION (MakerGhat), a Section 8 company incorporated 13 Dec 2018. It is an education implementer under Schedule VII (ii)."
+    },
+    {
+      "name": "RightWalk Foundation",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: RightWalk Foundation, CIN U74999UP2017NPL093839 (Lucknow), with 12A/80G/FCRA",
+      "L1_source": "https://give.do/discover/18BQ/rightwalk-foundation/ (T2); https://www.thecompanycheck.com/company/b/rightwalk-foundation/lgbl9j1bcw3l2pn79 (T1, snippet)",
+      "L1_note": "A registered Indian Section 8 company. It works as a programme management unit for state governments but is not itself a government body.",
+      "L2": "Pass",
+      "L2_founded": "2017-06-05 (Section 8 incorporation)",
+      "L2_source": "https://www.thecompanycheck.com/company/b/rightwalk-foundation/lgbl9j1bcw3l2pn79 (T1, snippet); https://give.do/discover/19S5/bharat-abhyudaya-foundation/ (T2); https://www.rightwalk.org/about-us (T3); https://yourstory.com/socialstory/2022/08/rightwalk-foundation-education-accessible-children (T2, snippet)",
+      "L2_note": "STRONG FLAG for human review. RightWalk's own timeline claims work from 2014 (RTE 12(1)(c) launch, 2015 Supreme Court win, 2016 policy aid). Search snippets say Samina Bano first ran this work through Bharat Abhyudaya Foundation (BAF), which one profile says is 'now known as RightWalk Foundation'. BAF is a registered Lucknow society (registration no. 1169, 'since 2012' per Give.do). Its Give.do profile still shows its own board (Vinod Kumar Yadav, chair; Mehul Jain, founder member) and its own RTE programmes. RightWalk was not converted or renamed from BAF: its 2017 CIN shows a new company, and BAF still exists as a separate society. RightWalk also holds its own 12A/80G/FCRA and is the current legal host of its programmes. Under the criteria, only the registration date of the current Indian entity counts, plus any separate older legal host. BAF is a predecessor vehicle, not the current host, so L2 age passes. However, if the program team reads RightWalk as a 're-registered continuation' of BAF, the date would be 2012 and it would FAIL. Not an incubator: it implements its own policy programmes. Schedule VII (ii)/(iii): RTE seats for disadvantaged children and youth apprenticeships.",
+      "reason": "Upheld with a flag. RightWalk is a 2017 Section 8 company that hosts its own programmes. Its 2014-16 history ran through a predecessor society, Bharat Abhyudaya Foundation (since 2012), which still exists separately. Program team to confirm that this predecessor link does not count as a continuation."
+    },
+    {
+      "name": "Inqui-Lab Foundation",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: Inquilab Inventions Foundation, CIN U85300TG2017NPL118076 (Telangana)",
+      "L1_source": "https://qorpiq.com/company/inquilab-inventions-foundation/U85300TG2017NPL118076 (T1); https://give.do/discover/19ZP/inqui-lab-inventions-foundation (T2); https://inquilabfoundation.org/ (T3)",
+      "L1_note": "A registered Section 8 company whose legal name matches the site footer. Namesake 'Inqalab Foundation' (Bihar, 2022) was excluded.",
+      "L2": "Pass",
+      "L2_founded": "2017-07-04 (Section 8 incorporation)",
+      "L2_source": "https://qorpiq.com/company/inquilab-inventions-foundation/U85300TG2017NPL118076 (T1); https://give.do/discover/19ZP/inqui-lab-inventions-foundation (T2, 'Since 2017')",
+      "L2_note": "Earliest operations evidence (about 2018) is after incorporation. No older host or predecessor entity was found. Not an incubator: it runs school and college innovation-education programmes. The Y-Hub/TSIC mentoring is adjacent to incubation, but it builds capacity for its own student beneficiaries (flagged). Schedule VII (ii): education among children in government schools.",
+      "reason": "Upheld. A 2017 Section 8 company delivering innovation education in government schools under Schedule VII (ii)."
+    },
+    {
+      "name": "Generation: You Employed (Generation India Foundation)",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: Generation India Foundation, CIN U74999HR2016NPL065999 (Gurugram, Haryana)",
+      "L1_source": "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999 (T1); https://tofler.in/generation-india-foundation/company/U74999HR2016NPL065999 (T1, snippet); https://india.generation.org/about-us/ (T3)",
+      "L1_note": "An Indian not-for-profit company. Its global parent, Generation: You Employed, Inc. (US, founded by McKinsey in 2014), is foreign and does not count. The Indian entity runs the programmes in India.",
+      "L2": "Pass",
+      "L2_founded": "2016-10-04 (Section 8 incorporation)",
+      "L2_source": "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999 ; https://www.InstaFinancials.com/company/GENERATION-INDIA-FOUNDATION/U74999HR2016NPL065999 (T1); https://india.generation.org/ (T3, 'established in 2015')",
+      "L2_note": "FLAG. Its own site says it was 'established in 2015' and that India programmes launched in 2015. That predates the 2016 Indian entity, so the 2015 work was a pre-registration phase, probably run through the foreign parent or partners such as the NSDC joint initiative. No older Indian non-profit host or earlier-named Indian entity was found. The CIN year 2016 rules out a renamed older company. Not an incubator: it runs its own skills-to-jobs bootcamps. Schedule VII (ii): vocational skills and livelihood.",
+      "reason": "Upheld with a flag. Generation India Foundation was incorporated 4 Oct 2016. The 'established 2015' claim refers to India programmes run before registration, under the foreign parent, and no older Indian host was found."
+    }
+  ]
+}

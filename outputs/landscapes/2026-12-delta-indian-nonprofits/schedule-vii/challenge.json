@@ -1,0 +1,327 @@
+[
+  {
+    "org": "Inqui-Lab Foundation",
+    "deep_file": "inqui-lab-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the homepage: every listed programme (Think & Make, UniSolve, YFSI, Jigyasa Club, Project DESI) is student problem-solving education, and nothing on the site points to a non-education primary area. Pass under (ii) stands.",
+    "sources": [
+      {
+        "url": "https://inquilabfoundation.org/",
+        "tier": "T3",
+        "evidence": "Programmes listed are all school/college student programmes; 'Over 5,000 students have already joined' Think & Make; UniSolve runs across states for middle-high school"
+      }
+    ]
+  },
+  {
+    "org": "Open Healthcare Network Foundation",
+    "deep_file": "open-healthcare-network-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the DPG registry entry: CARE is a healthcare DPG used by the governments of Karnataka, Manipur, Assam, Nagaland, Meghalaya, Sikkim, Puducherry and others. That confirms public-health deployment, so the (i) Pass is correct under the systems-strengthening calibration.",
+    "sources": [
+      {
+        "url": "https://www.digitalpublicgoods.net/r/care",
+        "tier": "T2",
+        "evidence": "Feature: healthcare; 'Organisations using it: Government of Karnataka, Manipur, Assam, Nagaland, Meghalaya, Sikkim, Puducherry...' (self-reported to registry)"
+      }
+    ]
+  },
+  {
+    "org": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)",
+    "deep_file": "pucar.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened PUCAR's About and DRISTI pages (dispute-resolution reform for all users, no disadvantaged-group targeting), and found a May 2026 column by PUCAR's co-founder saying 70% of ON Court cheque cases are filed by banks or institutional lenders, which weakens the (iii) link. A plain Pass by analogy to Adalat AI is arguable, but the evidence supports keeping the flag rather than overturning it.",
+    "sources": [
+      {
+        "url": "https://pucar.org/about/",
+        "tier": "T3",
+        "evidence": "'Transforming dispute resolution'; PUCAR is an 'unregistered non-profit public mission' anchored by Agami (Vayam Forum for Citizenship, Section 8); no poor/marginalised targeting stated"
+      },
+      {
+        "url": "https://pucar.org/dristi/",
+        "tier": "T3",
+        "evidence": "SMS alerts tell litigants where their case stands; aligned to eCourts Phase III; beneficiaries framed as litigants, lawyers, judges generally"
+      },
+      {
+        "url": "https://www.barandbench.com/columns/understanding-cheque-dishonour-disputes-four-archetypes-for-tailored-resolution",
+        "tier": "T2",
+        "evidence": "Column by Supriya Sankaran (PUCAR/Agami co-founder), 1 May 2026: '70% of cheque dishonour cases filed through ON Court are by banks or institutional lenders'"
+      }
+    ]
+  },
+  {
+    "org": "Vowels of the People Association (VOPA)",
+    "deep_file": "vowels-of-the-people-association.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened vopa.in/about: VOPA builds 'public digital systems for education and mental health' with state governments for underserved Maharashtra communities. That matches the (ii) primary and (i) secondary reading.",
+    "sources": [
+      {
+        "url": "https://vopa.in/about",
+        "tier": "T3",
+        "evidence": "'Building public digital systems for education and mental health'; started working with underserved communities in Maharashtra; low-bandwidth platforms for government deployment"
+      }
+    ]
+  },
+  {
+    "org": "Ally (Ally For Mental Health Foundation)",
+    "deep_file": "ally.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened helloally.ai: a not-for-profit building open-source counsellor-training simulations and a session-notes copilot, which is mental-health care capacity under (i). The end-beneficiary link is indirect but plausible, which the calibration accepts.",
+    "sources": [
+      {
+        "url": "https://helloally.ai/",
+        "tier": "T3",
+        "evidence": "'Building the mental health infrastructure of tomorrow'; NOT FOR PROFIT; simulation creator for trainers and copilot for counsellors, open-source tools"
+      }
+    ]
+  },
+  {
+    "org": "Udhyam Learning Foundation",
+    "deep_file": "udhyam-learning-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the Tribune article (Feb 2026): Uttarakhand SCERT is rolling out Udhyam's Kaushal Bodh entrepreneurial-mindset programme across 4,000+ government schools. That confirms (ii) school education in government schools.",
+    "sources": [
+      {
+        "url": "https://www.tribuneindia.com/news/schools/uttarakhand-to-make-4000-govt-schools-ready-through-entrepreneurial-learning/",
+        "tier": "T2",
+        "evidence": "SCERT partnered with Udhyam to roll out Kaushal Bodh across 4,000+ government schools, classes VI-VIII (26 Feb 2026)"
+      }
+    ]
+  },
+  {
+    "org": "Centre for Research in Schemes and Policies (CRISP)",
+    "deep_file": "centre-for-research-in-schemes-and-policies-crisp.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the QUEST page: a Gates-funded programme turning anganwadis into early-learning centres (pilot in 132 AP anganwadis, support to 11 states, anganwadi-worker capacity building). This is direct (ii) content with child beneficiaries, so CRISP is not think-tank-only and the Pass holds.",
+    "sources": [
+      {
+        "url": "https://crispindia.net/quest.html",
+        "tier": "T3",
+        "evidence": "QUEST: quality ECCE for children under 6 via anganwadis; pilots in 132 Anganwadis in AP; supporting 11 states with Aadharshila; evaluation partner for Poshan Bhi Padhai Bhi"
+      }
+    ]
+  },
+  {
+    "org": "Health Systems Transformation Platform",
+    "deep_file": "health-systems-transformation-platform.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened hstp.org.in: the thematic areas (urban PHC, health financing, HRH, NCDs, insurance, access to medicines, governance) are all health-system content. It is research and technical assistance, but under the calibration government health-systems work with patient end beneficiaries counts as (i).",
+    "sources": [
+      {
+        "url": "https://www.hstp.org.in/",
+        "tier": "T3",
+        "evidence": "Core thematic areas: Urban Health (PHC model), Health Financing, HRH, NCDs, Health Insurance, Access to Medicines, Health Systems Governance; 'evidence-based research and implementation'"
+      }
+    ]
+  },
+  {
+    "org": "Paani Foundation",
+    "deep_file": "paani-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened paanifoundation.in: the current framing is 'Building thriving farmer livelihoods in Maharashtra' through training and the Farmer Cup, not water conservation. The calibration counts this as (ii) livelihood enhancement.",
+    "sources": [
+      {
+        "url": "https://www.paanifoundation.in/",
+        "tier": "T3",
+        "evidence": "'Building thriving farmer livelihoods in Maharashtra'; 'We work with farmers to improve livelihoods at scale through water-efficient and climate-resilient practices'; train farmers and run the Farmer Cup"
+      }
+    ]
+  },
+  {
+    "org": "A-PAG",
+    "deep_file": "a-pag.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the Mulago fellow page: A-PAG's mission is to 'improve air quality' via city data, plans and trials (Sector: Environment), framed as a major public-health challenge. The calibration explicitly makes air pollution (i) preventive health, so the Pass is correct, though it rests entirely on that calibration.",
+    "sources": [
+      {
+        "url": "https://www.mulagofoundation.org/fellows/mohit-beotra",
+        "tier": "T2",
+        "evidence": "Mission: 'Improve air quality'; Sector: Environment; 'a blueprint to solving one of the hardest and most persistent public health challenges in India'; works with city governments"
+      }
+    ]
+  },
+  {
+    "org": "CEGIS",
+    "deep_file": "cegis.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened cegis.org/about and the Piramal partnership page: the four pillars (outcome measurement, personnel, public finance, state-market interface) are cross-cutting governance, and education, health and nutrition are named as the priority service areas. The Piramal partnership is specifically health and nutrition governance, so a flagged secondary (i)/(ii) is the right call.",
+    "sources": [
+      {
+        "url": "https://www.cegis.org/about",
+        "tier": "T3",
+        "evidence": "Mission 'improve lives by partnering with state governments'; four cross-cutting pillars; basic services 'such as education, health and nutrition' cited as core functions"
+      },
+      {
+        "url": "https://piramalfoundation.org/partnering-with-cegis-strengthening-governance-for-health-and-nutrition",
+        "tier": "T2",
+        "evidence": "Partnership to enhance state capacity in Health and Nutrition via information systems in public health infrastructure"
+      }
+    ]
+  },
+  {
+    "org": "Environmental Defense Fund, Incorporated (EDF India / EDIF)",
+    "deep_file": "environmental-defense-fund-incorporated.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened EDF's India page and The Better India piece: the India work aims to 'demonstrate sustainable livelihoods in agriculture, livestock and fisheries' (N-Balance reports about 50,000 farmers cutting fertiliser costs and earning more), alongside carbon markets, responsible business and climate tech. That mix supports a flagged Pass; a full Pass under the farmer-income calibration is arguable but not clearly better.",
+    "sources": [
+      {
+        "url": "https://www.edf.org/place/india",
+        "tier": "T3",
+        "evidence": "'We work with local organizations in India to demonstrate sustainable livelihoods in agriculture, livestock and fisheries... shareholder value... carbon markets and... climate technology'"
+      },
+      {
+        "url": "https://thebetterindia.com/farming/environmental-defense-fund-indian-farmers-climate-smart-agriculture-n-balance-10946638",
+        "tier": "T2",
+        "evidence": "'How 50000 Farmers Are Using Less Fertiliser & Earning More From Their Fields' (1 Jan 2026); programmes cut fertiliser costs and protect yields"
+      }
+    ]
+  },
+  {
+    "org": "Generation: You Employed (Generation India Foundation)",
+    "deep_file": "generation-you-employed-generation-india-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the About page: it works with 'individuals who encounter obstacles to employment due to education, economic background', running outcome-based skilling and placement. That is textbook (ii).",
+    "sources": [
+      {
+        "url": "https://india.generation.org/about-us/",
+        "tier": "T3",
+        "evidence": "Not-for-profit since 2015; 'We specialise in working with individuals who encounter obstacles to employment due to education, economic background'; outcome-based skilling programmes"
+      }
+    ]
+  },
+  {
+    "org": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+    "deep_file": "grow-trees-ecosystem-foundation-grow-trees-com.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened the foundation and our-work pages: the core is plantation, habitat and carbon offsetting (iv), and several 'Trees for Villagers' projects explicitly target poverty and employment through workdays, NTFPs and beekeeping income. Livelihood (ii) is real but secondary, so the flag is correct.",
+    "sources": [
+      {
+        "url": "https://grow-trees.com/foundation",
+        "tier": "T3",
+        "evidence": "Section 8; plantation 'conducted with the help of the rural communities, generating direct employment'; beehive fences for honey/beeswax income; also animal welfare and wildlife habitat"
+      },
+      {
+        "url": "https://www.grow-trees.com/our-work",
+        "tier": "T3",
+        "evidence": "20M+ trees via 150+ projects for 'carbon offset, wildlife habitat expansion, and supporting rural and tribal communities'; Trees for Villagers Srikakulam 'aims to address poverty and employment scarcity... by generating workdays'"
+      }
+    ]
+  },
+  {
+    "org": "Tata Steel Foundation",
+    "deep_file": "tata-steel-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened the PTI/Outlook Business report (June 2026): CSR spanning healthcare, education, livelihoods and tribal development (about Rs 480 crore in FY26, 6.9M people) is direct (i)-(iii) delivery, not philanthropy infrastructure. The Pass holds; sports (vii) is an extra non-qualifying area the reviewer did not list.",
+    "sources": [
+      {
+        "url": "https://www.outlookbusiness.com/news/tata-steels-community-initiatives-span-six-states-impacting-nearly-7-million-lives-official",
+        "tier": "T2",
+        "evidence": "'Healthcare, education and tribal welfare remain major focus areas, alongside sports development'; Rs 480 crore FY26; 6.9 million people across six states (9 Jun 2026)"
+      }
+    ]
+  },
+  {
+    "org": "The Nature Conservancy (TNC India / TNCC)",
+    "deep_file": "the-nature-conservancy-tnc.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened tncindia.in (mission 'to conserve the lands and waters on which all life depends', conservation-only stories) and the priorities page, where PRANA and 'conservation-aligned livelihood models' (wild edibles in mid-day meals, ecotourism) are one of four priorities. A flagged secondary Pass is right, and the caveat that PRANA may sit outside the TNCC entity stands.",
+    "sources": [
+      {
+        "url": "https://www.tncindia.in/",
+        "tier": "T3",
+        "evidence": "TNCC site: mission to conserve lands and waters; featured items are Meghalaya community conservation, Bandhavgarh elephants, renewables on degraded land"
+      },
+      {
+        "url": "https://www.nature.org/en-us/about-us/where-we-work/india/our-priorities/",
+        "tier": "T3",
+        "evidence": "Four priorities: Landscape Restoration, Strengthen Communities in NER, Regenerative Agriculture (PRANA), Clean Energy; 'conservation-aligned livelihood models such as integrating wild edibles in school mid-day meals'"
+      }
+    ]
+  },
+  {
+    "org": "Transforming Rural India Foundation (TRI)",
+    "deep_file": "transforming-rural-india-foundation.json",
+    "reviewer_verdict": "Pass",
+    "agree": true,
+    "note": "Re-opened trif.in: TRI works in 20,399 villages and frames its target as 'the bottom 100,000 villages [that] live in extreme poverty', with NRLM women's-collective work. That is squarely (i)-(iii) through government.",
+    "sources": [
+      {
+        "url": "https://www.trif.in/",
+        "tier": "T3",
+        "evidence": "2,405 Gram Panchayats, 20,399 villages; 'The people of the bottom 100,000 villages live in extreme poverty'; NRLM rural women's collectives publication"
+      }
+    ]
+  },
+  {
+    "org": "Dor Education Foundation (India Leaders for Social Sector, ILSS)",
+    "deep_file": "dor-education-foundation.json",
+    "reviewer_verdict": "Flag: outside (i)-(iii)",
+    "agree": true,
+    "note": "Tried to refute the flag: the ILSS site is behind a bot check, but give.do lists all seven programmes as capacity building for social-sector professionals (goal: 5,000+ leaders and 1,000+ organisations). A web search found no direct programme for disadvantaged people, so 'Flag: outside (i)-(iii)' stands.",
+    "sources": [
+      {
+        "url": "https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/",
+        "tier": "T2",
+        "evidence": "Programmes described as 'capacity building in the social sector'; impact aim '5000+ mid to senior leaders and 1000+ Social Purpose Organizations by 2030'; mission 'ecosystem enabler for the social sector'; CIN U80904HR2018NPL075363"
+      },
+      {
+        "url": "https://indialeadersforsocialsector.com/",
+        "tier": "T3",
+        "evidence": "Site returned a bot-verification page ('Please wait while your request is being verified'); could not be read"
+      }
+    ]
+  },
+  {
+    "org": "Foundation for Accelerating Philanthropy (Accelerate Indian Philanthropy)",
+    "deep_file": "foundation-for-accelerating-philanthropy.json",
+    "reviewer_verdict": "Flag: outside (i)-(iii)",
+    "agree": true,
+    "note": "Re-opened the homepage ('a peer network set up by philanthropists, for philanthropists') and the CSR Universe interview, which says AIP is sector-agnostic and does not take funds for disbursal. This is pure philanthropy infrastructure for UHNIs, so the outside flag is correct.",
+    "sources": [
+      {
+        "url": "https://www.indianphilanthropy.org/",
+        "tier": "T3",
+        "evidence": "'a peer network set up by philanthropists, for philanthropists to support their giving efforts'; mission 'To build a vibrant network by and for philanthropists'; 5 Core Founders, 65 Founders + Members"
+      },
+      {
+        "url": "https://thecsruniverse.com/articles/strengthening-philanthropic-potential-accelerate-indian-philanthropy-s-approach-to-strategic-giving",
+        "tier": "T2",
+        "evidence": "'AIP does not attract funds onto our platform for disbursal, we are sector agnostic and provide pro bono support' to UHNIs"
+      }
+    ]
+  },
+  {
+    "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+    "deep_file": "iseg-foundation.json",
+    "reviewer_verdict": "Pass (flagged: secondary area)",
+    "agree": true,
+    "note": "Re-opened the Gates grant record (USD 4.9M, July 2025, 'sustainable and inclusive livelihoods targeted towards marginalized communities') and the Convergence Foundation newsletter (NITI Aayog/state employment and skilling strategies; Bengaluru master-plan SoI). The work is advisory, with an indirect but plausible (ii) link, so a flagged Pass is correct.",
+    "sources": [
+      {
+        "url": "https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026",
+        "tier": "T2",
+        "evidence": "Purpose: 'To create sustainable and inclusive livelihoods targeted towards marginalized communities across sectors including agriculture, health, manufacturing, and services'; $4,908,432; 50 months; July 2025"
+      },
+      {
+        "url": "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals",
+        "tier": "T2",
+        "evidence": "ISEG 'is supporting NITI Aayog and respective states in developing inclusive economic growth and employment, livelihood creation, and skilling strategies'; Karnataka SoI for Bengaluru economic master plan"
+      }
+    ]
+  }
+]

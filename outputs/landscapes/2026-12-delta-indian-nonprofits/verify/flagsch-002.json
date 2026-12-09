@@ -1,0 +1,46 @@
+{
+  "batch": "flagsch-002",
+  "verified_on": "2026-12-08",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "reviews": [
+    {
+      "name": "Foundation for Accelerating Philanthropy",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company (CIN U85300DL2021NPL384351), 80G and 12A registered",
+      "L1_source": "T1 https://instafinancials.com/company/foundation-for-accelerating-philanthropy/U85300DL2021NPL384351 ; T3 https://www.indianphilanthropy.org/ (states 'registered as Foundation for Accelerating Philanthropy, a section 8 company ... valid registration under section 80G and 12A', CIN in footer)",
+      "L1_note": "Indian Section 8 company confirmed by a registry aggregator and the org's own legal statement. Same entity as AIP: legalName in the site's schema plus a matching CIN. Rohini Nilekani Philanthropies also lists it as the grantee 'Foundation for Accelerating Philanthropy (AIP)'.",
+      "L2": "Pass",
+      "L2_founded": "Incorporated 2021-07-28 (CIN year 2021); AIP says it was founded in 2021",
+      "L2_source": "T1 https://instafinancials.com/company/foundation-for-accelerating-philanthropy/U85300DL2021NPL384351 ; T2 https://rohininilekaniphilanthropies.org/grantees/foundation-for-accelerating-philanthropy-aip/",
+      "L2_note": "Age: passes. No earlier entity or host found. Incubator: passes. It is a donor peer network that does donor education and giving collaboratives, and it does not incubate, accelerate or invest in ventures. Flag: intermediary model. Schedule VII FLAG (not eliminating): this is philanthropy infrastructure, which the criteria file names as an example of falling outside Schedule VII. Its link to (ii) education (FLN) runs only through the donor giving it channels. On the calibration this is a likely Schedule VII fail, for the program team to review.",
+      "reason": "Upheld. Section 8 company incorporated in 2021 (registry plus own legal statement), and not an incubator. Schedule VII flag stays: philanthropy infrastructure, no direct link to (i)-(iii)."
+    },
+    {
+      "name": "Environmental Defense Fund, Incorporated",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Indian entity: Environmental Defense India Foundation (EDIF), Section 8 company, CIN U85300DL2022NPL392850. The listed name, EDF Inc., is a US 501(c)(3).",
+      "L1_source": "T1 https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850 ; T1 https://www.instafinancials.com/company/environmental-defense-india-foundation/U85300DL2022NPL392850 ; T2 https://rohininilekaniphilanthropies.org/grantees/environmental-defense-india-foundation/ ; T3 https://www.edf.org/place/india",
+      "L1_note": "Passes only through the Indian affiliate EDIF. The portfolio entry, EDF Inc., is a foreign organization. EDF's India page says EDIF is a separate, independent Section 8 non-profit, but one registry tags it as a subsidiary of a foreign company. Outreach should go to EDIF, not the US parent. The funder grant listed under the US parent may not be EDIF's.",
+      "L2": "Pass",
+      "L2_founded": "EDIF incorporated 2022-01-25 (RoC Delhi)",
+      "L2_source": "T1 https://www.tofler.in/environmental-defense-india-foundation/company/U85300DL2022NPL392850",
+      "L2_note": "Age: passes. No older Indian trust, society or Section 8 hosting EDF's India work was found. The US parent's age does not count under the criteria. Incubator: passes. It provides science, policy and partner support and does not invest in ventures. Schedule VII FLAG (not eliminating): the headline is climate and environment (iv). Under the calibration, its sustainable-livelihoods work for farmers, livestock keepers and fishers counts as a secondary (i)/(ii) area: borderline pass with a flag. Other flags: affiliate of a large international NGO, so a weak fit for a young-startup incubator.",
+      "reason": "Upheld on the basis of the Indian entity EDIF (Section 8 company, incorporated January 2022), and not an incubator. Flags: the listed entity is the US parent; a registry shows EDIF as a foreign-company subsidiary; Schedule VII (i)/(ii) is a secondary area."
+    },
+    {
+      "name": "Dor Education Foundation",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company (private not-for-profit company, CIN U80904HR2018NPL075363), 80G registered (AAGCD8150MF20211)",
+      "L1_source": "T1 https://www.instafinancials.com/company/dor-education-foundation/U80904HR2018NPL075363 ; T4 https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/ (lists ILSS as Section 8 with registration number U80904HR2018NPL075363, linking ILSS to Dor)",
+      "L1_note": "Registered Indian non-profit company (NPL CIN). Two sources link ILSS to Dor: Give.do shows ILSS's registration number as Dor's CIN, and the PAN AAGCD... matches. The ILSS website does not show the legal name.",
+      "L2": "Pass",
+      "L2_founded": "Incorporated 2018-08-23; ILSS began in September 2017, incubated by Central Square Foundation",
+      "L2_source": "T1 https://www.instafinancials.com/company/dor-education-foundation/U80904HR2018NPL075363 ; T2 https://indiacsr.in/ilss-gets-funding-from-a-t-e-chandra-foundation/",
+      "L2_note": "Age: passes on the 2018 registration of Dor. Flag: ILSS spent 2017-18 incubated under Central Square Foundation (an older non-profit). The criteria treat that as a pre-registration phase, which does not count, because ILSS is now legally run by its own entity, Dor. If the program team reads CSF as the legal host, that would change. Incubator: passes. It runs leadership, board and people-practice training for social-sector professionals, not venture incubation or investment. Flag: capacity building for other NGOs is adjacent to an intermediary model. Schedule VII FLAG (not eliminating): talent infrastructure for NGOs. Its beneficiaries are mid and senior professionals, not disadvantaged groups, and its links to (ii)/(iii) are indirect (the women's leadership program is a weak (iii) link). On the calibration this is a likely Schedule VII fail, for the program team to review.",
+      "reason": "Upheld. Section 8 company incorporated in August 2018 and not an incubator. Flags: ILSS was incubated by Central Square Foundation in 2017 before Dor was registered; Schedule VII links are indirect only (sector-capacity infrastructure)."
+    }
+  ]
+}

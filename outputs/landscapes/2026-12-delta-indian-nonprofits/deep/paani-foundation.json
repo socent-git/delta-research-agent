@@ -1,0 +1,109 @@
+{
+  "name": "Paani Foundation",
+  "website": "https://www.paanifoundation.in/",
+  "one_liner": "Non-profit (Section 8-type NPL company, inc. 28 Jan 2016) founded by Aamir Khan and Kiran Rao; ran the Satyamev Jayate Water Cup (2016-19) and now runs the Satyamev Jayate Farmer Cup, a competition plus training for farmer collectives, scaling to all 351 talukas of Maharashtra in 2026 with the state government.",
+  "sector": "Agriculture livelihoods / water (Schedule VII (i)-(ii): livelihood enhancement, safe water; women's collectives)",
+  "hq": "Registered office New Delhi (RoC Delhi, CIN U73100DL2016NPL290319); operations in Maharashtra (Pune/Mumbai)",
+  "product": "Satyamev Jayate Farmer Cup (competition among farmer groups/'gats' with training, Digital Sheti Shalas linking farmers to agricultural scientists, crop SOPs); Farmer Cup 2024 App (farm record keeping, geotagged proof upload, verification of top groups); Smart Sheti web/mobile app (app.smartsheti.com), launched by CM Fadnavis on 29 Jun 2026, built with Koita Foundation: crop-calendar SOP push reminders, voice option, training videos, farm-economics records, field-team tracking. Large library of Marathi explainer films.",
+  "tech_first": {
+    "status": "Tech-building (partner-built; not core) - Paani commissions and owns custom apps (Farmer Cup 2024 App; Smart Sheti, built 'in partnership with the Koita Foundation' to scale to 351 talukas without proportional field staff), but the core delivery is a people's movement / competition / residential training. No CTO, no engineering team, no GitHub or engineering job postings found; tech staff on the team page are 'Manager - Data Analysis & App' and 'Manager - Data Analysis & IT Operations'. A LinkedIn post (unverified, from search snippet) credits Koita Foundation and Microware Computing & Consulting with building Smart Sheti.",
+    "finding": "AR 2025-26 calls technology the second of three pillars of the scale-up ('Second: Build the technology. The Smart Sheti app and SOP video calls...') and describes Smart Sheti as 'Building the Digital Backbone'. AR 2024-25 says Paani 'developed' the Farmer Cup 2024 App and, with Koita Foundation, was 'building a new voice-led app... trained on our extensive and expert-backed knowledge database'. Free Press Journal (29 Jun 2026) reports app developed by Paani and Koita (spelled Koyta) Foundation, accessible at app.smartsheti.com (live; title 'SmartSheti | स्मार्टशेती', checked 2026-12-08). Tech is a growing enabler, built with a tech-partner funder and a vendor rather than an in-house engineering team.",
+    "sources": [
+      "https://paanifoundation.in/wp-content/uploads/2026/11/Paani-2026-spread.pdf (T3, AR 2025-26 pp.4, 18-21)",
+      "https://paanifoundation.in/wp-content/uploads/2025/08/PF_Annual-Report-2024-25.pdf (T3, AR 2024-25 pp.19, 30)",
+      "https://www.freepressjournal.in/tech/maharashtra-cm-devendra-fadnavis-launches-smart-farming-app-to-help-farmers-across-india-how-does-it-work (T2, 29 Jun 2026)",
+      "https://app.smartsheti.com (T3, live web app)",
+      "https://paanifoundation.in/about/team-board/ (T3, team page)",
+      "https://in.linkedin.com/in/lipimehta (T3, search snippet re Smart Sheti builders/users; unverified)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Programme reach is large and government-adopted; app-specific reach is less verified. Water Cup 2016-19: 3 talukas/116 villages (2016) to 76 talukas/4,400+ villages (2019), 6,000+ villages overall, 550+ billion litres storage capacity claimed. Farmer Cup: participating collectives 1,500 (2022), 3,027 (2023), 4,360 (2024), 5,400+ groups (2025); 3 lakh+ farmers across 46 blocks 2022-25 (site). 2026: pan-Maharashtra, 351 talukas, 34 districts, 2.4 lakh farmer families participating (AR 2025-26), with a CM-constituted High-Level Committee and partnership with Dept. of Agriculture, MSRLM-UMED and NDKSP; 30,359 UMED Sakhis and ~40,000 officials trained. Independent evaluation: KPMG Impact and Baseline Study (April 2025, OECD-DAC + KAP, ~400 farmers, 8 districts, stratified random sample; only 87 impact respondents, no control group, based on beneficiary reporting) reports Rs 15,117 per-acre cost reduction, 70%+ yield rise and 163% per-acre profit rise. Smart Sheti usage: a LinkedIn post claims 18,000 farmer groups / 2.5 lakh farmers using the app (unverified, single T3 snippet). Farmer Cup 2026 running across Maharashtra per Free Press Journal (27 Aug 2026).",
+    "sources": [
+      "https://paanifoundation.in/satyamev-jayate-farmer-cup/ (T3)",
+      "https://paanifoundation.in/about/our-supporters-and-partners/ (T3)",
+      "https://paanifoundation.in/wp-content/uploads/2026/11/Paani-2026-spread.pdf (T3)",
+      "https://paanifoundation.in/wp-content/uploads/2025/04/Final-Report_Paani-Foundation_April-2025-1.pdf (KPMG study, commissioned by Paani; T2/T3)",
+      "https://en.wikipedia.org/wiki/Paani_Foundation (T4 aggregator, Water Cup yearly figures)",
+      "https://thebetterindia.com/farming/maharashtra-farmer-cup-collective-farming-scale-up-initiative-10816004 (T2)",
+      "https://www.freepressjournal.in/mumbai/mumbai-aamir-khans-paani-foundation-to-expand-farmer-cup-across-maharashtra-with-state-govt-support (T2)",
+      "https://www.freepressjournal.in/pune/chhatrapati-sambhajinagar-paani-foundation-conducts-farmer-cup-2026-training-camp-in-shendurvada (T2, Aug 2026)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "No evidence (AI use unconfirmed)",
+    "finding": "AR 2024-25 describes the Koita-built voice-led app as 'trained on our extensive and expert-backed knowledge database', which suggests AI/LLM components, and Aamir Khan joined an #AI4Agri podcast at the Maharashtra MAHA-AI launch (AR 2025-26). But the launched Smart Sheti is described (AR 2025-26, FPJ) as rule-based push reminders tied to sowing dates plus voice playback; FPJ does not mention AI. No AI principles, privacy/consent policy for the app, or bias/safety evaluation found (smartsheti.com and a privacy-policy path returned no content). If the app does use AI, there is no public responsible-AI evidence; if not, this is N/A.",
+    "sources": [
+      "https://paanifoundation.in/wp-content/uploads/2025/08/PF_Annual-Report-2024-25.pdf (T3, p.30)",
+      "https://paanifoundation.in/wp-content/uploads/2026/11/Paani-2026-spread.pdf (T3, pp.20-21, 38)",
+      "https://www.freepressjournal.in/tech/maharashtra-cm-devendra-fadnavis-launches-smart-farming-app-to-help-farmers-across-india-how-does-it-work (T2)"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "Custom tech (Farmer Cup 2024 App, Smart Sheti) is now a named scale-up pillar and is deployed statewide with government backing, and programme reach is very large and evaluated (KPMG 2025), so tested = Pass. It is not Strong because the tech is partner/vendor-built (Koita Foundation, reportedly Microware) with no in-house engineering team, the core model is a competition/people's movement rather than technology, and possible AI use (a voice app 'trained on' its knowledge base) has no public responsible-AI evidence. Note: this is a large, celebrity-backed, government-partnered organization (~200 staff), which is unusual for an incubator applicant.",
+  "founders": [
+    {
+      "name": "Aamir Khan",
+      "role": "Founder (director-level; on High-Level Committee for pan-Maharashtra Farmer Cup)",
+      "linkedin": "Not found (no personal LinkedIn profile located)",
+      "background": "Hindi film actor/producer (Aamir Khan Productions); host of the TV series Satyamev Jayate (2012-14), from whose core team Paani Foundation was formed in 2016.",
+      "full_time": "No",
+      "full_time_evidence": "Active film career with Aamir Khan Productions (also a listed primary funder); public face and advocate (e.g. #AI4Agri podcast, AR 2025-26) rather than operating executive. Day-to-day run by CEO Satyajit Bhatkal.",
+      "sources": ["https://paanifoundation.in/about/team-board/", "https://en.wikipedia.org/wiki/Paani_Foundation", "https://paanifoundation.in/wp-content/uploads/2026/11/Paani-2026-spread.pdf"]
+    },
+    {
+      "name": "Kiran Rao (Belle Shrinivas Rao per MCA director records, as reported by registry aggregators)",
+      "role": "Founder",
+      "linkedin": "Not found",
+      "background": "Film producer and director (Dhobi Ghat, Laapataa Ladies); co-founder of Paani Foundation with Aamir Khan.",
+      "full_time": "No",
+      "full_time_evidence": "Active filmmaking career; speaks for the foundation publicly (India Today Conclave, AR 2025-26) but is not an operating executive.",
+      "sources": ["https://paanifoundation.in/about/team-board/", "https://www.tofler.in/paani-foundation/company/U73100DL2016NPL290319", "https://paanifoundation.in/wp-content/uploads/2026/11/Paani-2026-spread.pdf"]
+    },
+    {
+      "name": "Satyajit Bhatkal",
+      "role": "Chief Executive Officer (listed as a founder on Wikipedia; the organization names only Khan and Rao as founders)",
+      "linkedin": "Not found",
+      "background": "Television and film director: director of Satyamev Jayate (2012-14); production executive on Lagaan (2001); wrote/directed Madness in the Desert (2004) and Zokkomon (2011). Has led Paani Foundation since 2016 (Talks at Google, 2021).",
+      "full_time": "Likely",
+      "full_time_evidence": "CEO on the team page and signs the AR 2025-26 letter; sits on the government High-Level Committee as CEO; no other current role found in public sources.",
+      "sources": ["https://paanifoundation.in/about/team-board/", "https://en.wikipedia.org/wiki/Satyajit_Bhatkal", "https://talksatgoogle.libsyn.com/ep181-satyajit-bhatkal-a-peoples-movement-for-water-is-born"]
+    },
+    {
+      "name": "Reena Datta (Reena Dutta)",
+      "role": "Chief Operating Officer (listed as a founder on Wikipedia only)",
+      "linkedin": "Not found",
+      "background": "Part of the Satyamev Jayate core team (per Wikipedia); no further public background verified.",
+      "full_time": "Likely",
+      "full_time_evidence": "Listed as COO on the current team page; no other role found. Founder status is from Wikipedia only (T4).",
+      "sources": ["https://paanifoundation.in/about/team-board/", "https://en.wikipedia.org/wiki/Paani_Foundation"]
+    }
+  ],
+  "contact": "paanifoundation@paanifoundation.in (https://paanifoundation.in/contact/); Lipi Mehta, Chief Comms & Partnerships Officer (https://in.linkedin.com/in/lipimehta)",
+  "funding_backers": "Primary funders (AR 2024-25): Bajaj Beyond, ATE Chandra Foundation, Rainmatter Foundation, Aamir Khan Productions. Tech partner/funder: Koita Foundation (Smart Sheti). Government partners: Maharashtra Dept. of Agriculture, MSRLM-UMED, NDKSP. Legacy Water Cup supporters include Tata Trusts and Reliance Foundation. Board includes Anand Desai (DSK Legal) and Gayatri Yadav (Reliance). Has a CSR policy under Sec. 135.",
+  "team_size": "~200 (AR 2025-26 letter: 'a team with numbers less than 200'); team page lists ~170 named staff, mostly field officers and regional coordinators.",
+  "reach_metrics": "2026: 351 talukas, 34 districts, 2.4 lakh farmer families participating; 2022-25: 3 lakh+ farmers in 46 blocks; Farmer Cup groups 1,500 (2022) to 5,400+ (2025); Water Cup 2016-19: 6,000+ villages, 76 talukas, 550+ bn litres storage claimed.",
+  "recent_activity": "Smart Sheti app launched by CM Devendra Fadnavis, 29 Jun 2026 (Free Press Journal); Farmer Cup 2026 training camps and competition under way, Aug 2026 (Free Press Journal); Annual Report 2025-26 published Nov 2026 (site).",
+  "red_flags": [
+    "Scale and profile far exceed a typical incubator applicant: celebrity founders, ~200 staff, a state-government High-Level Committee and statewide rollout; incubator fit and need are questionable.",
+    "Founders Aamir Khan and Kiran Rao are not full-time operators.",
+    "Registered as an NPL company in Delhi with NIC code 73100 (research); Section 8 licence implied by 'NPL' but not seen on a T1 page directly (Tofler/thecompanycheck blocked fetches; search snippets only).",
+    "Impact figures are largely self-reported; the KPMG study was commissioned by Paani, uses beneficiary self-reporting with 87 impact respondents and no control group.",
+    "Tech is partner/vendor-built (Koita Foundation; reportedly Microware Computing & Consulting) with no in-house engineering team.",
+    "Primary historical framing is water conservation (Schedule VII (iv)); it passes L2 through farmer livelihoods and women's collectives (i)/(ii)."
+  ],
+  "insights": [
+    "Koita Foundation (one of the source portfolios) built Smart Sheti with Paani, so Paani is a Koita portfolio NGO. The tech story is Koita's 'digital transformation of NGOs' model rather than an in-house product team. Ask who owns the code and roadmap.",
+    "The 2026 jump from 46 to 351 talukas with fewer than 200 staff depends on the app ('scale without a proportional increase in field staff'). App adoption, data and quality at statewide scale is the bottleneck, which is where a tech-focused incubator could add value.",
+    "The 2024-25 report planned a voice-led app 'trained on' its expert knowledge base, and Aamir Khan appeared at Maharashtra's MAHA-AI launch, so an AI layer looks likely next. A responsible-AI framework for farmer advisory is an open gap to raise in outreach.",
+    "The best operational contacts are CEO Satyajit Bhatkal and Chief Comms & Partnerships Officer Lipi Mehta, not the celebrity founders."
+  ],
+  "level_checks_note": "L1/L2 passed upstream. Registry cross-check: CIN U73100DL2016NPL290319, incorporated 28 Jan 2016 (on or after 1 Jan 2016), status Active, per Tofler/InstaFinancials/thecompanycheck search snippets (T1 aggregators; direct fetch returned 403). A Pune give.do listing refers to the same Satyamev Jayate-linked organization.",
+  "sources_registry": [
+    "https://www.tofler.in/paani-foundation/company/U73100DL2016NPL290319",
+    "https://www.thecompanycheck.com/company/paani-foundation/U73100DL2016NPL290319",
+    "https://www.InstaFinancials.com/company/paani-foundation/U73100DL2016NPL290319"
+  ],
+  "assessed_on": "2026-12-08"
+}

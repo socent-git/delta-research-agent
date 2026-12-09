@@ -1,0 +1,15 @@
+{"results": [
+ {"name": "Madhi Foundation",
+  "not_incubator": "Pass",
+  "incubator_note": "Madhi delivers its own foundational-learning program. It works with government school systems (teacher training, teacher handbooks and workbooks, assessments, support visits for officers) and engages parent communities. Its homepage does not describe incubating, accelerating or investing in other ventures (T3, fetched 2026-12-07).",
+  "schedule_vii": "Pass",
+  "schedule_items": "(ii) promoting education (foundational literacy, numeracy and socio-emotional learning for children in government schools)",
+  "schedule_note": "Its core program improves foundational learning outcomes for children in government schools. It works on the supply side through government school system reform and on the demand side through parent communities. The homepage reports a reach of 20 lakh students, 1 lakh teachers, 37,000 schools and 45,000 officers (T3, self-reported). The end beneficiaries are mainly children in government schools, and the work directly promotes education, which is item (ii).",
+  "outcome": "Advance",
+  "reason": "Not an incubator: it runs its own foundational-learning program with government school systems and parents. Its core work is education for children in government schools, which is Schedule VII item (ii). L2.age passed earlier: trust registered in 2016 (registration no. 44/2016), even though work began in 2015.",
+  "other_checks": "L2.age: Pass on prior evidence (trust registered 2016; informal start in 2015 does not count). The program evidence here is T3 (own homepage). This turn's web-search budget was used up, so no new T2 confirmation was gathered. The first-screen evidence (The Better India, Give.do) is recorded in reage-candidates.json. The /about URL returned 404.",
+  "sources": [
+   "https://www.madhifoundation.org/ (T3)",
+   "outputs/landscapes/2026-12-delta-indian-nonprofits/reage-candidates.json (prior first-screen evidence: The Better India T2, Give.do T4)"
+  ]}
+]}

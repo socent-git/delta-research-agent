@@ -1,0 +1,112 @@
+{
+  "name": "RightWalk Foundation",
+  "legal_name_note": "Rightwalk Foundation, Section 8 company. CIN U74999UP2017NPL093839 ('NPL' = not-for-profit licence), incorporated 05 Jun 2017 in Lucknow, UP. PAN AAICR3381C, NGO Darpan UP/2018/0190689, CSR-1 CSR00005366, 12A, 80G and FCRA 136550511 (Give.do registration block, T2/T4). The date is supported by thecompanycheck (blocked to direct fetch; search snippet) and by Mulago ('established ... in 2017'). PREDECESSOR NOTE: the founder's RTE work from 2012 to 2016 (the 2014 launch with 54 admissions, the 2015 Supreme Court win, about 4,400 admissions in 2015) ran under Bharat Abhyudaya Foundation (BAF). BAF is a separate Lucknow society (reg. no. 1169, Darpan UP/2018/0207071, active 'since 2012') that is still listed with its own board (Chairperson Vinod Kumar Yadav). RightWalk's own 'Our Journey' timeline claims the 2014-2016 milestones as its own. See red flags.",
+  "website": "https://www.rightwalk.org/",
+  "one_liner": "Delhi/Lucknow policy-implementation non-profit that runs government PMUs for RTE 12(1)(c) free private-school seats and for the national/state apprenticeship schemes. It builds its own GovTech: the UP RTE portal with NIC and CitizenAI/Chatur AI, a WhatsApp agentic AI for apprenticeship access that Maharashtra adopted as MahaChatur AI in April 2026.",
+  "sector": "Education access (RTE 12(1)(c)), youth skilling and apprenticeships, public benefit delivery (GovTech / AI for public services); health (RBSK) planned",
+  "hq": "New Delhi head office since 2024 (C-767, New Friends Colony); registered in Lucknow, UP; state PMUs in Gujarat, Maharashtra, Kerala and UP; EPInc in West Bengal",
+  "product": "(1) Integrated RTE 12(1)(c) Online Admission System for Uttar Pradesh, co-developed with NIC (2017; upgraded 2019 and 2021), with admissions, lottery, school mapping, reimbursement and grievance modules. It won a CSI/CIG e-Governance award in 2022. (2) Enhancements to the national NAPS apprenticeship portal and the state MAPS and CMAPS portals. (3) Chatur AI / CitizenAI: an in-house WhatsApp-first multilingual agentic AI for NAPS registration, opportunity matching and grievances. Its Go backend ('chatwhat'), its own agent loop ('Agentor'), a FastMCP tool plane, pgvector opportunity search, self-hosted Chatwoot human handoff, its own eval/safety system ('Assertyr') and OpenTelemetry/SigNoz run on AWS. Maharashtra adopted it as MahaChatur AI (launched 27-28 Apr 2026). CitizenAI is positioned as a Digital Public Good framework. (4) EPInc, an 'AI-enabled' peer-learning classroom app for grades 3-6 designed by Prof. Anuj Kumar (Univ. of Florida), in use in 15 West Bengal schools. (5) 'Propel', a proprietary student-lifecycle system named in a job post. (6) Programs: RTE Scholars Fund, FABLE blended learning (250 students), and apprenticeship melas.",
+  "tech_first": {
+    "status": "Tech-building: substantial in-house technology (the UP RTE admission system and the Chatur AI/CitizenAI agentic stack, now adopted by the Maharashtra government) built alongside a policy-PMU core model",
+    "finding": "RightWalk's core model is policy advocacy plus government PMUs (field coordinators, melas, legal work). Most of its roughly 37 named staff are program and field roles. Technology is a substantial, growing second engine, not the whole delivery mechanism. Evidence of real building: (a) It co-developed with NIC the first RTE 12(1)(c) online admission and reimbursement portal in UP (2017) and upgraded it in 2019 and 2021. The portal won the CSI/CIG eGov award in 2022. RightWalk calls it 'India's first digital RTE ecosystem' with monitoring dashboards and grievance systems. NIC co-ownership means the portal is not solely RightWalk's code. (b) Chatur AI is described as 'our in-house AI-powered, WhatsApp-first, multilingual chatbot'. A public technical architecture document on GitHub Pages (rightwalktech.github.io) describes a live production system: a Go backend, a self-written agent loop (Agentor), an MCP tool control plane with typed and audited tools that connect to the NAPS APIs, pgvector semantic search, self-hosted Chatwoot for human-in-the-loop handoff, and a self-developed evaluation and safety harness (Assertyr) that replays real conversations. That level of detail indicates a real engineering team. (c) The team page lists a Tech Lead (Manav Jinger). Careers lists 'Director - Technology & Data' and 'Product Manager - GovTech & AI Systems' (owning the Chatur/CitizenAI roadmap) and refers to a proprietary 'Propel' system. (d) Government deployment: the Maharashtra Skill Department launched MahaChatur AI 'developed in collaboration with RightWalk Foundation' (CM Fadnavis, Apr 2026). (e) It enhanced the NAPS, MAPS and CMAPS portals with governments. No public code repositories were confirmed. The rightwalktech GitHub Pages site holds docs, and the GitHub API was not reachable from this session. EPInc is 'AI-enabled', but its architect is an external academic, so it is weaker evidence of in-house building.",
+    "sources": [
+      "https://rightwalk.org/chaturai/",
+      "https://rightwalktech.github.io",
+      "https://rightwalktech.github.io/architecture.html",
+      "https://rightwalktech.github.io/citizen_ai.html",
+      "https://rightwalk.org/what-is-citizen-ai/",
+      "https://rightwalk.org/rte-12-1/",
+      "https://rightwalk.org/about-us/",
+      "https://rightwalk.org/our-team/",
+      "https://rightwalk.org/careers/",
+      "https://rightwalk.org/apprenticeship/",
+      "https://www.mumbailive.com/en/civic/maharashtra-launches-mahachatur-ai-chatbot-to-boost-skills-and-employment-92566",
+      "https://digest.iimb.ac.in/?p=21929"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The programs run at large scale and are institutionalised in government systems. Figures are mostly self-reported, and RightWalk's contribution is hard to separate from state-wide totals. RTE: UP RTE seat allotments grew from 54 (2013) to more than 1.85 lakh (2025) (HT, May 2025). The UP govt (PTI, May 2025) reported 1,85,675 allotted and 1.26 lakh enrolled, and later reports give 1.40 lakh admitted in 2025-26. These are state totals that RightWalk claims to have catalysed through the PMU and portal. RightWalk reports 9.5 lakh children benefited in UP, 45,000+ partner private schools in UP and Gujarat, and $200M (Rs 1,700 cr) in government payouts to schools. Give.do (2023) reports 6 lakh EWS admissions across 16,000 schools. Apprenticeship: Give.do (2023) reports 86,638 apprentices, 8,104 establishments and 2.87 lakh students registered via NAPS. The site reports 30,000+ establishments engaged, Rs 800 cr ($100M) in DBT stipend payments enabled, and MoUs/PMUs with the UP, Maharashtra (2023), Kerala (2023) and Gujarat (2024) governments. Chatur AI: 20,000+ students assisted, including 3,500 women (own site, undated). Maharashtra adopted it state-wide as MahaChatur AI in April 2026, and media say it cuts registration from 2-3 days to 15 minutes. EPInc: 6,000+ students in 15 West Bengal schools. Overall: 1.2M+ lives (careers page, 2026), about 2M lives in 5 states (homepage). The figures are inconsistent across pages. No independent impact evaluation was found. The impact-page counters render as 0, and the Reports page links to placeholder 'dummy.pdf' files.",
+    "sources": [
+      "https://rightwalk.org/rte-12-1/",
+      "https://rightwalk.org/apprenticeship/",
+      "https://rightwalk.org/chaturai/",
+      "https://rightwalk.org/about-us/",
+      "https://rightwalk.org/our-impact/",
+      "https://give.do/discover/18BQ/rightwalk-foundation/",
+      "https://news.careers360.com/uttar-pradesh-over-1-26-lakh-children-got-free-admission-in-private-schools-up-govt",
+      "https://www.magzter.com/en/stories/newspaper/Hindustan-Times-Lucknow/RISING-RTE-ADMISSIONS-AMID-STAGNANT-REIMBURSEMENT-IN-UP",
+      "https://www.mumbailive.com/en/civic/maharashtra-launches-mahachatur-ai-chatbot-to-boost-skills-and-employment-92566",
+      "https://catalyst2030.net/?p=10089"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Pass",
+    "finding": "It uses AI: Chatur/MahaChatur agentic AI and EPInc. The public responsible-AI commitments are unusually detailed. (1) An 'AI & Data Use Policy' dated 30 May 2025 covers equity-first design, informed, recorded and revocable consent, anonymisation of child data, regular bias testing across gender, caste and disability, human override and redressal for all critical outputs, child-rights expert review, auditability, periodic third-party reviews, community data-stewardship committees, stage-gated rollout (internal validation, then ethical risk assessment, then controlled pilots), rollback, an internal AI Strategy Review Board, and alignment with DPDP Act and NITI Aayog Responsible AI guidance. (2) Ten published CitizenAI Principles, including privacy by design, 'No Black Boxes', red-teaming, bias audits, local-language evaluation, and an open-use licence. (3) A CitizenAI Alliance with stated safety, red-teaming and attribution norms. Early supporters named are The/Nudge Institute and Meta. (4) The technical architecture shows these in practice: human-in-the-loop handoff at every stage, deterministic typed tools with audit logging, and a self-built evaluation harness (Assertyr) with consent and safety assertions and release gating. Chatur claims it collects no OTP, passwords, Aadhaar or PAN. (5) A privacy policy for WhatsApp bot users exists. Caveats: no independent third-party audit or bias report has been published yet. The policy is self-declared. The architecture document says AWS hosting, while media say government-controlled infrastructure.",
+    "sources": [
+      "https://rightwalk.org/ai-data-use-policy/",
+      "https://rightwalk.org/citizenai-principles/",
+      "https://rightwalk.org/citizenai-alliance/",
+      "https://rightwalk.org/privacy-policy-for-whatsapp-bot-users/",
+      "https://rightwalktech.github.io/architecture.html",
+      "https://rightwalk.org/chaturai/"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-building: an in-house agentic AI stack with public architecture docs, a tech lead, GovTech PM and Tech Director roles, and adoption by the Maharashtra government (MahaChatur AI, Apr 2026), plus the NIC co-built UP RTE portal. Tested Pass: state-scale RTE and apprenticeship PMUs in 4-5 states, 20k+ Chatur users, and lakhs of RTE admissions. Responsible AI Pass: a dated AI and data policy, CitizenAI principles, and HITL and eval infrastructure. Caveats: tech is the second engine behind the policy-PMU model; impact numbers are self-reported and inconsistent; and the L2 age/predecessor question (Bharat Abhyudaya Foundation, 2012) needs a human check.",
+  "founders": [
+    {
+      "name": "Samina Bano",
+      "role": "Founder and CEO",
+      "linkedin": "Not confirmed (no profile URL surfaced in search snippets; org page: https://in.linkedin.com/company/rightwalkfoundation)",
+      "background": "Computer science / computer engineering degree. Early career in the semiconductor industry, then management consulting in the US. MBA (PGP 2010), IIM Bangalore; IIMB Distinguished Alumna Award 2023. Founded Bharat Abhyudaya Foundation (Lucknow, 2012) with co-founder Vinod Yadav to drive RTE 12(1)(c), then RightWalk Foundation (2017). Ashoka Fellow (2015), Acumen India Fellow (2018), Mulago Fellow (2023), Chevening fellowship (Oxford, 2023), and LSE 100x Impact Accelerator (2024). Awards include NITI Aayog WTI and the Kalam e-Governance Award.",
+      "full_time": "Yes",
+      "full_time_evidence": "Every bio (RightWalk About, Mulago 2023, Acumen, IIMB Digest Apr 2026) lists only Founder & CEO of RightWalk. She left her US consulting job to work on this full-time, and she personally fronted the MahaChatur launch in 2026.",
+      "sources": [
+        "https://rightwalk.org/about-us/",
+        "https://www.mulagofoundation.org/fellows/samina-bano",
+        "https://acumenacademy.org/meet-the-foundry/samina-bano/",
+        "https://digest.iimb.ac.in/?p=21929",
+        "https://www.thebetterindia.com/69350/samira-bano-rural-children-education-rte/"
+      ]
+    },
+    {
+      "name": "Shipra Srivastava",
+      "role": "Co-Founder and Group Director (Give.do: Co-Founder & Director of Operations)",
+      "linkedin": "Not confirmed (no profile URL surfaced in search snippets)",
+      "background": "From Gorakhpur. BSc and B.Ed, then an MBA (gold medal). 16+ years in the development sector, including a reported education-consultant role with the UP State Project Office (affluense, T4). Joined RightWalk about 2018 as Senior Program Manager and was titled co-founder from about Dec 2022 (affluense, T4, unverified). She led RTE 12(1)(c) implementation in UP and Gujarat. Acumen Fellow. She is a later-designated co-founder, not present at the 2017 incorporation.",
+      "full_time": "Yes",
+      "full_time_evidence": "RightWalk's About page says she 'joined RightWalk eight years ago' and is pivotal to operations. She is listed on the core team as Co-Founder and Group Director, and no other current role was found.",
+      "sources": [
+        "https://rightwalk.org/about-us/",
+        "https://rightwalk.org/our-team/",
+        "https://give.do/discover/18BQ/rightwalk-foundation/",
+        "https://www.affluense.ai/profile/shipra-srivastava-rightwalk-foundation-664b0e"
+      ]
+    }
+  ],
+  "contact": "team@rightwalk.org (general; careers); partnerships: 'patnerships@rightwalk.org' as printed on the Chatur AI page, likely a typo for partnerships@; CitizenAI Alliance: communication@rightwalk.org; office line 011-47506457; contact page https://rightwalk.org/contact-us/",
+  "funding_backers": "Named supporters: The/Nudge Institute (portfolio listing tags RightWalk under Incubator N/02 and Accelerator A/4, A/5; CitizenAI 'early supporters' include The/Nudge Institute and Meta). Fellowships tied to the founder: Mulago (2023), Acumen (2018), Ashoka (2015). LSE 100x Impact Accelerator (2024). Catalyst 2030 member. Also UNICEF (training partnership) and state governments (PMU MoUs: UP, Maharashtra, Kerala, Gujarat). Holds FCRA, so it can take foreign funds. Gates Foundation 'Goalkeepers' recognition claimed by RightWalk; no Gates grant record was checked or found. Budget figures not found: the published financials and reports are placeholder PDFs.",
+  "team_size": "About 37 people named on the team page (Dec 2026), mostly state PMU and field coordinators, with 1 Tech Lead. It is hiring a Director - Technology & Data, a Product Manager - GovTech & AI Systems, a Managing Director and other senior roles.",
+  "recent_activity": "27-28 Apr 2026: the Maharashtra CM launched MahaChatur AI, built with RightWalk, at the Maharashtra Skill & Apprenticeship Summit (Mumbai Live; IIMB Digest). In 2026 the careers page lists many open senior roles and states 1.2M+ lives and $2.2Bn+ in public funds unlocked. AI & Data Use Policy dated 30 May 2025.",
+  "reach_metrics": "Self-reported: 1.2M-2M lives across 5 states (UP, Gujarat, Maharashtra, Kerala, West Bengal); 9.5 lakh RTE children in UP; 45,000+ partner private schools; $2.1-2.2Bn public funds 'unlocked'; 86,638 apprentices and 2.87 lakh NAPS student registrations (2023); 30,000+ establishments; Chatur AI 20,000+ students (3,500 women); EPInc 6,000+ students in 15 schools. Independent: UP RTE allotments rose from 54 (2013) to 1.85 lakh (2025) (HT/PTI); MahaChatur adopted state-wide by Maharashtra (Apr 2026).",
+  "red_flags": [
+    "Entity age / predecessor (needs a human check against the L2 rule 'a renamed or re-registered continuation keeps its original date'): RightWalk Foundation (Section 8) was incorporated 05 Jun 2017. Its own 'Our Journey' timeline claims the 2014 RTE launch, the 2015 Supreme Court win and the 2016 policy wins. Contemporaneous sources (Better India, Sep 2016; Give.do) attribute that work to Bharat Abhyudaya Foundation (a society active since 2012, co-founded by Samina Bano with Vinod Yadav). BAF still exists as a separate society with its own board, so RightWalk appears to be a new entity, not a renamed BAF. The pass on L2.age stands on the registration date, but reviewers should confirm.",
+    "Prior Nudge relationship: The/Nudge portfolio lists RightWalk under Incubator N/02 and Accelerator A/4 and A/5. If The Delta is a Nudge program, RightWalk may already be an alum, so check eligibility and duplication before outreach.",
+    "Transparency gaps: the Reports page links to placeholder 'dummy.pdf' files on a raw IP; the Our Impact counters render as 0; and headline numbers conflict across pages (1.2M vs about 2M lives; $500M vs $2.1-2.2Bn in funds; 30M vs 50M by 2030).",
+    "Attribution risk: RTE and NAPS outcomes are state-wide government totals that RightWalk claims to have catalysed. No independent evaluation of RightWalk's contribution was found. The UP RTE portal was co-developed with NIC.",
+    "The 'Co-Founder' title for Shipra Srivastava appears to date from about 2022 (third-party profile), not from the 2017 founding."
+  ],
+  "insights": [
+    "The engineering is more serious than the website suggests. The rightwalktech.github.io architecture document (Go backend, own agent loop, MCP tool plane, its own eval/safety harness 'Assertyr' with conversation replay and release gating) is the best opening for a tech-focused incubator conversation. They are hiring a Director of Technology & Data and a GovTech/AI PM right now, so support on tech leadership and talent would land well.",
+    "CitizenAI is being pitched as a Digital Public Good and an 'Alliance' with open-use licensing and attribution norms, plus plans to extend into health (RBSK in Gujarat), education and social protection. The live question for them is how to move from one government deployment (MahaChatur) to a multi-state, multi-scheme DPG. That is a natural incubator value proposition: DPGA certification, open-sourcing the code, and multi-state replication.",
+    "The org is going through an institutional transition. Careers posts for a Managing Director, a Director in the Founder's Office and a Head of Data/M&E state that 'founder bandwidth must shift' and that 'data inflation and incentive-driven reporting are existential threats'. They know their evidence base is thin, so an offer of independent evaluation or M&E support would resonate, and the founder may be receptive to programs that strengthen governance."
+  ],
+  "sources_tiering": {
+    "T1": ["CIN U74999UP2017NPL093839 (as shown on Give.do; MCA/Zauba/thecompanycheck not directly fetchable - thecompanycheck snippet gives incorporation date 05 Jun 2017)"],
+    "T2": ["https://www.mulagofoundation.org/fellows/samina-bano", "https://acumenacademy.org/meet-the-foundry/samina-bano/", "https://metapragati.thenudge.org/portfolio/rightwalk-foundation", "https://www.mumbailive.com/en/civic/maharashtra-launches-mahachatur-ai-chatbot-to-boost-skills-and-employment-92566", "https://digest.iimb.ac.in/?p=21929", "https://www.thebetterindia.com/69350/samira-bano-rural-children-education-rte/", "https://news.careers360.com/uttar-pradesh-over-1-26-lakh-children-got-free-admission-in-private-schools-up-govt", "https://catalyst2030.net/?p=10089"],
+    "T3": ["https://rightwalk.org/ (about-us, our-team, rte-12-1, apprenticeship, chaturai, what-is-citizen-ai, citizenai-principles, ai-data-use-policy, careers, reports)", "https://rightwalktech.github.io"],
+    "T4": ["https://give.do/discover/18BQ/rightwalk-foundation/", "https://discover.give.do/19S5/bharat-abhyudaya-foundation/", "https://www.affluense.ai/profile/shipra-srivastava-rightwalk-foundation-664b0e"]
+  },
+  "assessed_on": "2026-12-08"
+}

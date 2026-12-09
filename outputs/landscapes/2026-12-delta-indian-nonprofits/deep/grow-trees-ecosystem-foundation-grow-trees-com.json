@@ -1,0 +1,95 @@
+{
+  "name": "Grow Trees Ecosystem Foundation (Grow-Trees.com)",
+  "website": "https://grow-trees.com/foundation",
+  "hq": "G3 Scheherazade, Justice Vyas Road, Colaba, Mumbai 400005, Maharashtra",
+  "sector": "Environment / reforestation (Schedule VII (iv)), with rural and tribal livelihood co-benefits",
+  "one_liner": "Section 8 foundation (CIN U93030MH2018NPL310124, incorporated 30 May 2018) linked to the Grow-Trees.com brand, a web platform run since 2010 by Pangea EcoNetAssets Pvt Ltd where individuals and companies sponsor tree planting carried out by rural communities.",
+  "product": "Online tree-gifting and sponsorship website (e-certificates, 'Greet with Trees', 'Plant Monthly', groves) plus on-ground plantation, beehive-fence, water-conservation and habitat projects. The web platform belongs to the for-profit Pangea EcoNetAssets Pvt Ltd brand, not to the Section 8 foundation.",
+  "tech_first": {
+    "status": "Tech-enabled only: the gifting and e-commerce website (since 2010, run by the for-profit company) and GIS skills among field staff; no in-house product, engineering team or open code found",
+    "finding": "The foundation's page says it works on rural livelihoods 'through Information Technology and other applications', but gives no product. The 26-person team page lists no developer, engineering, IT or CTO role. The only technical skills are GIS, remote sensing and carbon accounting among forestry staff, plus a UI/UX graphic designer. The 'Our Work' page mentions no geotagging, monitoring app, dashboard or satellite system. A search for a Grow-Trees tree-tracking app turned up only other organizations' apps (Greenstand, TreeMapper, TREEO). The online tree-gifting website is a donation and e-commerce front end, not tech that delivers the social outcome, and it is run by Pangea EcoNetAssets Pvt Ltd.",
+    "sources": ["https://grow-trees.com/foundation", "https://grow-trees.com/team", "https://www.grow-trees.com/our-work"]
+  },
+  "tested": {
+    "status": "Pass (at scale for plantation; livelihood outcomes thinly documented)",
+    "finding": "The site counter reports 23,151,671 trees planted against a target of 25,417,628, across 150+ projects in 25 Indian states and union territories and 3 other countries. The largest states are Jharkhand (9.66M), Uttarakhand (2.69M) and Maharashtra (1.93M). Partner volumes include Ecosia 7M, HDFC Bank 1.85M and WRI Terramatch 1M. In 2025 the co-founder cited 20.9M saplings and 1.7M workdays of employment. These figures are brand-level and self-reported (T3); no independent evaluation was found. Media coverage gives earlier figures: 3.9M trees (Logical India, c. 2020) and 10M trees (ThePrint/ANI, c. 2022). The livelihood numbers are small and project-specific, for example 160 people employed building 32 recharge ponds in 2023-24.",
+    "sources": ["https://www.grow-trees.com/our-work", "https://www.grow-trees.com/blog/1176/grow-trees-com-honoured-at-the-sustainability-convergence-summit-awards-2025", "https://theprint.in/ani-press-releases/social-organization-achieves-massive-milestone-of-planting-10-million-trees-across-india/876220", "https://thelogicalindian.com/grow-trees-earth-day-plants/"]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No use of AI was found on the foundation page, team page or work page.",
+    "sources": ["https://grow-trees.com/foundation", "https://www.grow-trees.com/our-work"]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "Plantation reach is large (20M+ trees, 25 states/UTs; self-reported), but the organization does not build technology. Its only digital asset is a donation and gifting website run by the for-profit brand company, and there is no tech team, product or open code. That is 'Tech-enabled only', which rates Weak. Separately, the Section 8 foundation is largely a vehicle of the older for-profit Grow-Trees.com, which dates from 2010. L2 age passes on the foundation's own 2018 registration, but the reviewer should confirm which entity actually delivers the projects.",
+  "founders": [
+    {
+      "name": "Bikrant Tiwary",
+      "role": "Co-founder and director of the foundation (DIN 07885999, listed as promoter); former CEO of Grow-Trees.com",
+      "background": "Former National Head at GiveIndia, per the company profile. Wrote as 'CEO, Grow-Trees.com' on YourStory. The current team page names Vipul Gajera as CEO instead.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Registry aggregator shows him as an active director in 2026. He no longer appears on the current Grow-Trees team page, which names Vipul Gajera as CEO, so his current operating role is unclear.",
+      "linkedin": "Not found in search snippets",
+      "sources": ["https://grow-trees.com/foundation", "https://qorpiq.com/company/growtrees-ecosystem-foundation/U93030MH2018NPL310124", "https://yourstory.com/author/bikranttiwary", "https://gust.com/companies/grow-trees-com"]
+    },
+    {
+      "name": "Sudha Shah (Sudha Malkani Shah)",
+      "role": "Co-founder and director of the foundation (DIN 00393991)",
+      "background": "Named a co-founder on the foundation page and a director in registry data. No public bio was found. She may be connected to the Shah family behind Grow-Trees.com, but this is unconfirmed. A LinkedIn profile 'Sudhaa Shah' (Ahmedabad) was found but is not confirmed as the same person.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Not listed on the Grow-Trees team page, which suggests a board or non-executive role.",
+      "linkedin": "Unconfirmed: https://in.linkedin.com/in/sudha-shah (possible namesake)",
+      "sources": ["https://grow-trees.com/foundation", "https://qorpiq.com/company/growtrees-ecosystem-foundation/U93030MH2018NPL310124"]
+    },
+    {
+      "name": "Supriya Patil",
+      "role": "Co-founder of the foundation; Head of Partnerships & Projects at Grow-Trees (older team page)",
+      "background": "Works with companies to mobilize resources for 'triple bottom line' adoption, per the older team page. Not shown as a current director in registry data.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Listed on the older meetourteam.php page but absent from the current /team page.",
+      "linkedin": "Not found",
+      "sources": ["https://grow-trees.com/foundation", "https://www.grow-trees.com/meetourteam.php"]
+    },
+    {
+      "name": "Pradip Shah",
+      "role": "Co-founder and Director of the Grow-Trees.com brand (Pangea EcoNetAssets Pvt Ltd, 2010); not named a founder of the foundation",
+      "background": "Founder of CRISIL; Harvard MBA; chartered and cost accountant.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Senior figure; a 2025 awards post quotes him as the public face of the organization.",
+      "linkedin": "Not searched in depth",
+      "sources": ["https://grow-trees.com/team", "https://www.grow-trees.com/blog/1176/grow-trees-com-honoured-at-the-sustainability-convergence-summit-awards-2025"]
+    },
+    {
+      "name": "Karan Shah",
+      "role": "Co-founder of the Grow-Trees.com brand (2010); not named a founder of the foundation",
+      "background": "Harvard MBA; previously led teams at Amazon UK and was an Associate Director at Wayfair.",
+      "full_time": "Unclear",
+      "full_time_evidence": "His listed prior roles (Amazon UK, Wayfair) suggest he works abroad. Full-time involvement is not stated.",
+      "linkedin": "Not found",
+      "sources": ["https://grow-trees.com/team"]
+    }
+  ],
+  "contact": "info@grow-trees.com; +91 22 2288 1301 (organization line). Contact address: Colaba, Mumbai.",
+  "funding_backers": "Corporate CSR and platform partners: Ecosia (7M trees), HDFC Bank (1.85M), Tree-Nation (1.03M), WRI Terramatch (1M), Tata AIA Life, EY GDS, Blue Dart, Pragya. The foundation's paid-up capital is Rs 1 lakh.",
+  "team_size": "About 26 people listed on the Grow-Trees team page (brand-level, Pangea EcoNetAssets plus field staff)",
+  "reach_metrics": "23.15M trees reported on the site counter (target 25.4M); 150+ projects; 25 states/UTs plus 3 other countries; 1.7M workdays claimed in 2025. All self-reported.",
+  "recent_activity": "FY2024-25 annual return (MGT-7) and accounts (AOC-4) filed in June 2025, per registry aggregator. Sustainability Convergence Summit & Awards 2025 recognition (blog, 2025). Registry aggregator shows the company active, as of March 2026.",
+  "red_flags": [
+    "Two entities: the brand, website and most staff belong to for-profit Pangea EcoNetAssets Pvt Ltd (CIN U74900MH2010PTC201683, 2010). The 2018 Section 8 foundation (CIN U93030MH2018NPL310124) has Rs 1 lakh capital, and it is unclear how many projects it runs itself.",
+    "Leadership is inconsistent across sources: the current team page names Vipul Gajera as CEO, while YourStory and a 2025 gallery caption name Bikrant Tiwary.",
+    "Tree counts conflict across the organization's own pages (blog '2 million' vs 20.9M in 2025 vs 23.15M on the counter). No independent survival audit was found.",
+    "No 12A/80G/CSR-1 details are shown on the foundation page."
+  ],
+  "insights": [
+    "The Section 8 foundation looks like the CSR-eligible vehicle for corporate tree sponsorships of an older for-profit platform. The Delta should check whether funding would go to the foundation's own program or to the brand's business.",
+    "A real tech opportunity exists: field staff already have GIS, remote-sensing and carbon skills, but there is no in-house plantation monitoring or survival-verification product. An incubator could help build MRV/geotagging tech for its 150+ project sites.",
+    "The livelihood angle (workdays for tribal communities, beehive fences, recharge ponds) is the hook for Schedule VII (i)/(ii), but beneficiary data is anecdotal. Ask for the beneficiary and income figures behind the 1.7M workdays claim."
+  ],
+  "sources_tiered": {
+    "T1": ["https://qorpiq.com/company/growtrees-ecosystem-foundation/U93030MH2018NPL310124", "https://paperli.ai/company/growtrees-ecosystem-foundation-U93030MH2018NPL310124"],
+    "T2": ["https://theprint.in/ani-press-releases/social-organization-achieves-massive-milestone-of-planting-10-million-trees-across-india/876220", "https://thelogicalindian.com/grow-trees-earth-day-plants/", "https://yourstory.com/socialstory/2019/04/grow-trees-climate-change-wildlife-conservation"],
+    "T3": ["https://grow-trees.com/foundation", "https://grow-trees.com/team", "https://www.grow-trees.com/our-work", "https://www.grow-trees.com/meetourteam.php"]
+  },
+  "notes": "The registry aggregators (qorpiq, paperli) mirror MCA data but are not MCA itself. The Section 8 incorporation date of 30 May 2018 matches the organization's own site. Schedule VII fit is a flag only and was not used in the L3 rating.",
+  "assessed_on": "2026-12-08"
+}

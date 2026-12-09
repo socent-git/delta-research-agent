@@ -1,0 +1,105 @@
+{
+  "name": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+  "website": "https://isegfoundation.org/",
+  "one_liner": "A Section 8 'impact-consulting' non-profit ('action tank' plus 'think tank') led by former McKinsey partners. It helps NITI Aayog and state governments write economic master plans for city-regions, aimed at jobs and livelihoods, and energy-transition plans for states. It also supports governments while they carry those plans out.",
+  "sector": "Economic growth and employment policy; state energy transition (government advisory)",
+  "hq": "New Delhi, Delhi (registered state Delhi per MCA aggregator; grantee location New Delhi per Gates)",
+  "product": "Advisory and implementation support, not a product. Main outputs: (1) Economic Master Plans for city-regions under NITI Aayog's 'City-Regions as Growth Hubs' (Mumbai Metropolitan Region released Sept 2024; Visakhapatnam Economic Region released 13 Nov 2025; Varanasi in Phase 1; Bengaluru Metropolitan Region under a Statement of Intent with the Government of Karnataka); (2) state Energy Transition Plans as strategic partner for NITI Aayog's ASSET Platform (Maharashtra plan done; Andhra Pradesh and Odisha in progress). Delivery runs through 'implementation delivery units' inside government.",
+  "tech_first": {
+    "status": "Not evident: no in-house technology building found. The work is consulting-style strategy and master planning for governments.",
+    "finding": "The website (all pages, read from the site's JavaScript bundle), the Project Leader job description and three independent sources all describe ISEG as an 'impact-consulting organization' and an 'action tank'. The work is hypothesis-driven research, master plans and implementation delivery units. None of them mention a product, app, software, data platform, dashboard, GitHub, CTO or tech team, and none list engineering jobs. Careers lists only 'Partners / Principals' and 'Senior Project Leaders / Project Leaders'. The 'ASSET Platform' is the name of NITI Aayog's multi-ministry 'Accelerating Sustainable State Energy Transition' initiative, launched 11 Nov 2024, with ISEG as strategic partner. No source describes it as software ISEG built. The website itself is a simple React brochure site. Caveat: web search was unavailable in this run, so there was no GitHub or app-store sweep beyond these sources.",
+    "sources": [
+      "https://isegfoundation.org/",
+      "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+      "https://isegfoundation.org/files/ISEG%20JD%20Project%20Leader.pdf",
+      "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals",
+      "https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026"
+    ]
+  },
+  "tested": {
+    "status": "Partial: there is real government adoption at scale, but it is adoption of advisory plans, not of a tested tech solution, and no beneficiary or livelihood outcomes are reported yet.",
+    "finding": "Government adoption: Statement of Intent with NITI Aayog. MMR Economic Master Plan released Sept 2024 and run under the Maharashtra CM's war-room. VER Economic Master Plan released by the Andhra Pradesh CM on 13 Nov 2025, with a dedicated VER Authority chaired by the CM. Maharashtra Energy Transition Plan done; work under way with Andhra Pradesh and Odisha. Statement of Intent with the Government of Karnataka for the Bengaluru Metropolitan Region Economic Master Plan, covering a region of 16 million people and over 43% of state GSDP. Targets: 10 million jobs over 10 years and 10 states supported on energy transition. No jobs created, livelihoods, or independent evaluation reported so far. The organization is 2.5 years old.",
+    "sources": [
+      "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+      "https://isegfoundation.org/files/ISEG%20JD%20Project%20Leader.pdf",
+      "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI)",
+    "finding": "No source mentions AI use by ISEG.",
+    "sources": [
+      "https://isegfoundation.org/",
+      "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+      "https://isegfoundation.org/files/ISEG%20JD%20Project%20Leader.pdf"
+    ]
+  },
+  "L3_rating": "Flagged",
+  "L3_reason": "Tech building is not evident. ISEG is a government-advisory 'impact consulting / action tank' that delivers master plans and implementation delivery units. It builds no software or data platform, and 'ASSET Platform' is a NITI Aayog initiative, not ISEG tech. It has strong government reach (NITI Aayog, Maharashtra, Andhra Pradesh, Odisha, Karnataka) but no beneficiary-level outcomes yet. It is kept for a human look only. It is also a weak fit for an incubator: it is a heavily backed institution (USD 4.9M from Gates, McKinsey, ISB and leading Indian philanthropists) with a policy and planning model rather than a direct livelihood program. Note: no web search was possible in this run. Evidence comes from the organization's own site and job description plus the T1 and T2 sources.",
+  "founders": [
+    {
+      "name": "Dr. Shirish Sankhe",
+      "role": "Director and 'Founding Partner'; leads ISEG Foundation (MCA director, DIN 10197152)",
+      "linkedin": "Not verified (LinkedIn search unavailable in this run)",
+      "background": "PhD in Chemical Engineering from Purdue; Wharton Executive Management Program. 26+ years at McKinsey & Company (now Senior Partner Emeritus): energy, infrastructure and materials, net-zero transition, urbanization; 20+ years with McKinsey Global Institute; lead author of MGI's 'India's turning point' (Aug 2020) and McKinsey's 'Decarbonising India' (Oct 2022). Worked with state and central governments on urbanization policy and new cities.",
+      "full_time": "Likely",
+      "full_time_evidence": "NAMTECH profile: 'Since December 2022, Mr. Shirish Sankhe has been leading the ISEG Foundation'. The ISEG site shows him as Director presenting the master plans and the anniversary recap. His McKinsey title is Emeritus. He also appears on the NAMTECH page, which may be an advisory or academic role.",
+      "sources": [
+        "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+        "https://www.namtech.ac/?p=4574",
+        "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391"
+      ]
+    },
+    {
+      "name": "Anant Vardhan Goenka",
+      "role": "Director (board), MCA DIN 02089850",
+      "linkedin": "Not verified",
+      "background": "Vice Chairman, RPG Group; MD of CEAT 2012-2023; Kellogg MBA, Wharton BS Economics; Forbes India 40 under 40.",
+      "full_time": "No",
+      "full_time_evidence": "Full-time role is Vice Chairman of RPG Group; non-executive board director at ISEG.",
+      "sources": [
+        "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+        "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391"
+      ]
+    },
+    {
+      "name": "Hanish Yadav",
+      "role": "Director (board), MCA DIN 10220800",
+      "linkedin": "Not verified",
+      "background": "Senior VP and Business Head at Spinny; former Partner at McKinsey; earlier Officer on Special Duty to the Union Minister of Railways and Commerce & Industry; MBA from IIM Kozhikode.",
+      "full_time": "No",
+      "full_time_evidence": "The ISEG site lists his current job as Senior VP and Business Head at Spinny.",
+      "sources": [
+        "https://isegfoundation.org/assets/index-5m4EHo__.js (site text, React bundle)",
+        "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391"
+      ]
+    }
+  ],
+  "contact": "info@isegfoundation.org (careers@isegfoundation.org for hiring); https://isegfoundation.org/",
+  "funding_backers": "Gates Foundation INV-088026: USD 4,908,432, July 2025, 50 months, for inclusive livelihoods for marginalized communities (T1). The site says it is 'supported by a global consulting company, a leading Indian business school and several other reputed foundations'; the job description adds 'a prominent international foundation'. The governing council includes McKinsey India MP Rajat Dhawan, ISB Dean Madan Pillutla, Ashish Dhawan (Convergence Foundation), Amit Chandra (Bain), Pirojsha Godrej, Gaurav Trehan (KKR), Gates India Director Archna Vyas, chaired by Leo Puri. Net worth for FY2024-25 is in the Rs 1-10 crore band (MCA aggregator).",
+  "team_size": "Not public. Small consulting-style team: partners/principals and project leaders being hired; job description calls it the 'founding team' and a 'startup' institution.",
+  "reach_metrics": "Master plans adopted or released for MMR (Sept 2024) and VER (Nov 2025); Varanasi under way; Bengaluru Metropolitan Region (16M people) under a Statement of Intent; energy transition plans for Maharashtra (done), Andhra Pradesh and Odisha. Targets: 10M jobs and 10 states. No beneficiary counts.",
+  "recent_activity": "13 Nov 2025: VER Economic Master Plan released by the Andhra Pradesh CM. The Project Leader job description (live, on the site) references it. 6 May (likely 2026, per the TCF newsletter): Statement of Intent with the Government of Karnataka. MCA annual filings on 24 Sept and 9 Oct 2025.",
+  "red_flags": [
+    "No technology building and no direct beneficiary programs: a consulting model for government. Poor fit with the tech-first incubator profile.",
+    "Already heavily resourced and networked (Gates USD 4.9M, McKinsey, ISB, top Indian philanthropists on the council), so incubator value-add is doubtful.",
+    "Schedule VII fit is secondary: much of the work is energy transition and urban or regional master plans (items iv and x, think-tank work). It passes L2 only under the calibrated reading, with a flag.",
+    "Prior screening said 'no website'. One exists (isegfoundation.org). The earlier note was wrong."
+  ],
+  "insights": [
+    "The Gates grant is filed under 'livelihoods for marginalized communities', but ISEG's own materials frame the work as city-region growth hubs and state energy transition. Any outreach should test whether a direct livelihood or tech component sits within the 50-month Gates grant.",
+    "There are strong overlaps with Delta's peer network: Ashish Dhawan (Convergence Foundation, which features ISEG in its newsletter) and Gates India leadership are on the governing council, so a warm introduction is easy.",
+    "A better angle than incubation: ISEG's government master plans (MMR, VER, Bengaluru) could be a route to deploy tech-first Delta incubatees with state implementation units."
+  ],
+  "sources_registry": [
+    "https://qorpiq.com/company/iseg-foundation/U88900DL2023NPL416391 (T1 aggregator: CIN U88900DL2023NPL416391, incorporated 2023-06-30, Section 8 'NPL', 3 directors)",
+    "https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026 (T1)"
+  ],
+  "unverified": [
+    "LinkedIn URLs for all directors (no web search available in this run)",
+    "Whether the ASSET Platform includes any software or dashboard built by ISEG",
+    "Year of the Karnataka Statement of Intent (6 May; year not stated)",
+    "Team size and any direct livelihood programs under the Gates grant"
+  ],
+  "assessed_on": "2026-12-07"
+}

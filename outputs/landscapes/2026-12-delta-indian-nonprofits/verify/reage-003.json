@@ -1,0 +1,17 @@
+{
+  "reviews": [
+    {
+      "name": "Madhi Foundation",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Public charitable trust (Chennai). Trust PAN AAETM4607R (4th letter T = trust). Deed registration no. 44/2016/BK IV. 12A URN AAETM4607RE20164. 80G URN AAETM4607RF20164. CSR-1 CSR00000363. FCRA not available.",
+      "L1_note": "Give.do lists it as a non-profit trust with full registration details. The Koita Foundation lists it as a non-profit NGO partner (alumni of its NGO Transformation programme). The Gates Foundation made grants to it in 2024-06 and 2025-09. I found no sign that it is a for-profit, a government body, a foreign entity, or a programme of an older organization. The Better India (written by Teach For India communications staff) presents it as a separate non-profit founded by former TFI fellow Merlia Shaukath, not as a TFI project. NGO Darpan was not checked directly because the web-search budget was used up.",
+      "L1_source": "https://give.do/discover/1874/madhi-foundation/ (T4/T2, fetched 2026-12-07); https://www.koitafoundation.org/KeyInitiatives/MadhiFoundation (T2, via harvest); Gates grants INV-057088 (2024-06) and INV-090802 (2025-09) (T1, harvest/gates-india-grants.csv)",
+      "L2": "Pass",
+      "L2_founded": "Trust registered in 2016. Deed no. 44/2016/BK IV: Book IV deed numbers carry the sub-registrar's registration year. The 12A/80G URNs also carry the year 2016. Informal start in 2015 ('Since 2015', 'a decade done' in 2025) does not count.",
+      "L2_note": "Age: I found no older registration, earlier name, or older legal host. The earliest Gates grant is 2024, so the grants say nothing about a pre-2016 registration. The exact day and month are not public, and the year comes from the deed number and URNs rather than a stated date, but these are consistent with each other and with the timeline: first pilot in 3 schools in 2016 with early supporters CSF, Grundfos, Nalli Silks and Panimalar. Not an incubator: it delivers its own foundational-learning programme (teacher training and digitized training with TNSCERT/Samagra Shiksha; the Ennum Ezhuthum and Palli Parvai apps; the Veedum Vizhipum parent-engagement programme). Schedule VII: item (ii), promoting education for children in Tamil Nadu government schools. Clear pass, not borderline.",
+      "L2_source": "https://give.do/discover/1874/madhi-foundation/ (registration no. and URNs); https://www.madhifoundation.org/about-us ('Our Journey' timeline 2016-2025, T3, fetched 2026-12-07); https://www.thebetterindia.com/110419/education-start-up-tamil-nadu-madhi/ (T2, 'In 2015, Merlia Shaukath started a non-profit in Chennai'); https://www.madhifoundation.org/ (T3)",
+      "reason": "Upheld. Indian public charitable trust, deed registered in 2016 (44/2016/BK IV; 12A/80G URNs with year 2016). The 2015 start was informal and does not count under the registration-date rule. No older entity, earlier name or parent host was found. It runs its own programme, not an incubator, and its core work is foundational education for government-school children, which is Schedule VII item (ii). Caveats: the exact registration day is not public, and NGO Darpan/registry confirmation was not possible because the shared web-search budget was used up (direct fetches only)."
+    }
+  ]
+}

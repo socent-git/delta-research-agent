@@ -1,0 +1,114 @@
+{
+  "funders": [
+    {
+      "name": "The Agency Fund",
+      "website": "https://agency.fund",
+      "hq": "USA (global; runs convenings in Bengaluru)",
+      "type": "Pooled multi-donor philanthropic fund plus affiliate funds; mainly grants, occasional SAFE equity",
+      "portfolio_url": "https://www.agency.fund/investments",
+      "portfolio_public": "Yes. Dated investments list showing grantee, project, amount and fund type (pooled or affiliate), Nov 2023 to Sep 2026, paginated.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "Investments page lists grants to non-profits, e.g. Kaya Guides USD 175k, Labhya USD 350k, Udhyam Learning Foundation USD 100k (Sep 2026) (T2 funder portfolio page).", "source": "https://www.agency.fund/investments"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "Many India grantees: Rocket Learning, Noora Health, ARMMAN, Avanti Fellows, SwaTaleem, Inqui-Lab, Labhya, Kaya Guides, Udhyam, plus The Nudge Institute (USD 3M, 2024). The accelerator kickoff was held in Bengaluru.", "source": "https://www.agency.fund/investments"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "Runs the AI for Global Development Accelerator. Many grants are titled 'Development of AI programs' or are AI tools (WhatsApp tutors, AI copilots).", "source": "https://www.cgdev.org/blog/new-accelerator-design-and-study-ai-applications-global-development"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "Funds pilots, prototypes and validation work, and young organisations such as Kaya Guides, Labhya and Timely Justice, alongside the Launchpad and accelerator cohorts. Some grantees are mature, e.g. One Acre Fund and Digital Green.", "source": "https://www.agency.fund/investments"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "'Learn and Grow' value commits to data and evidence. Funds rigorous evaluations, e.g. J-PAL South Asia's USD 3.29M evaluation of Noora Health's Care Companion Program. The accelerator targets scale and cost-effectiveness of evidence-based interventions.", "source": "https://www.agency.fund/investments"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Health, mental health, education, parenting, agriculture, livelihoods and justice (Timely Justice).", "source": "https://www.agency.fund/investments"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Accelerator awardees get advisory support from OpenAI solution engineers; software engineering, data science and behavioural science help from the Agency Fund and Project Tech4Dev; and policy advice from CGD.", "source": "https://www.cgdev.org/blog/new-accelerator-design-and-study-ai-applications-global-development"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Full grantee list with amounts and dates is public and scannable.", "source": "https://www.agency.fund/investments"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 0.5, "evidence": "Some unrestricted grants: General Operating Support to Udhyam and Noora Health (2024) and Operational Support to Rocket Learning (USD 400k). Most grants are project-specific, and the page does not show multi-year terms.", "source": "https://www.agency.fund/investments"},
+        {"attribute": "10 Responsible AI / DPG / tech-for-good", "score": 1, "evidence": "Funds open-source AI tools (Kaya Guides) and an AI for Global Health Benchmarking Initiative (ARMMAN, Myna Mahila, Intelehealth, among others). Co-runs the accelerator with OpenAI and CGD.", "source": "https://www.agency.fund/investments"}
+      ],
+      "total": 9.5,
+      "summary": "Very close match (9.5/10). A tech- and AI-first, evidence-driven grant funder with a large, public, India-heavy portfolio and hands-on technical support, the most DRK/ACT-like of this batch. Its only partial score is on unrestricted multi-year funding: some operating-support grants exist, but most grants are project-tied. Its India grantees (Kaya Guides, Labhya, SwaTaleem, Inqui-Lab, Udhyam) are directly harvestable."
+    },
+    {
+      "name": "Meta – Pragati: AI for Impact",
+      "website": "https://about.meta.com",
+      "hq": "Meta (USA) India CSR; programme operated by The/Nudge Institute, Bengaluru",
+      "type": "Corporate CSR grant programme / accelerator for Indian non-profits",
+      "portfolio_url": "https://www.thenudge.org/wp-content/uploads/2025/09/Pragati_Cohort_Book.pdf",
+      "portfolio_public": "Partly. Cohorts are published by the operator, The/Nudge (cohort book PDF and cohort page), not by Meta. The programme page does not name the latest selections.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "Grants of up to INR 1 crore (seed) and INR 1–2 crore (scale) to registered Indian non-profits (Trust, Society or Section 8). Funded by Meta, run by The/Nudge (T2 operator page).", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "India-only programme. Meta launched it as a CSR initiative for India's challenges (T2 media).", "source": "https://analyticsindiamag.com/ai-news-updates/meta-launches-csr-initiative-to-address-indias-challenges/"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "AI/technology must be integral to operations. Grants cover AI development and IT infrastructure.", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "Eligibility: non-profits 1–10 years old (or Nudge incubator/accelerator alumni), with seed and scale tracks.", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "Supports evidence-driven solutions with continuous monitoring. The scale track expands proven solutions.", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Livelihoods, skilling, healthcare, agriculture, education and inclusion.", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Tech mentors, workshops and masterclasses, cloud credits, data fellows and tech buddies, demo days, and sector connections.", "source": "https://www.thenudge.org/livelihoods-ecosystem/social-entrepreneurship/metapragati-ai-for-impact-copy/"},
+        {"attribute": "8 Public portfolio", "score": 0.5, "evidence": "The/Nudge publishes a Pragati cohort book. Meta itself publishes no grantee list, and the latest round's selections are not named.", "source": "https://www.thenudge.org/wp-content/uploads/2025/09/Pragati_Cohort_Book.pdf"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 0.5, "evidence": "Grants can cover capacity building and overheads, not only programme costs (T2 media). No multi-year commitment is stated, and funding is tied to proposal budgets.", "source": "https://thelogicalindian.com/meta-and-the-nudge-institute-launch-pragati-ai-for-impact-to-empower-nonprofits-and-drive-social-change-in-india/"},
+        {"attribute": "10 Responsible AI / DPG / tech-for-good", "score": 1, "evidence": "Requires open-source AI only and non-commercial solutions. Hosts AI-for-Impact convenings on inclusive AI.", "source": "https://www.tribuneindia.com/news/business/pragati-ai-for-impact-convening-by-meta-and-the-nudge-institute-advances-indias-inclusive-ai-agenda"}
+      ],
+      "total": 9,
+      "summary": "Strong match (9/10). An India-only, AI-first grant accelerator for young non-profits (1–10 years old), with rich non-financial support. It is very close to the ACT Grants model. Caveats: The/Nudge runs the programme and publishes the cohorts, and The/Nudge is on the exclusion list, so treat Meta as the funder but source cohort lists from The/Nudge's materials. A new round's deadline is listed as 28 Dec 2026 (third-party listing, not verified on the official page). The official page's timelines conflict."
+    },
+    {
+      "name": "EkStep Foundation",
+      "website": "https://ekstep.org",
+      "hq": "Bengaluru, India",
+      "type": "Section 8 not-for-profit company (CIN U74900KA2014NPL077892), Nilekani-backed. Mainly an operating foundation building digital public goods, with selective grants.",
+      "portfolio_url": "https://www.ekstep.org/footprints/",
+      "portfolio_public": "No grantee list. 'Footprints' lists its own seeded initiatives (Sunbird, People+AI, Societal Thinking, Bachpan Manao, ONEST, among others), not external grantees.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 0.5, "evidence": "Seed-funded AI4Bharat at IIT Madras in 2022 (T2 media). Hosted the 'Listen at Scale' programme giving grants worth INR 1 crore to 20 teams. The website mostly describes its own initiatives, not a grant programme.", "source": "https://inc42.com/buzz/nandan-nilekani-doles-out-second-grant-to-ai4bharat"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "Bengaluru-incorporated not-for-profit company, 2014 (T1 registry aggregator).", "source": "https://www.thecompanycheck.com/company/ekstep-foundation/U74900KA2014NPL077892"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 1, "evidence": "Initiatives are DIKSHA, Sunbird, VoiceAI, PeoplePlus AI, OpenAgriNet, Data Dhara and '100 AI Diffusion Pathways by 2030'.", "source": "https://ekstep.org"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 0.5, "evidence": "Incubates and seeds new initiatives (AI4Bharat, People+AI) and gave Listen at Scale grants to teams. It does not run an open early-stage funding programme for external non-profits.", "source": "https://www.ekstep.org/footprints/"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 1, "evidence": "Mission framed as 'transformation at scale'. DIKSHA is the national digital education platform.", "source": "https://ekstep.org"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Education (DIKSHA, foundational literacy and numeracy, Bachpan Manao), agriculture (OpenAgriNet) and livelihoods.", "source": "https://ekstep.org"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Provides open tech stacks (Sunbird) and VoiceAI infrastructure. Listen at Scale gave each team 5 lakh voice AI minutes with Sarvam and AI4Bharat.", "source": "https://www.cxodigitalpulse.com/?p=47084"},
+        {"attribute": "8 Public portfolio", "score": 0, "evidence": "No public grantee list. Footprints lists its own initiatives only.", "source": "https://www.ekstep.org/footprints/"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 0.5, "evidence": "Catalytic seed funding of AI4Bharat in 2022. The 2025 multi-year grant to AI4Bharat is attributed to Nandan Nilekani / Nilekani Philanthropies, not clearly to EkStep, and sources conflict.", "source": "https://www.business-standard.com/companies/news/nilekani-second-multi-year-grant-to-ai4bharat-iit-madras-125060600793_1.html"},
+        {"attribute": "10 Responsible AI / DPG / tech-for-good", "score": 1, "evidence": "A core actor in India's DPG ecosystem (Sunbird, DIKSHA, ONEST, Data Dhara) and AI diffusion work.", "source": "https://ekstep.org"}
+      ],
+      "total": 7.5,
+      "summary": "Moderate-to-strong match (7.5/10). A leader in India's digital public goods and AI ecosystem, but mostly an operating and incubating foundation, not a grant funder with a portfolio. It has no public grantee list, and its grants are occasional and programme-specific (AI4Bharat seed, Listen at Scale). More useful as an ecosystem partner, or for sourcing via its Listen at Scale and People+AI cohorts, than as a portfolio to harvest. Watch for the overlap with Nilekani Philanthropies when attributing grants."
+    },
+    {
+      "name": "Echoing Green",
+      "website": "https://echoinggreen.org",
+      "hq": "New York, USA (global)",
+      "type": "Non-profit fellowship funder (seed stipends to social entrepreneurs, plus follow-on funding)",
+      "portfolio_url": "https://fellows.echoinggreen.org/",
+      "portfolio_public": "Yes. Public 'Meet the Fellows' directory of all fellows and their organisations.",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "USD 100k stipend over 18 months to fellows leading non-profit or for-profit ventures (recoverable grants for for-profits). Unrestricted follow-on funding to fellow-led organisations.", "source": "https://echoinggreen.org/fellowship/"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "India-based fellows across cohorts: the 2025 cohort includes India, the 2024 cohort includes Utkarsh Saxena (Adalat AI), and alumni include Avanti Fellows' Akshay Saxena. There is no India office.", "source": "https://echoinggreen.org/news/echoing-green-fellows-named-2025-social-entrepreneurs-of-the-year-and-finalists-by-schwab-foundation-for-social-entrepreneurship/"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 0, "evidence": "Sector- and approach-agnostic, with a focus on leadership and racial/social justice. No tech-first funding criterion found. Tech fellows such as Adalat AI are incidental.", "source": "https://echoinggreen.org/fellowship/"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 1, "evidence": "Funding and leadership support for early-stage social entrepreneurs.", "source": "https://echoinggreen.org/?p=17582"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 0.5, "evidence": "Selects for leaders making the world better 'in a big way', and its fellows win the Schwab awards. No explicit evidence/RCT or measurement requirement found.", "source": "https://echoinggreen.org/fellowship/"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Fellows work across education, health, justice, climate and economic opportunity in 21+ countries.", "source": "https://impactalpha.com/echoing-greens-newest-fellows-span-21-countries/"},
+        {"attribute": "7 Non-financial support", "score": 1, "evidence": "Leadership development programme, wellness support, convenings, pro-bono expert support and access to business leaders.", "source": "https://echoinggreen.org/fellowship/"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Public fellows directory.", "source": "https://fellows.echoinggreen.org/"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "Unrestricted stipends over 18 months (USD 80k in 2024, USD 100k now) and unrestricted follow-on funding (USD 1.025M in its 8th cycle). Seed capital is catalytic.", "source": "https://echoinggreen.org/?p=19223"},
+        {"attribute": "10 Responsible AI / DPG / tech-for-good", "score": 0, "evidence": "No responsible-AI, DPG or tech-for-good programme found.", "source": "https://echoinggreen.org/fellowship/"}
+      ],
+      "total": 7.5,
+      "summary": "Moderate-to-strong match (7.5/10). A global seed-stage fellowship giving unrestricted funding, leadership support and a public directory, with India-based fellows such as Adalat AI and Avanti Fellows. It is not tech- or AI-focused and has no DPG/responsible-AI angle. Note: Echoing Green is already in the reference sources as a peer funder (CLAUDE.md), so it may already be harvested."
+    },
+    {
+      "name": "Rao Family Trust (AI for Transformative Social Impact)",
+      "website": "https://raft.org.in",
+      "hq": "India (projects mainly in Maharashtra, also Assam and West Bengal)",
+      "type": "Private family trust (est. Nov 2025) giving grants to non-profits",
+      "portfolio_url": "https://raft.org.in/work.html",
+      "portfolio_public": "Yes, but small. The 'Our Work' page lists about 8 partners with projects, locations and grant periods (no amounts).",
+      "scores": [
+        {"attribute": "1 Grants to non-profits", "score": 1, "evidence": "Grants to non-profits such as Mann Deshi Foundation, Ayang Trust, Sahyadri Sankalp Society and Shantilal Shanghvi Eye Institute (T3 own site).", "source": "https://raft.org.in/work.html"},
+        {"attribute": "2 Active in India", "score": 1, "evidence": "All projects are in India (Pune, Majuli, Ratnagiri, Jhargram, Mumbai).", "source": "https://raft.org.in/work.html"},
+        {"attribute": "3 Tech-first/digital/AI", "score": 0.5, "evidence": "Tech for Good (technology and AI) is one of five focus areas. The AI for Transformative Social Impact call (up to INR 50 lakh, AI must be central) is known only from third-party listings. Most current grants are not tech.", "source": "https://raft.org.in"},
+        {"attribute": "4 Backs early/growth-stage young orgs", "score": 0.5, "evidence": "Current partners are mostly established institutions (Gokhale Institute, Mann Deshi, Venture Center, SSEI). The stage criteria of the AI call could not be verified because the DevelopmentAid and FundsforNGOs pages returned 403.", "source": "https://raft.org.in/work.html"},
+        {"attribute": "5 Scale & evidence-backed impact", "score": 0.5, "evidence": "States an 'evidence-based approach focused on measurable, sustainable results'. The AI call reportedly requires measurable impact (third-party). The trust is small and young, with no impact reports found.", "source": "https://raft.org.in"},
+        {"attribute": "6 Social sectors", "score": 1, "evidence": "Education, livelihoods, conservation, disability inclusion, health (eye care) and clean energy.", "source": "https://raft.org.in/work.html"},
+        {"attribute": "7 Non-financial support", "score": 0, "evidence": "The site describes no non-financial support by RAFT. The mentoring and training it mentions are delivered by grantees.", "source": "https://raft.org.in/work.html"},
+        {"attribute": "8 Public portfolio", "score": 1, "evidence": "Partner and project list with grant periods published on its own site.", "source": "https://raft.org.in/work.html"},
+        {"attribute": "9 Multi-year/unrestricted/catalytic", "score": 1, "evidence": "Describes 'trust-based partnerships, flexible funding'. Multi-year grants include Ayang Trust 2025–2029, Sahyadri Sankalp 2025–2028 and Aatmaja 2015–ongoing.", "source": "https://raft.org.in/work.html"},
+        {"attribute": "10 Responsible AI / DPG / tech-for-good", "score": 0.5, "evidence": "Has a Tech for Good area and an AI-for-social-impact call, but no DPG or responsible-AI ecosystem engagement was found.", "source": "https://raft.org.in"}
+      ],
+      "total": 7,
+      "summary": "Borderline match (7/10). A young Indian family trust (est. Nov 2025) giving flexible, multi-year grants and publishing its partner list. AI is one of five focus areas, through an AI-for-social-impact call of up to INR 50 lakh, which per DevelopmentAid closed on 30 Sep 2026. Current grantees are mostly established, non-tech organisations concentrated in Maharashtra, and it offers no non-financial support. The AI call's details rest on third-party listings (T4/T2) that could not be fetched directly."
+    }
+  ]
+}

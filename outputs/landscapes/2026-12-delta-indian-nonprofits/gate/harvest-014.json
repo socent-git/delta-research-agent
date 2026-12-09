@@ -1,0 +1,20 @@
+{"results": [
+ {"name": "WE Program", "website": "https://we-program.community/", "hq": "The Hague, Netherlands", "org_type": "implementer", "one_liner": "Facilitated dialogue programs in factories to end human rights violations in global supply chains.",
+  "L1": "Fail", "L1_legal_form": "Foreign (Netherlands-based) organization; no Indian entity found",
+  "L1_evidence": "Not stated as a registered Indian non-profit. DRK says non-profit but profiles CEO Helen Kuyper as a human rights lawyer based in The Hague; India is one of 8 countries of factory work. The org's homepage names no legal entity and mentions no Indian trust/society/Section 8 registration. DRK says founded 2023, but the site says it has worked '15 years' (conflict not material because L1 fails).",
+  "L1_source": "https://www.drkfoundation.org/organization/we-program/ ; https://we-program.community/", "L1_tier": "T2 (DRK), T3 (org site)",
+  "L2": "Not checked", "L2_evidence": "", "outcome": "Eliminated at L1", "reason": "Foreign organization with no stated Indian non-profit registration."},
+ {"name": "Welcoming America", "website": "https://www.welcomingamerica.org", "hq": "Decatur, Georgia, USA", "org_type": "network/association", "one_liner": "US network that helps communities become welcoming to immigrants.",
+  "L1": "Fail", "L1_legal_form": "US 501(c)(3) non-profit; no Indian entity",
+  "L1_evidence": "DRK lists impact region as USA only, with non-profit status from the US. No Indian registration or India operations found.",
+  "L1_source": "https://www.drkfoundation.org/organization/welcoming-america/", "L1_tier": "T2",
+  "L2": "Not checked", "L2_evidence": "", "outcome": "Eliminated at L1", "reason": "US non-profit with no Indian non-profit entity."},
+ {"name": "Worldreader", "website": "http://www.worldreader.org/", "hq": "San Francisco, USA (also UK CIO 1158030); India entity in New Delhi", "org_type": "tech platform", "one_liner": "Digital reading platform and library supporting children's reading.",
+  "L1": "Pass", "L1_legal_form": "Section 8 company: Digital Reading Foundation (CIN U74900DL2015NPL288080, ROC Delhi), website on record worldreader.org",
+  "L1_evidence": "An MCA-data aggregator lists Digital Reading Foundation as a private not-for-profit (Section 8, 'NPL') company with worldreader.org as its website. A separate source names it 'Digital Reading Foundation (Worldreader India)'. Caveat: the aggregator shows MCA status 'Dissolved Under Section 59(8)', which conflicts with its own 'Active' tag and its directors appointed in 2023. Not confirmed on MCA21. The pass is moderate-confidence and does not change the outcome.",
+  "L1_source": "https://www.infyner.com/company/digital-reading-foundation/U74900DL2015NPL288080", "L1_tier": "T1 (MCA data via aggregator; not one of the preferred registries)",
+  "L2": "Fail", "L2_founded": "2010 (parent Worldreader); Indian entity incorporated 2015-12-02",
+  "L2_evidence": "DRK lists Worldreader as founded 2010 and funded in 2012. The Indian Section 8 entity was incorporated 2 Dec 2015. Both dates are before 1 Jan 2016, and the older parent program counts.",
+  "L2_source": "https://www.drkfoundation.org/organization/worldreader/ ; https://www.infyner.com/company/digital-reading-foundation/U74900DL2015NPL288080 ; https://en.wikipedia.org/wiki/Worldreader", "L2_tier": "T2 (DRK), T1 (MCA data)",
+  "outcome": "Eliminated at L2", "reason": "Operating since 2010 (Indian entity incorporated Dec 2015), before the 2016 cutoff. The Indian entity's MCA status may be dissolved."}
+]}

@@ -1,0 +1,105 @@
+# Registry of funder / fellowship / accelerator portfolios used as landscape sources.
+# status: core = confirmed by the program team | candidate = suggested, not yet confirmed
+# The harvest agent starts at portfolio_url but will follow pagination, filters and
+# cohort pages as needed. Update notes after each scan (structure changes, blockers).
+
+funders:
+  - id: act-grants
+    name: ACT Grants (Action Covid-19 Team / ACT For India)
+    status: core
+    geography: India
+    portfolio_url: https://www.actgrants.in
+    notes: "Indian philanthropic platform; portfolio spans climate, health, and other verticals. Find the portfolio/grantee pages from the home page."
+
+  - id: drk
+    name: Draper Richards Kaplan Foundation
+    status: core
+    geography: Global (mostly US)
+    portfolio_url: https://www.drkfoundation.org/portfolio
+    notes: "Early-stage venture philanthropy; current and alumni portfolio."
+
+  - id: echoing-green
+    name: Echoing Green
+    status: core
+    geography: Global
+    portfolio_url: https://echoinggreen.org/fellows/
+    notes: "Fellowship for emerging social innovators. Very large (1000+ fellows since 1987), so filter by recent years and by India where possible."
+
+  - id: unicef-venture-fund
+    name: UNICEF Venture Fund
+    status: core
+    added: 2026-12-07
+    geography: Global (invests in early-stage, open-source frontier-tech solutions in developing economies)
+    portfolio_url: https://www.unicefventurefund.org/
+    notes: "Mostly for-profit startups (equity-free investments); expect most to fail L1. Harvest India-based companies and non-profits."
+
+  - id: pjmf
+    name: Patrick J. McGovern Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global (AI and data for good)
+    portfolio_url: https://www.mcgovern.org/
+    notes: "Grantees listed on grants/impact pages; filter to organizations with Indian presence."
+
+  - id: rockefeller
+    name: The Rockefeller Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global
+    portfolio_url: https://www.rockefellerfoundation.org/grants/
+    notes: "Large grants database; harvest grantees with India presence or India-focused grants."
+
+  - id: nvidia-foundation
+    name: NVIDIA Foundation
+    status: core
+    added: 2026-12-07
+    geography: Global
+    portfolio_url: https://www.nvidia.com/en-us/foundation/
+    notes: "Corporate foundation (employee giving, Compute the Cure, education/AI grants). It may not publish a grantee portfolio; report what exists."
+
+  # ---- candidates (confirm before scanning) ----
+  - id: villgro
+    name: Villgro
+    status: candidate
+    geography: India
+    portfolio_url: https://villgro.org
+  - id: social-alpha
+    name: Social Alpha
+    status: candidate
+    geography: India
+    portfolio_url: https://www.socialalpha.org
+  - id: acumen-india
+    name: Acumen (India fellows & portfolio)
+    status: candidate
+    geography: India / Global
+    portfolio_url: https://acumen.org
+  - id: ashoka-india
+    name: Ashoka India Fellows
+    status: candidate
+    geography: India
+    portfolio_url: https://www.ashoka.org/en-in
+  - id: fast-forward
+    name: Fast Forward (tech nonprofit accelerator)
+    status: candidate
+    geography: Global (US)
+    portfolio_url: https://www.ffwd.org
+  - id: schwab
+    name: Schwab Foundation Social Innovators
+    status: candidate
+    geography: Global
+    portfolio_url: https://www.schwabfound.org
+  - id: skoll
+    name: Skoll Awardees
+    status: candidate
+    geography: Global
+    portfolio_url: https://skoll.org
+  - id: mit-solve
+    name: MIT Solve
+    status: candidate
+    geography: Global
+    portfolio_url: https://solve.mit.edu
+  - id: unltd-india
+    name: UnLtd India
+    status: candidate
+    geography: India
+    portfolio_url: https://unltdindia.org

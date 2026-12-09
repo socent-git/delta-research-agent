@@ -1,0 +1,364 @@
+{
+  "funders": [
+    {
+      "name": "Google.org (AI for Social Good / Accelerator)",
+      "website": "https://www.google.org",
+      "hq": "Mountain View, USA (active India grantmaking via Google India)",
+      "type": "Corporate tech philanthropy (grants, pro bono and accelerators)",
+      "portfolio_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/generative-ai-accelerator-cohort-2025/",
+      "portfolio_public": "Partly. Cohorts and grants are announced in blog posts, such as the GenAI Accelerator cohort lists and the Google India blog. There is no single searchable grantee database.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "The GenAI Accelerator gives grants to non-profits: USD 30M shared across 20 organizations in 2025 (T3).",
+          "source": "https://blog.google/company-news/outreach-and-initiatives/google-org/generative-ai-accelerator-cohort-2025/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Indian non-profits in its 2025 cohort include ARMMAN and Visilant (T3). It funds Wadhwani AI (INR 85 cr, Jan 2026), Karya (USD 1M) and Central Square Foundation (USD 4M) (T2 media).",
+          "source": "https://blog.google/intl/en-in/company-news/outreach-initiatives/leading-the-change-how-ai-innovators-are-driving-social-impact-in-india/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 1,
+          "evidence": "Its accelerator is for 'organizations using the power of generative AI'. Its India grants are AI-centred: HealthVaani, the Garuda agriculture model, and AI Centres of Excellence (T2/T3).",
+          "source": "https://www.businesstoday.in/amp/technology/news/story/google-invests-rs-85-crore-in-wadhwani-ai-to-transform-indian-education-systems-and-governmentt-platforms-513326-2026-01-29"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Cohorts mix young organizations (Visilant, Karya) with established ones (ARMMAN, CSF). Applicants need a working product or AI use case. It is not an early-stage specialist.",
+          "source": "https://blog.google/intl/en-in/company-news/outreach-initiatives/leading-the-change-how-ai-innovators-are-driving-social-impact-in-india/"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 1,
+          "evidence": "Funds scaling of proven AI solutions into government platforms (SWAYAM, POSHAN Tracker). It presented 'scaled impact' at the India AI Impact Summit 2026 (T2).",
+          "source": "https://cxotoday.com/media-coverage/google-showcases-scaled-impact-of-research-in-india-to-power-nations-global-ai-leadership-across-healthcare-agriculture-and-sustainability/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "India grants cover maternal health (ARMMAN), eye care (Visilant), education (CSF), agriculture (Garuda) and livelihoods (Karya, The/Nudge MSMEs) (T2/T3).",
+          "source": "https://blog.google/intl/en-in/company-news/outreach-initiatives/leading-the-change-how-ai-innovators-are-driving-social-impact-in-india/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Each accelerator organization receives 'six months of pro bono help from Google employees, technical training, and Google Cloud credits' (T3).",
+          "source": "https://blog.google/intl/en-in/company-news/outreach-initiatives/leading-the-change-how-ai-innovators-are-driving-social-impact-in-india/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0.5,
+          "evidence": "Cohort and grantee names are published only in scattered blog announcements. No consolidated grantee list was found.",
+          "source": "https://blog.google/company-news/outreach-and-initiatives/google-org/generative-ai-accelerator-cohort-2025/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Makes large catalytic grants, e.g. INR 85 cr to Wadhwani AI and a reported USD 15M to The/Nudge. Multi-year or unrestricted terms are not stated (T2 media).",
+          "source": "https://startuptalky.com/news/google-org-15-mn-the-nudge-msme-ai/"
+        },
+        {
+          "attribute": "10 Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Gave USD 4M to Central Square Foundation 'to promote responsible AI awareness across India's educational ecosystem'. Also funds the government AI Centres of Excellence (T2/T3).",
+          "source": "https://blog.google/intl/en-in/company-news/outreach-initiatives/powering-indias-ai-progress/"
+        }
+      ],
+      "total": 8.5,
+      "summary": "Strong match (8.5/10). An AI-first funder that is very active in India (ARMMAN, Visilant, Wadhwani AI, CSF, Karya, The/Nudge) and pairs grants with pro bono engineering. Weaker points: no consolidated public grantee list, a mix of early and established grantees, and grant terms (multi-year or unrestricted) not stated. Some figures come from T2 media and should be confirmed before outreach."
+    },
+    {
+      "name": "Atlassian Foundation",
+      "website": "https://www.atlassianfoundation.org",
+      "hq": "Sydney, Australia (no India office found)",
+      "type": "Corporate tech foundation (Pledge 1%), funds education non-profits",
+      "portfolio_url": "https://www.atlassianfoundation.org/Education-partners",
+      "portfolio_public": "Yes. The Education partners page names about 23 partners, including India-linked Mantra4Change, American India Foundation, British Asian Trust (LiftEd) and Room to Read.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "2026 open call for 'Registered nonprofits globally', up to USD 1M per partnership over two years (T3).",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Partners include Mantra4Change (AI literacy for 460,000+ adolescents in 2 Indian states), American India Foundation (Digital Equalizer) and LiftEd via British Asian Trust (4M Indian children). It has no India office (T3).",
+          "source": "https://www.atlassianfoundation.org/Education-partners"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Focus is 'evolving education in the AI era', and partners include CodeAI and Raspberry Pi. The call says it is 'not about AI for AI's sake', so the foundation is education-first rather than tech-first (T3).",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Gave seed funding to IFFEd, but most partners are established (Room to Read, Teach For All, AIF). The call sets no stage requirement and favours existing collaborations (T3).",
+          "source": "https://www.atlassianfoundation.org/Education-partners"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 1,
+          "evidence": "Backs outcomes-based models: the Education Outcomes Fund ('tied to measurable results') and the LiftEd outcomes coalition. It reports reach figures, e.g. Room to Read 740,000+ children (T3, plus T2 LiftEd release).",
+          "source": "https://ei.study/wp-content/uploads/2024/01/LiftEd-launch-press-release_FINAL-1.pdf"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Education for disadvantaged learners, plus crisis response. Narrow, but it falls within the rubric's sectors (T3).",
+          "source": "https://www.atlassianfoundation.org/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Partners receive 'free Atlassian tools and teamwork expertise', a peer learning cohort and employee volunteering (T3).",
+          "source": "https://www.atlassian.com/foundation/how-we-work"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "The Education partners page lists partners by name with a description of each project (T3).",
+          "source": "https://www.atlassianfoundation.org/Education-partners"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Grants run up to 2 years (USD 1M), and Room to Read has been supported for 'over 16 years'. Unrestricted terms are not stated (T3).",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        },
+        {
+          "attribute": "10 Responsible AI / DPG / tech-for-good",
+          "score": 0.5,
+          "evidence": "Applicants using AI must 'address risks and safeguards', and it funds AI literacy work. There is no explicit responsible-AI or DPG programme (T3).",
+          "source": "https://www.atlassian.com/blog/company-news/atlassian-foundation-open-call-for-proposals-2026"
+        }
+      ],
+      "total": 8.5,
+      "summary": "Strong match (8.5/10). A tech-company foundation with a public partner list, multi-year grants of up to USD 1M, tools and mentoring support, and several India education partners (Mantra4Change, AIF, LiftEd). Limits: it funds education only, it is not specifically tech-first or early-stage, and it has no India office. The 2026 call closed on 30 Oct 2026, with outcomes due 31 Mar 2027."
+    },
+    {
+      "name": "Agami",
+      "website": "https://agami.in",
+      "hq": "India (exact HQ not verified)",
+      "type": "Indian non-profit justice-innovation platform; runs the Agami Prize, a cash prize with mentorship",
+      "portfolio_url": "https://agami.in/prize#past-winners",
+      "portfolio_public": "Yes. The prize page lists past winners from 2018 to 2022. A prize archive page exists, but its content did not render in the fetch.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 0.5,
+          "evidence": "Agami Prize: INR 30 lakh pool, two winners at INR 5 lakh each, open to for-profits, not-for-profits, hybrids and unregistered entities. These are small prize payments, not a grant programme (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Initiatives must be 'based in India, with India as an important target area' (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Anchors OpenNyAI (AI for justice), ODR and DPG missions, but the prize covers law and justice innovation broadly and is not tech-only (T3).",
+          "source": "https://agami.in"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 1,
+          "evidence": "Initiatives must be 'new or early-stage and less than 3 years old'. Agami calls it its 'flagship prize for early stage justice innovation' (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Has scale-oriented missions (ODR, PUCAR, 'dispute types as a unit of change'), but no explicit evidence or measurement standard for prize winners (T3).",
+          "source": "https://agami.in"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Justice, law and dispute resolution, plus ecological justice (Praani) (T3).",
+          "source": "https://agami.in"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Two-day in-person mentorship and masterclasses, a showcase at Justicemakers Mela, and the Agamishaala learning programme (about 150 alumni) (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "The prize page has a 'See past winners' section listing winners from 2018 to 2022 (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "The one-off cash prize is catalytic and effectively flexible, but it is small and not multi-year (T3).",
+          "source": "https://agami.in/prize"
+        },
+        {
+          "attribute": "10 Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Its mission references digital public goods, and it anchors OpenNyAI, an AI ecosystem for justice (T3).",
+          "source": "https://agami.in"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Good match on character (8/10): India-only, early-stage (under 3 years), strong community and mentoring, a public winners list, and active in DPG and AI-for-justice work. Its capital is small (INR 5 lakh prizes), it covers justice only, and it is a non-profit ecosystem builder rather than a grantmaker. All evidence is T3 from its own site, and the prize page gives conflicting 2026-27 application dates."
+    },
+    {
+      "name": "A.T.E. Chandra Foundation",
+      "website": "https://atecf.org",
+      "hq": "Mumbai, India (not verified on site)",
+      "type": "Indian non-CSR family foundation (Archana and Amit Chandra, A.T.E. Group), founded 2013",
+      "portfolio_url": "https://www.atecf.org/capacity-building",
+      "portfolio_public": "Partly. Focus-area pages show partner sections (logos and programmes), but there is no consolidated, scannable grantee list. A Bridgespan profile and its fundraising white paper (11 NGOs) name some partners.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "'ATECF enters into multiyear partnerships with nonprofit partners across its portfolio' (T2, Bridgespan 2024). Its site calls it 'one of India's largest non-CSR philanthropies' (T3).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/ate-chandra-foundation"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Works only in India: water security across 11 states, plus capacity building and urban systems change (T3).",
+          "source": "https://www.atecf.org/our-work"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Uses technology as an enabler: the CLART GIS tool, open-source templates, and the Capacity pillar's 'invest in people, systems, and technology'. It is not a tech-first funder (T3).",
+          "source": "https://www.atecf.org/our-work"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Bridgespan says it 'works with established nonprofit partners and starts with one-year grants' (T2). Its site mentions 'backing high-potential innovations' (T3). Mostly established organizations.",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/ate-chandra-foundation"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 1,
+          "evidence": "Mission is to 'transform lives at scale'. Its water model scaled to 1M+ villagers in 61 districts, and it 'places an intentional focus on measuring the effectiveness of those solutions' (T2/T3).",
+          "source": "https://www.atecf.org/our-work"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Water and agriculture (livelihoods), urban systems, capacity building, plus earlier education and health (T3).",
+          "source": "https://www.atecf.org/about"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Capacity building is a core pillar: 15 leadership programmes reaching about 2,000 leaders and 1,500 NGOs, plus a CB Resource Hub (T3).",
+          "source": "https://www.atecf.org/capacity-building"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0.5,
+          "evidence": "Partner sections appear on focus-area pages, but there is no full grantee list (T3).",
+          "source": "https://www.atecf.org/capacity-building"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Multi-year partnerships and 3-year capacity-building support. 'All in' funding gives partners flexibility to allocate core costs. Profiled as a Pay-What-It-Takes funder (T2).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/ate-chandra-foundation"
+        },
+        {
+          "attribute": "10 Responsible AI / DPG / tech-for-good",
+          "score": 0.5,
+          "evidence": "Funds ecosystem platforms (GiveIndia, India Development Review) and lists 'Open-source Tools' in its 2020+ strategy. No responsible-AI or DPG engagement found (T2/T3).",
+          "source": "https://www.atecf.org/about"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Match (8/10). The closest analogue to Koita Foundation: an India-only family foundation offering multi-year, core-cost-friendly funding, with deep capacity building and a scale focus. It is weaker on tech-first and AI work, mostly backs established NGOs, and has no consolidated public grantee list. HQ city is not verified on its site."
+    },
+    {
+      "name": "Wadhwani Foundation",
+      "website": "https://wadhwanifoundation.org",
+      "hq": "Not verified (site blocked automated access); India programmes are run by Indian not-for-profit entities (NEN, SDN)",
+      "type": "Diaspora tech-founder philanthropy, mainly an operating foundation; grantmaking via Wadhwani Charitable Foundation for innovation and research",
+      "portfolio_url": "",
+      "portfolio_public": "No. No public grantee list was found. Partner pages (seen only in search snippets) list universities, government bodies and implementers. The site returned a Cloudflare challenge (403) and was not bypassed.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 0.5,
+          "evidence": "Mostly runs its own programmes. Innovation and research are 'supported through philanthropic grantmaking by the Wadhwani Charitable Foundation'. It gave USD 1M in COVID grants to 10 NGOs in 2021 (T3, search snippets).",
+          "source": "https://wadhwanifoundation.org/2021/05/17/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Has an India region and runs Indian programmes (entrepreneurship, skilling, Government AI) through Indian not-for-profit entities (T3, search snippets).",
+          "source": "https://wadhwanifoundation.org/initiatives/government-ai/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 1,
+          "evidence": "Runs Wadhwani Government AI and the Center for Government Digital Transformation's AI Champion programme. Its founders set up Wadhwani AI, a non-profit AI institute, in 2018 (T3, plus T2 Wikipedia/media).",
+          "source": "https://wadhwanifoundation.org/initiatives/government-ai/"
+        },
+        {
+          "attribute": "4 Backs early/growth-stage young orgs",
+          "score": 0.5,
+          "evidence": "Supports startups and SMEs through its entrepreneurship programmes, not young non-profits. Wadhwani AI was founder-created (T2).",
+          "source": "https://en.wikipedia.com/wiki/Wadhwani_Institute_for_Artificial_Intelligence"
+        },
+        {
+          "attribute": "5 Scale & evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Has national-scale government platforms, but its evidence and measurement approach could not be verified because the site was blocked.",
+          "source": "https://wadhwanifoundation.org/initiatives/government-ai/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Covers skilling and jobs (livelihoods), entrepreneurship and government (governance). Health and agriculture are covered through Wadhwani AI (T2/T3).",
+          "source": "https://wadhwanifoundation.org/initiatives/government-ai/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Mentoring and capability programmes for entrepreneurs and public-sector leaders (NEN, SDN, AI Champion programme) (T3, search snippets).",
+          "source": "https://wadhwanifoundation.org/pt/ai-champion-ai-enabler-program"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0,
+          "evidence": "No public grantee list found.",
+          "source": "https://wadhwanifoundation.org/region/india/page/9/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Catalytic in anchoring Wadhwani AI. Grant terms for outside grantees are not published.",
+          "source": "https://en.wikipedia.com/wiki/Wadhwani_Institute_for_Artificial_Intelligence"
+        },
+        {
+          "attribute": "10 Responsible AI / DPG / tech-for-good",
+          "score": 1,
+          "evidence": "Created Wadhwani AI (AI for social good, a Partnership on AI partner) and runs government AI capacity programmes (T2).",
+          "source": "https://old.partnershiponai.org/partners/the-wadhwani-institute-for-artificial-intelligence/"
+        }
+      ],
+      "total": 7.0,
+      "summary": "Borderline match (7/10). Very strong on India, tech, AI and the tech-for-good ecosystem, but it is mainly an operating foundation that runs its own programmes. Grants to outside non-profits are limited (some innovation grants via WCF, plus 2021 COVID grants) and no grantee list is public, so it is a weak source of portfolio leads. Its site blocked automated access, so evidence comes from search snippets and third-party sources. Wadhwani AI (a separate non-profit) is a likely candidate in its own right."
+    }
+  ]
+}

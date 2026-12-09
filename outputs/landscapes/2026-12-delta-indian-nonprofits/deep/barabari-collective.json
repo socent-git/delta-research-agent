@@ -1,0 +1,101 @@
+{
+  "name": "Barabari Collective (legal entity: Barabari Collective Social Welfare Foundation)",
+  "website": "https://barabaricollective.org/",
+  "one_liner": "Hyderabad Section 8 non-profit offering tech, design and data skilling, freelancing (earn-as-you-learn) and placement for low-income graduates of Tier 2/3 government degree colleges, delivered through Telangana government partnerships and its own GPT-4-based edtech tools.",
+  "hq": "Banjara Hills, Hyderabad, Telangana; also a team in Mumbai (careers page)",
+  "sector": "Employability and skilling / future of work (Schedule VII items (ii) and (iii))",
+  "product": "Three verticals. (1) Higher education: elective and certificate courses (web dev, UI/UX, data analytics, AI tools) built into government colleges, plus teacher training. The site says this runs with Telangana's Commissionerate of Collegiate Education (CCE), TASK and DEET. (2) EdTech: in-house LLM tools. Samvaad Sathi is a voice-based interview and workplace-communication coach. Code Guru is an async AI LMS with AI assignment evaluation and a doubt-solving bot. Sampark Sathi is a WhatsApp bot. The site lists ChatGPT-4 as the model. (3) Work: a freelance and placement arm. Students build paid client projects, for example tools for the NGOs Save Our Strays and I Am Wellbeing and for the startup Raithan. Sources: https://barabaricollective.org/re-inventing-edtech/ , https://barabaricollective.org/re-inventing-higher-education/ , https://barabaricollective.org/re-inventing-work/",
+  "tech_first": {
+    "status": "Tech-building: the team builds substantial AI edtech in-house (Samvaad Sathi, Code Guru, Sampark Sathi) and runs an active GitHub organisation, but the core delivery is still in-person college skilling and placement.",
+    "finding": "Real build signals: (a) The 'Barabari-Project' GitHub organisation has 28 repositories. These include Samvad-Sathi-AI (Jupyter, updated Nov 2025), Samvaad-Saathi-Frontend (TypeScript, updated 28 Apr 2026) and client builds such as Raithan-Backend, Sampoorna-Shiksha-Admin-Portal-Backend, Sitara-Akka-Resource-Sharing-Tool-Backend and Save-Our-Strays-Donation-Recipe-Tool. (b) The product pages name builders for each tool (a Backend Lead & ML Developer, a Frontend Lead, a Full Stack Developer and an EdTech Developer) and describe features such as profile-specific interview simulation, speech-competency feedback and AI assignment grading. (c) The staff list includes a Product Manager and a Software Engineer, and the careers page lists EdTech roles. Limits: the AI tools wrap ChatGPT-4 rather than proprietary models. The Samvaad Sathi tool URL (samvaad-sathi.barabaricollective.org) did not resolve when tested on 2026-12-07, so I could not confirm the tool is live. Most delivery is human-led cohorts in colleges and TASK centres.",
+    "sources": [
+      "https://github.com/Barabari-Project",
+      "https://barabaricollective.org/re-inventing-edtech/",
+      "https://barabaricollective.org/",
+      "https://barabaricollective.org/careers/"
+    ]
+  },
+  "tested": {
+    "status": "Partial",
+    "finding": "The program is live and runs through government channels, but reach figures are self-reported and contradict each other. There is no independent evaluation. Own-site counters (T3, read 2026-12-07): the home page says 3 states, 180+ youth trained, 45 freelancing clients and 112 students placed. The higher-education page says 2,000+ students placed, 3,000+ trained, 67 colleges onboarded and 275 teachers trained. The edtech page says 10k+ active learners, 100+ graduates in senior tech roles and 30+ alumni-funded startups. These do not reconcile. The 30+ alumni-funded startups claim is implausible for an organisation incorporated in 2023. A Nov 2026 LinkedIn post by the CEO cites 500+ graduates. The site says the CCE Telangana partnership 'is set to deliver 500 employment outcomes over the next two years'. My searches did not find the CCE MoU independently (no government circular or media report), although Telangana govt, TASK, DEET and Tribal Welfare logos appear as collaborators. Recent LinkedIn posts (Nov 2026) show live cohorts at Sarojini Naidu Vanita Maha Vidyalaya, Andhra Mahila Sabha and a TASK centre in Peddapalli (~60 learners), plus named placements. Third-party validation that is not reach data: an ACT Grants tech-first grant (Jul 2025, T2) and SVP India investee status from Apr 2025 (T2).",
+    "sources": [
+      "https://barabaricollective.org/",
+      "https://barabaricollective.org/re-inventing-higher-education/",
+      "https://barabaricollective.org/re-inventing-edtech/",
+      "https://barabaricollective.org/collaborate/",
+      "https://www.linkedin.com/company/the-barabari-collective/",
+      "https://india.entrepreneur.com/news-and-trends/act-awards-inr-143-cr-in-grants-to-boost-tech-first-social/494567",
+      "https://svpindia.org/investees/barabari-collective/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "No evidence",
+    "finding": "It uses AI: its LLM products are built on ChatGPT-4, Samvaad Sathi records and scores student speech, and Code Guru grades assignments with AI. I found no AI principles, privacy policy, consent terms, bias or safety evaluation, or responsible-AI partnership. /privacy-policy, /privacy and /terms on the site all return 404, and neither the home page nor the edtech page mentions privacy. The voice tool was unreachable, so any in-app consent flow could not be checked. Some code is public on GitHub, but those are org repositories, not an openness commitment.",
+    "sources": [
+      "https://barabaricollective.org/re-inventing-edtech/",
+      "https://barabaricollective.org/privacy-policy/",
+      "https://github.com/Barabari-Project"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "It builds tech in-house: GPT-4-based edtech tools plus a 28-repo GitHub org. Testing is only Partial because the live government-college program reports inconsistent, unverified numbers and has no evaluation. It uses AI on student data with no public responsible-AI or privacy evidence. This is not 'Strong' because the reach claims do not reconcile and there is no privacy or AI-ethics policy.",
+  "founders": [
+    {
+      "name": "Harihar Menon (MCA name: Harihar G Menon)",
+      "role": "Founder and CEO; director of Barabari Collective Social Welfare Foundation",
+      "linkedin": "https://www.linkedin.com/in/harihar-menon/",
+      "background": "The site lists him as CEO, under 'Founders' and on the Advisory Board. Registry aggregators list him as one of two directors since incorporation (19 Apr 2023). A LinkedIn-derived aggregator (T4) gives his headline as 'The Barabari Collective | Nudge Incubator | Entrepreneur-in-Residence, Circle India | BITS Pilani'. A second scraped profile with the same name says 'SWE @JioSaavn | CS'21 @ BITS Goa | Amazon | Groww | Walmart'. That is probably him (a software engineer who became a social entrepreneur), but the same aggregator also shows a stale 'Software Engineer at Jio' and I could not confirm the match. Unverified. Namesake warning: he is NOT Hari Menon, the BigBasket co-founder (BITS 1983), who also shows up in BITS and Nudge searches.",
+      "full_time": "Likely",
+      "full_time_evidence": "He is CEO and the organiser of the org's Give.do fundraisers (harihar@barabaricollective.org). In Nov 2026 he posted a hiring call for a Branding & Communications Manager. The aggregator headline lists only Barabari-linked roles: Nudge Incubator and EIR at Circle India, which is itself a listed supporter. I could not read his LinkedIn profile directly.",
+      "sources": [
+        "https://barabaricollective.org/",
+        "https://give.do/fundraisers/enable-500-low-income-female-learners-to-build-high-growth-tech-data-and-design-careers",
+        "https://company.vakilsearch.com/barabari-collective-social-welfare-foundation/U88900TS2023NPL172104",
+        "https://weekday.works/people/harihar-menon-harihar-menon",
+        "https://www.linkedin.com/company/the-barabari-collective/"
+      ]
+    },
+    {
+      "name": "Karthik Krishnakumar",
+      "role": "Co-founder (per Dealroom); CFO on the org website",
+      "linkedin": "https://www.linkedin.com/in/karthik-krishnakumar/",
+      "background": "The site lists him as CFO. Dealroom (T4, partly AI-generated summary) names him as co-founder with Harihar Menon. He is NOT on the MCA director list, which per aggregators is Harihar G Menon and Gauri G Menon. I found no public education or prior-role details. His LinkedIn could not be read and no search snippet was found.",
+      "full_time": "Unclear",
+      "full_time_evidence": "The only evidence is the CFO title on the team page. He is not a director, and nothing public shows whether he works full-time.",
+      "sources": [
+        "https://barabaricollective.org/",
+        "https://app.dealroom.co/companies/the_barabari_collective"
+      ]
+    }
+  ],
+  "contact": "info@barabaricollective.org (site footer); CEO harihar@barabaricollective.org (listed publicly on Give.do fundraiser); org line/WhatsApp +91 8639322365 (published org number); contact form at https://barabaricollective.org/collaborate/",
+  "funding_backers": "ACT Grants (grant in the Jul 2025 tech-first round; 5 grantees shared INR 1.43 cr, no per-grantee amount given). SVP India investee from Apr 2025 and Fast Pitch 2025 presenter. The/Nudge Incubator cohort N/11. Logos on the site also show UnLtd India, NSRCEL-IIMB, Circle India, Medha, Umeed, New Ventures Capital, Digital Equity, Go Girl, Asude, the Telangana govt, TASK, DEET and Tribal Welfare. Give.do lists 80G status and 3 campaigns (a INR 50 lakh goal for 500 women learners). Earned income comes from freelance client projects. Sources: https://india.entrepreneur.com/news-and-trends/act-awards-inr-143-cr-in-grants-to-boost-tech-first-social/494567 , https://svpindia.org/investees/barabari-collective/ , https://www.thenudge.org/portfolio/barabari-collective/ , https://give.do/ngos/barabari-collective-social-welfare-foundation",
+  "team_size": "About 11 staff on the website team list (CEO, CFO, partnerships lead, program manager, PM, software engineer, comms, 4 code coaches). LinkedIn shows 11-50, with 32 employees linked (Dec 2026).",
+  "reach_metrics": "Self-reported and inconsistent: 3 states (Telangana, Maharashtra, Karnataka). Home page: 180+ trained, 112 placed, 45 freelance clients. Higher-ed page: 3,000+ trained, 2,000+ placed, 67 colleges, 275 teachers. EdTech page: 10k+ active learners. CEO's Nov 2026 post: 500+ graduates. Cohort demographics: 75% non-men, 81% from families earning under INR 2 lakh/yr, 42% first-generation graduates. CCE Telangana target: 500 employment outcomes over 2 years.",
+  "recent_activity": "LinkedIn company page (read 2026-12-07) shows posts within the last 1-3 weeks: the 'Campus by Campus #8-#10' cohort series, placements at FindingRoots, YSK Info Tech and Bower School, and a CEO hiring post. A Global Shapers AI masterclass on 21 Nov 2026 was reposted. The careers page has 4 open roles. The site copyright is 2026. Last GitHub update seen: 28 Apr 2026.",
+  "red_flags": [
+    "Reach numbers conflict across the org's own pages (112 vs 2,000+ placed; 180 vs 3,000+ trained), and '30+ funded startups by alumni' is implausible for a 2023-incorporated organisation. Get audited figures before relying on them.",
+    "Age nuance: LinkedIn says founded 2022, and the Section 8 company was incorporated 19 Apr 2023 (CIN U88900TS2023NPL172104, per aggregators). The org earlier traded as 'The Barabari Project' (GitHub, X handle). I found no evidence of a start before 2016, so L2 age is safe.",
+    "No privacy policy or AI-ethics statement, while the AI tools collect student voice and assignment data and use a third-party LLM (GPT-4).",
+    "The flagship AI tool URL (samvaad-sathi.barabaricollective.org) did not resolve on 2026-12-07.",
+    "Governance: per aggregators the MCA directors are Harihar G Menon and Gauri G Menon (shared surname, possibly family), and the listed co-founder/CFO Karthik Krishnakumar is not a director. The site's 'Leadership' and 'Advisory Board' sections list only the CEO, and placeholder 'Lorem ipsum' text is still live on several pages.",
+    "My searches did not independently confirm the CCE Telangana partnership (no government circular or news found). It rests on the org's own claims and logos."
+  ],
+  "insights": [
+    "It is already in The/Nudge network: Barabari went through The/Nudge Incubator (cohort N/11), and The Nudge Institute's logo is on its site. If The Delta sits within or alongside The/Nudge, check prior-cohort eligibility and contact existing relationship holders before cold outreach.",
+    "The model has shifted from a freelancing agency (Nudge/ACT descriptions of earn-as-you-learn freelancing) to a government-integrated, AI-edtech 'future of work' system. The pitch now asks other states to replicate the Telangana CCE model, so a scale-up incubator offer fits better than early-stage support.",
+    "Its clearest gaps are where The Delta could add value: responsible-AI and privacy policy for its GPT-4 voice and grading tools, and a single consistent impact-measurement framework. Both would also help with future government and CSR diligence. The 28-repo GitHub org, including student-built client tools for NGOs, shows real engineering capacity to build on."
+  ],
+  "level2plus": {
+    "not_incubator": "Pass: it runs its own skilling, placement and edtech programs.",
+    "schedule_vii": "Pass: (ii) employment-enhancing vocational skills / livelihood enhancement; (iii) reducing inequalities for economically backward groups (81% of cohort from families earning under INR 2 lakh).",
+    "age": "Pass: founded 2022 (LinkedIn), incorporated 2023-04-19 (registry aggregators)."
+  },
+  "source_tiers": {
+    "T1": ["https://company.vakilsearch.com/barabari-collective-social-welfare-foundation/U88900TS2023NPL172104 (MCA data via aggregator; thecompanycheck/falconebiz show the same CIN in search snippets, but pages returned 403)"],
+    "T2": ["https://india.entrepreneur.com/news-and-trends/act-awards-inr-143-cr-in-grants-to-boost-tech-first-social/494567", "https://svpindia.org/investees/barabari-collective/", "https://www.thenudge.org/portfolio/barabari-collective/", "https://www.actgrants.in/portfolio"],
+    "T3": ["https://barabaricollective.org/", "https://www.linkedin.com/company/the-barabari-collective/", "https://github.com/Barabari-Project", "https://give.do/ngos/barabari-collective-social-welfare-foundation"],
+    "T4": ["https://app.dealroom.co/companies/the_barabari_collective", "https://weekday.works/people/harihar-menon-harihar-menon"]
+  },
+  "assessed_on": "2026-12-07"
+}

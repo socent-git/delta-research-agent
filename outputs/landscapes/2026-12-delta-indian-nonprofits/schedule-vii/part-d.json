@@ -1,0 +1,95 @@
+[
+  {
+    "org": "The Nature Conservancy (TNC India / TNCC)",
+    "deep_file": "the-nature-conservancy-tnc.json",
+    "previous": "Pass (flagged: secondary area)",
+    "verdict": "Pass (flagged: secondary area)",
+    "items": ["(i)", "(ii)"],
+    "other_items": ["(iv) environment, ecological balance, conservation of natural resources"],
+    "primary_program": "Science-led conservation, restoration, freshwater and clean-energy siting in India; flagship PRANA no-burn/regenerative agriculture in Punjab",
+    "beneficiaries": "Ecosystems and wildlife first; secondarily Punjab smallholder farmers and machinery service providers (PRANA), forest/tribal communities in Meghalaya, Nagaland and central India",
+    "share_in_i_iii": "~25-35% (PRANA is 1 of 4 India priorities; livelihood pilots inside 2 others); unknown for the TNCC Section 8 entity alone",
+    "reasoning": "TNC India's four priorities are conservation and clean-energy work (iv), but PRANA reached 370,802 farmers with crop diversification for 'improved livelihoods', solar-pump power sales that turn water saving 'into a source of income', and stubble-burning cuts that reduce air pollution, which counts as livelihood (ii) and preventive health (i) under the calibration [1][2][3]. Community programmes also pilot 'conservation-aligned livelihood models' and put wild edibles into school mid-day meals [1]. Caveat: the deep profile found PRANA is delivered by the for-profit NCIS under a grant to TNC (US), not by the Section 8 TNCC, whose own site features only conservation stories, so the (i)/(ii) share for the entity that would apply is uncertain [4][5].",
+    "confidence": "medium",
+    "sources": [
+      {"n": 1, "url": "https://www.nature.org/en-us/about-us/where-we-work/india/our-priorities/", "tier": "T3", "date": "undated", "evidence": "Four priorities: landscape restoration (incl. 'piloting conservation-aligned livelihood models'), NER community conservation (wild edibles in mid-day meals, ecotourism), PRANA (solar pump power 'turns saving water into a source of income'), clean energy transition"},
+      {"n": 2, "url": "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/prana/", "tier": "T3", "date": "2025-03", "evidence": "370,802 farmers adopted no-burn practices; diversification 'has meant improved livelihoods'; 'significant reductions in air pollution'; burning harms 'human health'"},
+      {"n": 3, "url": "https://www.bain.com/fr/careers/impact-stories/prana/", "tier": "T2", "date": "undated", "evidence": "Bain impact story: 'Helping PRANA reduce Northern India's air pollution while helping farmers' (smog from stubble burning)"},
+      {"n": 4, "url": "https://www.tncindia.in/", "tier": "T3", "date": "2026", "evidence": "TNCC homepage features community-led conservation (Meghalaya), Bandhavgarh elephants, renewable energy on degraded land; no farmer-income, health or water programme described"},
+      {"n": 5, "url": "https://www.conservationgateway.org/collections/land/seeds-of-change-the-implementation-story-of-prana/", "tier": "T3", "date": "2026-08", "evidence": "PRANA 2022-2026 implementation report: four-year Punjab initiative helping 370,000+ farmers adopt no-burn practices, last-mile barriers, payments for verified outcomes"}
+    ]
+  },
+  {
+    "org": "Transforming Rural India Foundation (TRI)",
+    "deep_file": "transforming-rural-india-foundation.json",
+    "previous": "Pass",
+    "verdict": "Pass",
+    "items": ["(i)", "(ii)", "(iii)"],
+    "other_items": ["(x) rural development"],
+    "primary_program": "Embedded systems-change support to government (DAY-NRLM Lakhpati Didi, Panchayati Raj, health) to lift women's livelihoods and incomes in India's poorest villages",
+    "beneficiaries": "Women's self-help groups, smallholder farmers, students and families in the 'bottom 100,000 villages living in extreme poverty' across 8 states / 20,399 villages",
+    "share_in_i_iii": "~90%+ of programmes (health & nutrition, primary education, farm prosperity, jobs & enterprises, gender & inclusion; local governance is the main exception)",
+    "reasoning": "TRI's practice areas are health & nutrition, primary education, farm prosperity, jobs & enterprises and gender & inclusion for people in villages 'living in extreme poverty', which are squarely items (i)-(iii) [1][2]. Independent records confirm the focus: a Gates grant 'to improve the poor women's access to social and economic programs ... through collective action and convergence' and Stanford's description of serving 'the most impoverished rural communities' [3][4]. It works through government (NRLM Lakhpati Didi, NCD screening for 6 lakh people under Mission Anandi), which counts under the calibration because end beneficiaries and content are (i)-(iii) [2].",
+    "confidence": "high",
+    "sources": [
+      {"n": 1, "url": "https://www.trif.in/", "tier": "T3", "date": "2026", "evidence": "'The people of the bottom 100,000 villages live in extreme poverty'; practice areas Health & Nutrition, Primary Education, Farm Prosperity, Jobs & Enterprises, Gender & Inclusion; 8 states, 20,399 villages"},
+      {"n": 2, "url": "https://www.trif.in/TRI-Annual-Report-2025-26/TRI-Annual-Report-2025-26.pdf", "tier": "T3", "date": "2026", "evidence": "FY26 annual report (via deep profile): Lakhpati Didi support with MoRD/DAY-NRLM, Mission Anandi NCD screening of 6 lakh people, ~Rs 105.7 crore programme spend"},
+      {"n": 3, "url": "https://www.gatesfoundation.org/about/committed-grants/2021/09/inv-032298", "tier": "T2", "date": "2021-10", "evidence": "USD 2,260,440 'to improve the poor women's access to social and economic programs in India through collective action and convergence'"},
+      {"n": 4, "url": "https://impact.stanford.edu/organization/transform-rural-india-foundation", "tier": "T2", "date": "undated", "evidence": "Helps 'the most impoverished rural communities in India' get 'the means, skills, and understanding' to transform their lives"}
+    ]
+  },
+  {
+    "org": "Dor Education Foundation (India Leaders for Social Sector, ILSS)",
+    "deep_file": "dor-education-foundation.json",
+    "previous": "Flag: outside (i)-(iii)",
+    "verdict": "Flag: outside (i)-(iii)",
+    "items": [],
+    "other_items": ["none clearly; social-sector capacity building / leadership development (outside Schedule VII)"],
+    "primary_program": "Cohort leadership, fundraising, board-governance, people-practice and AI/digital-transformation programmes for social-sector professionals and NGOs",
+    "beneficiaries": "Mid-to-senior professionals (often corporate-to-nonprofit transitioners) and social purpose organisations; communities only indirectly via alumni organisations",
+    "share_in_i_iii": "~0% direct; all programmes serve sector professionals/NGOs",
+    "reasoning": "Every ILSS programme (Leadership, Fundraising, People Practices, Emerging Women's Leadership, Board Governance, ANLM, AI & Digital Transformation) targets sector leaders or NGOs, and the site describes no programme serving poor or disadvantaged people directly [1]. Give.do tags it 'Skill Development', 'Education' and 'Women Empowerment', but its stated goal is reaching '5000+ mid to senior leaders and 1000+ Social Purpose Organizations', so the skilling is professional leadership development, which the calibration places outside (i)-(iii) [2]. The 'Emerging Women's Leadership' track is the closest link to (iii), but it trains sector professionals, not socially or economically backward women [1].",
+    "confidence": "high",
+    "sources": [
+      {"n": 1, "url": "https://indialeadersforsocialsector.com/", "tier": "T3", "date": "2026", "evidence": "Programmes all for leaders/professionals/SPOs; 1,300+ alumni, 950+ organisations benefitted; '5000+ alumni across 1000+ nonprofits' by 2030"},
+      {"n": 2, "url": "https://give.do/discover/19BS/india-leaders-for-social-sector-ilss/", "tier": "T2", "date": "undated", "evidence": "Mission 'to be the ecosystem enabler for the social sector in India'; sectors Skill Development, Education, Women Empowerment; target 5000+ mid to senior leaders and 1000+ SPOs"},
+      {"n": 3, "url": "https://www.tribuneindia.com/news/business/a-partnership-for-change-ilss-and-koita-foundation-join-efforts-to-accelerate-digital-transformation-in-indias-social-sector", "tier": "T2", "date": "2025-02", "evidence": "Koita Centre for Digital Transformation launched to build NGO digital capacity (sector capacity building, not direct service)"}
+    ]
+  },
+  {
+    "org": "Foundation for Accelerating Philanthropy (Accelerate Indian Philanthropy)",
+    "deep_file": "foundation-for-accelerating-philanthropy.json",
+    "previous": "Flag: outside (i)-(iii)",
+    "verdict": "Flag: outside (i)-(iii)",
+    "items": [],
+    "other_items": ["none; philanthropy infrastructure (outside Schedule VII)"],
+    "primary_program": "Peer network, pro bono giving roadmaps, knowledge reports and convenings for Indian philanthropists (UHNIs); Accelerate India Pledge",
+    "beneficiaries": "Ultra-high-net-worth individuals and families; no direct beneficiary programme",
+    "share_in_i_iii": "~0% direct",
+    "reasoning": "AIP describes itself as 'a peer network set up by philanthropists, for philanthropists', and its four pillars (networks, knowledge resources, bespoke giving plans, thought leadership) all serve UHNI donors [1][2]. An independent interview confirms it is sector-agnostic, does not hold funds for disbursal, and runs no direct beneficiary programmes [2]. That is pure philanthropy infrastructure, which the criteria place explicitly outside (i)-(iii).",
+    "confidence": "high",
+    "sources": [
+      {"n": 1, "url": "https://www.indianphilanthropy.org/", "tier": "T3", "date": "undated", "evidence": "'a peer network set up by philanthropists, for philanthropists'; mission 'To build a vibrant network by and for philanthropists'"},
+      {"n": 2, "url": "https://thecsruniverse.com/articles/strengthening-philanthropic-potential-accelerate-indian-philanthropy-s-approach-to-strategic-giving", "tier": "T2", "date": "2024-11", "evidence": "Four pillars aimed at UHNIs; sector agnostic; does not hold funds for disbursal; pro bono support to 'give more, give sooner, and give better'"}
+    ]
+  },
+  {
+    "org": "ISEG Foundation (Institute for Sustainability, Employment and Growth)",
+    "deep_file": "iseg-foundation.json",
+    "previous": "Pass (flagged: secondary area)",
+    "verdict": "Pass (flagged: secondary area)",
+    "items": ["(ii)"],
+    "other_items": ["(iv) environment (just energy transition)", "outside Schedule VII: government advisory / think-tank work"],
+    "primary_program": "Advisory and implementation support to NITI Aayog and states: city-region economic master plans for jobs, livelihoods and skilling, plus state energy-transition plans",
+    "beneficiaries": "Direct clients are NITI Aayog and state governments; intended end beneficiaries are job-seekers and workers in city-regions, with a Gates-funded focus on marginalised communities",
+    "share_in_i_iii": "~50% of stated pillars (employment/livelihood vs energy transition), but the (ii) link is indirect via policy plans; no beneficiary counts",
+    "reasoning": "ISEG's stated objectives are 'to create 10 million jobs in India over the next 10 years' and to help 10 states with energy transition, and it supports NITI Aayog on 'employment / livelihood creation / skilling strategies' for Mumbai, Varanasi and Visakhapatnam [1][2]. Its largest funder record is a Gates grant (USD 4.9M, 2025) 'to create sustainable and inclusive livelihoods targeted towards marginalized communities', a plausible livelihood-enhancement (ii) link [3]. It is borderline because the work is consulting-style master planning for governments, with half its focus on energy transition and no reported livelihood outcomes yet, so it passes only with a flag [1][4].",
+    "confidence": "medium",
+    "sources": [
+      {"n": 1, "url": "https://isegfoundation.org/", "tier": "T3", "date": "2026", "evidence": "Site text (JS bundle): objectives 'To create 10 million jobs in India over the next 10 years' and 'To assist 10 Indian states in their energy transition journey'; focus on 'employment / livelihood generation and just energy transition'"},
+      {"n": 2, "url": "https://www.theconvergencefoundation.org/our-work/resource-center/newsletters/road-to-viksit-bharat-runs-through-state-capitals", "tier": "T2", "date": "2026-07", "evidence": "ISEG is 'supporting NITI Aayog and respective states in developing inclusive economic growth and employment, livelihood creation, and skilling strategies'; Bengaluru Statement of Intent"},
+      {"n": 3, "url": "https://www.gatesfoundation.org/about/committed-grants/2025/08/inv-088026", "tier": "T2", "date": "2025-07", "evidence": "USD 4,908,432, 50 months, 'To create sustainable and inclusive livelihoods targeted towards marginalized communities' across agriculture, health, manufacturing and services"},
+      {"n": 4, "url": "https://isegfoundation.org/files/ISEG%20JD%20Project%20Leader.pdf", "tier": "T3", "date": "2025", "evidence": "Describes ISEG as an impact-consulting 'action tank' producing master plans and implementation delivery units in government (per deep profile)"}
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "batch": "reage-007",
+  "rule": "L2.age: registration/incorporation date of the Indian non-profit entity (trust, society, Section 8) on or after 2016-01-01; earlier informal operations and foreign parents do not count; renamed/re-registered continuations and older Indian legal hosts keep the older date.",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "today": "2026-12-07",
+  "notes": "The shared WebSearch budget ran out partway through this batch. The remaining checks used direct fetches of the organizations' own documents and known registry-aggregator pages. Searches were not routed through other engines.",
+  "results": [
+    {
+      "name": "RightWalk Foundation",
+      "website": "https://www.rightwalk.org/",
+      "entity_name": "RightWalk Foundation",
+      "entity_type": "Section 8 company (CIN U74999UP2017NPL093839, Uttar Pradesh)",
+      "registration_date": "2017-06-05",
+      "L2": "Pass",
+      "tier": "T1/T3",
+      "source": "https://give.do/discover/18BQ/rightwalk-foundation/ ; https://www.thecompanycheck.com/company/b/rightwalk-foundation/lgbl9j1bcw3l2pn79 ; https://yourstory.com/socialstory/2022/08/rightwalk-foundation-education-accessible-children",
+      "evidence": "Give.do lists RightWalk as a Section 8 (formerly Section 25) company with registration number U74999UP2017NPL093839; that is a CIN with 2017 as the year. Its 12A, 80G and FCRA numbers are also listed. A search snippet from thecompanycheck (the page itself returned 403) gives the incorporation date as 05 Jun 2017 in Lucknow, which matches the CIN year. YourStory says the founder set it up as a not-for-profit in 2017.",
+      "earlier_operations_note": "The earlier screen dated it to 2014 or earlier from operations. Its own profile counts RTE admissions from 2014, and YourStory says founder Samina Bano previously started Bharat Abhyudaya Foundation and began her RTE 12(1)(c) work before RightWalk existed. That pre-2017 work happened under a different, earlier organization. RightWalk is a new company incorporated in 2017 (the CIN year shows it is not a renamed older company), and it now hosts the work itself, so it passes. Flag: a reviewer may want to confirm that Bharat Abhyudaya Foundation is not the current legal host."
+    },
+    {
+      "name": "SNEHA (Society for Nutrition, Education and Health Action)",
+      "website": "https://snehamumbai.org/",
+      "entity_name": "Society for Nutrition, Education and Health Action (SNEHA)",
+      "entity_type": "Public trust registered under the Maharashtra (Bombay) Public Trust Act, 1950, Reg. No. E-17858 (MUM)",
+      "registration_date": "Before 2008 (registration number E-17858(MUM) is printed in the 2007-08 annual report; founded 1999)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://www.snehamumbai.org/financials/ ; https://snehamumbai.org/wp-content/uploads/2018/11/SNEHA-Annual-Report-2007-08.pdf ; https://give.do/discover/VFH/sneha-society-for-nutrition-education-and-health-action/",
+      "evidence": "SNEHA's financials page says it is registered under the Maharashtra Public Trust Act, 1950, Registration No. E-17858(MUM). Its 2007-08 annual report prints the same entity name and 'Reg. No. E-17858 (MUM)' and says SNEHA was founded in 1999. The same registered entity therefore existed by 2008, well before 2016. Darpan MH/2018/0192945 (2018) is only the date it enrolled on NGO Darpan, not its registration date. The exact registration date was not found.",
+      "earlier_operations_note": "Founded in 1999 by doctors and social workers (own annual report). Nothing suggests it re-registered as a new entity after 2016."
+    },
+    {
+      "name": "The Akanksha Foundation",
+      "website": "https://akanksha.org/",
+      "entity_name": "The Akanksha Foundation",
+      "entity_type": "Society (Societies Registration Act 1860, Maharashtra; MAH/132/91/BOMBAY) and public trust (Bombay Public Trust Act, F-14568)",
+      "registration_date": "1991-04-15",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://archive.nyu.edu/bitstream/2451/44181/2/The-Akanksha-Foundation-Annual-Report-2017-18.pdf ; https://give.do/discover/KPV/the-akanksha-foundation/ ; https://akanksha.org/resources/financials",
+      "evidence": "The audited statements in Akanksha's 2017-18 annual report give 'Registration no: F-14568 dated April 15, 1991'. Give.do lists society registration MAH/132/91/BOMBAY, and its FCRA number is 083780558. Akanksha's financials page confirms registration under the Societies Registration Act 1860 in Maharashtra. All of these point to registration in 1991.",
+      "earlier_operations_note": "Founded in 1990-91 by Shaheen Mistri."
+    },
+    {
+      "name": "Inqui-Lab Foundation",
+      "website": "https://inquilabfoundation.org/",
+      "entity_name": "Inqui-Lab Inventions Foundation (MCA name: INQUILAB INVENTIONS FOUNDATION)",
+      "entity_type": "Section 8 company (CIN U85300TG2017NPL118076, Telangana)",
+      "registration_date": "2017-07-04",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://qorpiq.com/company/inquilab-inventions-foundation/U85300TG2017NPL118076 ; https://give.do/discover/19ZP/inqui-lab-inventions-foundation ; https://inquilabfoundation.org/",
+      "evidence": "The MCA aggregator Qorpiq gives CIN U85300TG2017NPL118076 and an incorporation date of 4 Jul 2017 in Telangana. Its directors include Vivek Piddempally, and Mekin Maheshwari was a director until 2019. Give.do lists 'Inqui-Lab Inventions Foundation' with the same registration number, as a Section 8 company 'Since 2017' with its office in Himayatnagar, Hyderabad. The organization's site footer names the legal entity 'Inqui-Lab Inventions Foundation'. Namesake checked: 'Inqalab Foundation' (Bihar, 2022) is a different entity.",
+      "earlier_operations_note": "The earlier screen had no date. No earlier Indian host entity was found."
+    },
+    {
+      "name": "10bedICU",
+      "website": "https://10bedicu.org/",
+      "entity_name": "eGovernments Foundation (legal host; 10BedICU is an eGov product/program)",
+      "entity_type": "Indian not-for-profit; legal form (trust or company) not confirmed",
+      "registration_date": "Not found (host says it has operated for about 20 years)",
+      "L2": "Unclear",
+      "tier": "T3",
+      "source": "https://10bedicu.org/ ; https://egov.org.in/product/10bedicu/ ; https://egov.org.in/about-us/who-we-are/",
+      "evidence": "10BedICU has no separate legal entity. The 10bedicu.org footer gives the eGovernments Foundation's Bengaluru address as its contact, and eGov's own site lists '10 Bed ICU' as an eGov product with an eGov national program director. Under the hosting rule, the eGovernments Foundation's registration date counts. eGov's site calls it 'a mission-driven, multi-disciplinary not-for-profit' that has worked 'for the last 20 years' (©2024), which points to roughly 2004. The registration date and legal form were not confirmed from a registry, because the search budget ran out. eGov is very likely registered before 2016, which would mean Fail, but this needs a quick MCA or trust-registry check.",
+      "earlier_operations_note": "The 10BedICU project began in March 2021 as an eGov Foundation initiative. The earlier screen dated the parent eGovernments Foundation to about 2003 (not re-verified from a registry)."
+    },
+    {
+      "name": "Generation: You Employed (Generation India Foundation)",
+      "website": "https://india.generation.org/",
+      "entity_name": "Generation India Foundation",
+      "entity_type": "Section 8 company (CIN U74999HR2016NPL065999, Haryana)",
+      "registration_date": "2016-10-04",
+      "L2": "Pass",
+      "tier": "T1",
+      "source": "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999 ; https://tofler.in/generation-india-foundation/company/U74999HR2016NPL065999 ; https://www.instafinancials.com/company/generation-india-foundation/U74999HR2016NPL065999 ; https://india.generation.org/",
+      "evidence": "Qorpiq gives CIN U74999HR2016NPL065999 and an incorporation date of 4 Oct 2016. Tofler and InstaFinancials (search snippets) give the same CIN and date; the Tofler page itself returned 403. NPL in the CIN marks a licensed non-profit, and 2016 is the CIN year. The Generation India site's registered office is in Gurugram, Haryana, which matches the HR state code. The site footer names the global 'Generation: You Employed, Inc.', a foreign parent that does not count.",
+      "earlier_operations_note": "Programmes in India launched in 2015 (own site). The global parent was founded by McKinsey in 2014. The 2015 India operations came before the Indian entity was incorporated, and the legal host in 2015 was not identified (possibly the foreign parent or a partner). Flag: if an older Indian non-profit hosts the India programme rather than Generation India Foundation, the result would change, but no such host was found."
+    },
+    {
+      "name": "Indus Action",
+      "website": "http://www.indusaction.org/",
+      "entity_name": "Indus Action Initiatives",
+      "entity_type": "Section 8 company (CIN U80904DL2013NPL256954, Delhi)",
+      "registration_date": "2013 (CIN year; exact date not retrieved)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://indusaction.org/wp-content/uploads/2026/02/Privacy_Policy.pdf ; https://indusaction.org/",
+      "evidence": "Indus Action's privacy policy PDF prints 'CIN U80904DL2013NPL256954'. That is a Delhi non-profit-licence company with 2013 as its incorporation year. The website footer names the entity 'Indus Action Initiatives' and says it has worked with governments 'since 2013'. The exact incorporation date was not retrieved from an MCA aggregator (search budget exhausted), but the year in the CIN alone places registration before 2016.",
+      "earlier_operations_note": "Operations since 2013, consistent with the entity's incorporation year."
+    },
+    {
+      "name": "SaveLIFE Foundation",
+      "website": "http://savelifefoundation.org/",
+      "entity_name": "SaveLIFE Foundation",
+      "entity_type": "Public charitable trust (Indian Trusts Act 1882, Delhi Sub-registrar No. 3511; PAN AAHTS3551P)",
+      "registration_date": "2008 (trust corpus settled per trust deed in FY2008-09; exact deed date not retrieved)",
+      "L2": "Fail",
+      "tier": "T3",
+      "source": "https://savelifefoundation.org/our-impact/financials/ ; https://savelifefoundation.org/wp-content/uploads/2017/07/Audited-Accounts-2008-2009.pdf",
+      "evidence": "SaveLIFE's financials page says it is a Public Charitable Trust registered under the Indian Trust Act, 1882 with the Delhi Sub-registrar (No. 3511), and it publishes audited accounts from FY2008-09 onward. The audited balance sheet as at 31 Mar 2009, signed by the managing trustee and the auditor, shows 'Amount settled during the year as per trust deed Rs 10,000'. The trust therefore existed by 2008-09, well before 2016.",
+      "earlier_operations_note": "Its own site says it has worked on road safety 'since 2008'."
+    }
+  ]
+}

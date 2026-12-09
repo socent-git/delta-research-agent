@@ -1,0 +1,18 @@
+{
+  "source": "https://thedelta.org.in/pragati/",
+  "retrieved": "2026-12-07",
+  "program": "Meta pragati AI for impact (the^delta)",
+  "sectors_listed": ["public systems & justice", "healthcare", "foundational literacy & numeracy & schooling", "employability & skilling", "climate & agriculture"],
+  "eligibility_stated": [
+    "Registered Indian non-profit (Trust or Section 8 Company) and Society that are 1-10 years old",
+    "Annual budget of at least INR 1 crore",
+    "AI component integral to core operations, or clear capacity to integrate technology and AI",
+    "Preference for open, shareable or open-source approaches",
+    "Models that only support or build capacity of nonprofits, without direct work with end program participants, are not eligible",
+    "Supported solutions must be non-commercial"
+  ],
+  "cohort": ["Adalat AI", "Intelehealth", "The Antara Foundation", "Madhi Foundation", "Saarthi Education", "The Apprentice Project",
+             "Open Links Foundation", "Mantra4Change", "VigyanShaala", "I-Stem", "RightWalk Foundation", "NavGurukul", "i-Saksham", "Farmers for Forests"],
+  "aliases": {"Farmers for Forests": ["Farmers4Forest", "Farmers4Forests"], "Adalat AI": ["LegsysAI Technology Foundation"],
+              "i-Saksham": ["i-Saksham Education and Learning Foundation"], "The Apprentice Project": ["TAP", "MentorMe Foundation"]}
+}

@@ -1,0 +1,96 @@
+{
+ "name": "Inqui-Lab Foundation",
+ "legal_name_note": "Inquilab Inventions Foundation (Section 8), CIN U85300TG2017NPL118076, incorporated 2017-07-04, ROC Hyderabad (T4 aggregators qorpiq/paperli; CIN, PAN AAECI5511R, 80G and 12A also on give.do T2). Directors per aggregator: Lakshmi Sahithya Anumolu, Eshwar Tulasi Bandi, Vivek Piddempally; Mekin Maheshwari ceased Oct 2019. Not re-verified on MCA. Namesake warning: HamaraLabs (MIT Solve 89346) is a different company (SketchEA IT Consultants, Visakhapatnam) and is NOT Inqui-Lab.",
+ "website": "https://inquilabfoundation.org/",
+ "one_liner": "Hyderabad non-profit that teaches design-thinking and problem-solving to government-school and college students. It co-created UniSolve with UNICEF Office of Innovation and YuWaah, a blended web/mobile learning platform that runs state School Innovation Challenges.",
+ "sector": "Education: innovation/problem-solving and 21st-century skills for children and youth (Schedule VII (ii))",
+ "hq": "2nd Floor, 3-6-145/9, Himayatnagar, Hyderabad, Telangana 500029",
+ "product": "UniSolve (UNICEF Office of Innovation + YuWaah + Inqui-Lab): a blended learning platform built on the UPSHIFT curriculum with an online animated problem-solving course (web and mobile) and idea submission/evaluation. It powers the School Innovation Challenge in Telangana, Tamil Nadu, Karnataka and AP. Other programs are in person: Think & Make (grades 8-9), Jigyasa Club (Odisha), Project DESI, Youth For Social Impact (colleges), and the Maya Bazaar makerspace. Its GitHub org also holds repos for an 'AIM' platform (frontend/backend/landing page; probably the Atal Innovation Mission ATL Marathon work, but that is unconfirmed) and an 'nt' platform.",
+ "tech_first": {
+  "status": "Tech-building: it builds and maintains the UniSolve learning platform (own code on GitHub) alongside largely in-person school programs",
+  "finding": "The GitHub org github.com/Inqui-Lab-Foundation has 15 public repos (via the GitHub search API, 2026-12-08). They are unisolve-fe ('Students Learning platform frontend', React), unisolve-be (TypeScript), unisolve-iac ('Student's Learning Platform Infrastructure'), unisolve2_fe/_be/_lp (2023-24), unisolve_reports (MIT), idea-evaluation-fe/-be (MIT, 2022), aim_fe/aim_be/aim_lp (2023-10 to 2024-10), and nt_fe/nt_be/nt_lp (2024). READMEs show AWS CodeBuild CI badges (ap-south-1). The team page lists a Product Team (Sravya Panangipalli). The CEO is a former IBM software engineer and Sikshana Foundation senior product manager, and a co-founder holds a CS degree. The 2023-24 annual report says SIC participants 'complete an online, hands-on animated course on problem-solving, accessible via web and mobile', and NCERT approved the UniSolve curriculum for DIKSHA. Caveats: the last public push was 2024-10-28 (development may have moved private, or stalled). READMEs are boilerplate. Contributor identities could not be read (GitHub API access restricted in this session), so in-house vs contracted development is unconfirmed. Technology is a delivery channel for one flagship program; the rest of the portfolio is in-person pedagogy. No CTO and no engineering job posts were found.",
+  "sources": [
+   "https://github.com/Inqui-Lab-Foundation",
+   "https://api.github.com/search/repositories?q=user:Inqui-Lab-Foundation",
+   "https://raw.githubusercontent.com/Inqui-Lab-Foundation/unisolve-fe/main/README.md",
+   "https://inquilabfoundation.org/wp-content/uploads/2025/07/Annual-Report-2023-2024-1.pdf",
+   "https://inquilabfoundation.org/about-us/",
+   "https://sici.hks.harvard.edu/?p=9392",
+   "https://give.do/discover/19ZP/inqui-lab-inventions-foundation"
+  ]
+ },
+ "tested": {
+  "status": "Pass",
+  "finding": "UniSolve reached 250,000+ students across 4 Indian states plus Maldives and Bhutan pilots run with their Ministries of Education (Annual Report 2023-24, T3; repeated on give.do, T2). In FY23-24 it engaged 1.9 lakh students, 11,800 teachers and 46,676 student ideas through the Atal Innovation Mission ATL Marathon rollout, and 500+ students were selected for AIM's Student Internship/Entrepreneurship Program (AR 2023-24, T3). Jigyasa Club runs in about 8,000 government high schools in Odisha (AR 2023-24, T3). Tamil Nadu SIDP made a policy-level funding commitment (T3). The Telangana School Innovation Challenge 2023 drew 64,583 students from 4,564 schools, and TSIC with UNICEF and the School Education Dept names Inqui-Lab as knowledge partner (Telangana Today / TSIC, T2). The 2021 edition targeted 5,000+ schools in 33 districts. YFSI trained 11,823 college students (Sakshi/CSRBox, T2). Think & Make: 5,000+ students, and 97% of 4,840 surveyed students reported positive outcomes (T3). Expenditure grew from Rs 0.71 cr (FY21) to Rs 5.28 cr (FY23) and Rs 4.65 cr (FY24). No independent evaluation was found. Reach figures are self-reported, but government-partner coverage corroborates the Telangana scale. An older interview figure (50,000+ students) conflicts only by date.",
+  "sources": [
+   "https://inquilabfoundation.org/wp-content/uploads/2025/07/Annual-Report-2023-2024-1.pdf",
+   "https://give.do/discover/19ZP/inqui-lab-inventions-foundation",
+   "https://telanganatoday.com/ts-school-innovation-challenge-conducted-to-promote-design-thinking-innovation",
+   "https://teamtsic.telangana.gov.in/?p=21480",
+   "https://www.csrbox.org/Impact/description/India_CSR_news_Telangana-Govt,-UNICEF-Launch-Innovation-Program-for-College-Students-in-TS_1740",
+   "https://telanganatoday.com/state-unveils-telangana-school-innovation-challenge-2021",
+   "https://inquilabfoundation.org/"
+  ]
+ },
+ "responsible_ai": {
+  "status": "N/A (no AI)",
+  "finding": "No AI use was found on the website, in the 2023-24 annual report, in the GitHub repo names/descriptions, or in partner profiles. The platform is a course-delivery and idea-submission/evaluation system. Not penalised under the criteria.",
+  "sources": [
+   "https://inquilabfoundation.org/",
+   "https://inquilabfoundation.org/wp-content/uploads/2025/07/Annual-Report-2023-2024-1.pdf",
+   "https://github.com/Inqui-Lab-Foundation"
+  ]
+ },
+ "L3_rating": "Strong",
+ "L3_reason": "Under the rubric: Tech-building (its own UniSolve learning platform plus idea-evaluation, reports and AIM platform repos), tested Pass (250k+ students on UniSolve, 4 states plus Bhutan/Maldives pilots, government partnerships in Telangana, Tamil Nadu and Odisha, NCERT/DIKSHA approval), and no AI (N/A). This is a borderline Strong. The tech is the delivery layer for one flagship program, not the organization's core identity. Public code has been inactive since Oct 2024, and in-house vs contracted development is unconfirmed. A human reviewer may prefer 'Good'.",
+ "founders": [
+  {
+   "name": "Eshwar Bandi (Eshwar Tulasi Bandi)",
+   "role": "Co-Founder & CEO; Director",
+   "linkedin": "https://www.linkedin.com/in/eshwarbt/",
+   "background": "Engineer by training. Worked about 5.5 years as a software engineer at IBM, then as Senior Product Manager at Sikshana Foundation, then as a Teach For India fellow (grades 5-6, Hyderabad). 2022 Harvard SICI Fellow while doing an Ed.M. at the Harvard Graduate School of Education.",
+   "full_time": "Yes",
+   "full_time_evidence": "Listed as Co-Founder & CEO on the org About page (T3). Harvard SICI profile describes him as Co-founder and Director working to scale Inqui-Lab (T2). Registry aggregator lists him as a current director (T4).",
+   "sources": ["https://inquilabfoundation.org/about-us/", "https://sici.hks.harvard.edu/?p=9392", "https://qorpiq.com/company/inquilab-inventions-foundation/U85300TG2017NPL118076"]
+  },
+  {
+   "name": "Sahithya Anumolu (Lakshmi Sahithya Anumolu)",
+   "role": "Co-Founder; Program Design Lead; Director",
+   "linkedin": "https://www.linkedin.com/in/sahithyaa/",
+   "background": "B.E. Computer Science and M.Sc. Economics, BITS Pilani Goa campus. Teach For India alumna. Acumen Academy India Fellow 2021.",
+   "full_time": "Likely",
+   "full_time_evidence": "Acumen Academy profile describes her as co-founder leading program design at Inqui-Lab. Listed as co-founder on the About page and as a current director. No other current role found. LinkedIn not directly verified.",
+   "sources": ["https://acumenacademy.org/meet-the-foundry/sahithya-anumolu", "https://inquilabfoundation.org/about-us/", "https://give.do/discover/19ZP/inqui-lab-inventions-foundation"]
+  },
+  {
+   "name": "Vivek Piddempally",
+   "role": "Co-Founder; Director",
+   "linkedin": "https://www.linkedin.com/in/vivek-piddempally-b2242143/",
+   "background": "Teach For India fellow. Make A Difference volunteer 2012-2015 (weak T4 source, affluense.ai). Co-coined the Inqui-Lab name with Eshwar Bandi (founders' interview, give.do blog). No education details verified.",
+   "full_time": "Unclear",
+   "full_time_evidence": "Listed as co-founder on the About page and as a director on give.do and the registry aggregator. No current operating role or bio statement found. The search budget ran out before LinkedIn snippets could be checked.",
+   "sources": ["https://inquilabfoundation.org/about-us/", "https://give.do/blog/ideas-are-simple-courageous-acts-of-change/", "https://www.affluense.ai/profile/vivek-piddempally-inqui-lab-foundation-3fd1ad"]
+  }
+ ],
+ "contact": "info@inqui-lab.org; +91 7702898487 (org line on website); https://inquilabfoundation.org/",
+ "funding_backers": "Funding partners on the website (T3): UNICEF, YuWaah, Bosch (BGSW volunteers for Project DESI), Chemonics, Salesforce, Samsung, Wells Fargo, Wipro (Wipro Foundation), Annapurna Studios, Mantra4Change. Ecosystem: Acumen, Udhyam Learning Foundation, Harvard Innovation Labs, Quest Alliance, Teach For India. SVP India Hyderabad investee (Fast Pitch 2026 listing). NSRCEL (IIM Bangalore) incubated. give.do: 80G and 12A held, FCRA and CSR-1 'not available'. Spend: Rs 4.65 cr in FY2023-24 (annual report).",
+ "team_size": "About 23 named on the About page (3 co-founders plus about 20 staff across operations, program, fuel, product, growth and finance), plus 4 advisors. Not independently confirmed.",
+ "reach_metrics": "250,000+ students via UniSolve (4 states, Bhutan, Maldives). 1.9 lakh students, 11,800 teachers and 46,676 ideas via the AIM ATL Marathon (FY24). About 8,000 Odisha government high schools (Jigyasa). TSIC 2023: 64,583 students from 4,564 schools. 11,823 college students (YFSI).",
+ "recent_activity": "Weak signal for the last 12 months. Listed as an SVP India 'Fast Pitch 2026' investee (svpindia.org, page (c) 2026, event date not stated). The FY23-24 annual report was uploaded July 2025, and the site footer reads (c) 2025. The blog's latest post is Feb 2024, and public GitHub activity ended Oct 2024. No dated 2026 news was confirmed (the web search budget was exhausted before a 2026 news search ran).",
+ "red_flags": [
+  "Public code activity stopped at 2024-10-28. Either the platform development moved private or it is dormant. Unverified.",
+  "Homepage impact counters render as '0', the blog has been stale since Feb 2024, and only one annual report (FY23-24) is posted.",
+  "Spend fell from Rs 5.28 cr (FY23) to Rs 4.65 cr (FY24).",
+  "Registry aggregators disagree on company form and registered address (Himayatnagar vs Raj Bhavan Road). Directors not verified on MCA.",
+  "Reach figures are self-reported. No independent evaluation was found.",
+  "UniSolve is co-owned with UNICEF/YuWaah, so IP and platform ownership may sit partly with UNICEF.",
+  "Namesake risk: HamaraLabs (MIT Solve) and other 'Inquilab' GitHub users are unrelated."
+ ],
+ "insights": [
+  "The CEO combines a long IBM software-engineering stint with Sikshana product management, an unusual technical profile for an education NGO. A pitch about turning UniSolve into a stand-alone digital public good, or adding AI-assisted idea feedback or evaluation at 50k+ idea scale, would play to that strength.",
+  "The org already runs a government-scale idea pipeline (46,676 ideas via the ATL Marathon, TSIC challenges) with an idea-evaluation tool it built itself. That is a natural wedge for AI-assisted review, but it has no responsible-AI practice yet, so incubator support there would add value.",
+  "Its international pilots (Bhutan, Maldives), the NCERT/DIKSHA curriculum approval and Tamil Nadu SIDP policy adoption suggest it is moving from implementer to system-level partner. Advisors include Mekin Maheshwari (Udhyam) and Tarun Cherukuri (Indus Action), both possible warm intro paths."
+ ],
+ "assessed_on": "2026-12-08",
+ "limitations": "Web search budget exhausted mid-research (no 2026 news search, no LinkedIn snippet checks for co-founders 2-3). Harvard iLab page returned 403. GitHub org/contributors API blocked in this session; repo list obtained via the public search API. MCA registry not accessed directly."
+}

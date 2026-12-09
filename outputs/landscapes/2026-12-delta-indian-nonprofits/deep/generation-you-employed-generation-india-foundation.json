@@ -1,0 +1,136 @@
+{
+ "name": "Generation: You Employed (Generation India Foundation)",
+ "website": "https://india.generation.org/",
+ "one_liner": "Indian affiliate of the global Generation network (founded by McKinsey in 2014). It runs short, employer-linked skilling bootcamps (customer care, F&B, retail, IT help desk, Java, AWS re/Start, MSME loan officer, solar PV) for young people facing barriers to work, then places them in jobs, increasingly through state skill-mission partnerships.",
+ "sector": "Employment-linked vocational skilling and livelihoods (Schedule VII (ii))",
+ "hq": "Registered office: 202 Time Centre, Golf Course Road, Sector 54, Gurugram, Haryana. Corporate office: 804 New Delhi House, Connaught Place, New Delhi.",
+ "product": "A 7-step skilling-to-placement methodology delivered through 300+ training centres and delivery partners (70%+ practicum, mentorship, alumni support), plus government programme management such as Project AMBER (MSDE/NSDC, World Bank SANKALP, 30,000 learners) and state partnerships. Tech appears in delivery support only: LMS, online synchronous training, facial-recognition attendance and digitised outcome-based payouts in AMBER, and a learner portal (myaccount.generation.org) and AI job-matching app run by the global parent.",
+ "tech_first": {
+  "status": "Tech-enabled only - the Indian entity delivers in person through training centres and partners. Its tech (LMS, Zoom/Teams, digital attendance and payout systems, a learner portal) is used for delivery and appears to be built by the global parent or third parties. No India CTO, engineering team or own product was found.",
+  "finding": "Checked the India site (home, about, people, impact, governments, supporting partners, reports), the 10-year India Impact Report (2026), the 2024 Annual Report, the global About, Our People, Careers and AI Guiding Principles pages, and the learner portal. India leadership has no CTO or engineering role; the closest is Gaurav Verma, VP Data and Research. Generation's About page cites 45M+ data points (50M+ on the global AI page) and a goal to strengthen 'digital infrastructure' for affiliates. The global careers page lists AI and learning-tech roles (Global AI Pilots Delivery Manager, Global Learning Technology & AI Innovation Lead), all remote/global, none in India. The global parent runs an AI job-matching app for learners. McGovern Foundation grants to the global org (USD 750k in 2024 and USD 600k in 2025) fund an 'AI-enhanced curriculum' and AI-literacy content. The tech AMBER reports (LMS, facial-recognition attendance, digitised government payout and governance systems) is a delivery and monitoring layer, often on government IT systems. The 10-year report's India 2030 priority is only 'integration of basic AI components' into curriculum. Tech is AI and digital skills taught to learners plus global-parent tooling. The Indian entity is not building tech as a product.",
+  "sources": [
+   "https://india.generation.org/",
+   "https://india.generation.org/about-us/",
+   "https://india.generation.org/people/",
+   "https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf",
+   "https://india.generation.org/wp-content/uploads/2025/01/Corporate-Annual-Report-Generation-India-2025_V1-4.pdf",
+   "https://www.generation.org/careers/",
+   "https://www.generation.org/ai-guiding-principles/",
+   "https://www.generation.org/about/",
+   "https://myaccount.generation.org/?country=india",
+   "https://www.mcgovern.org/grants/page/13/"
+  ]
+ },
+ "tested": {
+  "status": "Pass",
+  "finding": "Large and independently evaluated. The 10-year India Impact Report (data as of 10 Feb 2026) reports 61,000+ learners trained across 25 states, 300+ training centres and 6,700+ employer partners. The website says 70,500+ graduates since 2015 and 75-77% placed within 3 months (self-reported). The figures differ by source and date and are not reconciled. Mathematica ran an independent quasi-experimental evaluation in India (2022-2023): 66% employed within 90 days vs 21% in the comparison group, 14-38% higher wages, and 44% vs 25% employed at about 15 months. Grant Thornton Bharat ran an employer ROI study. Project AMBER (MSDE, NSDC, World Bank SANKALP, launched 2021) targeted 30,000 trainees with 50% women. Government MoUs: Tamil Nadu (35,000 by March 2028), Uttar Pradesh (25,000 by March 2028, blended-finance PPP), Maharashtra (45,000 over 3 years), Meghalaya (30,000), Himachal Pradesh (5,000), plus Rajasthan, Uttarakhand and Jharkhand (2026). In 2020 it trained 119,000+ nurses through an online COVID upskilling module.",
+  "sources": [
+   "https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf",
+   "https://india.generation.org/impact/",
+   "https://india.generation.org/governments/",
+   "https://india.generation.org/wp-content/uploads/2025/01/Corporate-Annual-Report-Generation-India-2025_V1-4.pdf",
+   "https://india.generation.org/"
+  ]
+ },
+ "responsible_ai": {
+  "status": "Partial - inherited from the global parent. Generation's global AI Guiding Principles (updated 8 May 2025) cover an AI steering committee, human-in-the-loop, privacy and cybersecurity, bias reduction, transparency and consent-based use of the AI job-matching app. No India-specific AI product or policy was found, and the India entity's AI use is so far limited to curriculum content.",
+  "finding": "The India entity does not show AI products of its own. Its 2030 plan mentions integrating 'basic AI components' into curriculum, and the global parent operates an AI job-matching tool that learners can opt into. The global AI Guiding Principles (8 May 2025) commit to a steering committee, human in the loop, privacy and cybersecurity policies, reducing unintentional bias, and disclosure of AI use and training data. This counts as Partial because it is evidence at the parent level, not India-specific practice.",
+  "sources": [
+   "https://www.generation.org/ai-guiding-principles/",
+   "https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf",
+   "https://india.generation.org/news/building-a-future-ready-workforce-ai-and-midcareer-professional-development-2/"
+  ]
+ },
+ "L3_rating": "Weak",
+ "L3_reason": "Tested at scale (Pass: 61k-70k+ learners, 25 states, a Mathematica quasi-experimental evaluation, several state government MoUs), but the Indian entity is tech-enabled only. It is a skilling and placement implementer, and its LMS, attendance and payout systems and the AI job-matching tool sit at the global parent or partner level. Under the rubric, 'Tech-enabled only' gives Weak. A reviewer could argue Tech-building by counting the global Generation tech stack and AI work, but none of it is built by the Indian entity on the evidence found. It is also a mature, well-resourced McKinsey-originated affiliate (paid-up capital Rs 56.6 crore, 150+ global funders), unlike a typical early-stage incubator candidate.",
+ "founders": [
+  {
+   "name": "Rajat Gupta",
+   "role": "Promoter-director of Generation India Foundation (MCA); Governing Board member. Senior Partner, leads McKinsey's Sustainability practice in Asia.",
+   "linkedin": "Not verified (web search unavailable this run)",
+   "background": "McKinsey & Company Senior Partner (per Generation India people page). Listed in the registry as an individual promoter at incorporation in 2016. Not to be confused with the former McKinsey MD of the same name.",
+   "full_time": "No",
+   "full_time_evidence": "His listed current role is McKinsey Senior Partner; he serves on the board, not in management.",
+   "sources": [
+    "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999",
+    "https://india.generation.org/people/"
+   ]
+  },
+  {
+   "name": "Amit Khera",
+   "role": "Promoter-director of Generation India Foundation (MCA registry)",
+   "linkedin": "Not verified (web search unavailable this run)",
+   "background": "Unknown. Named as an individual promoter (DIN 07444542) on the registry aggregator. No role on the current Generation India people page. Background not verified.",
+   "full_time": "Unclear",
+   "full_time_evidence": "Not listed among current staff or the board on india.generation.org/people.",
+   "sources": [
+    "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999"
+   ]
+  },
+  {
+   "name": "Mona Mourshed",
+   "role": "Founder and Global CEO, Generation: You Employed (global parent; not the Indian entity)",
+   "linkedin": "Not verified (web search unavailable this run)",
+   "background": "Global CEO of Generation and on its board. Generation was founded by McKinsey & Company in 2014. Her prior McKinsey career is widely reported but was not re-verified in this run.",
+   "full_time": "Likely",
+   "full_time_evidence": "Listed as Global CEO on generation.org/our-people. Role at the global parent only.",
+   "sources": [
+    "https://www.generation.org/our-people/",
+    "https://www.generation.org/about/"
+   ]
+  },
+  {
+   "name": "Arunesh Singh",
+   "role": "CEO, Generation India Foundation (current head; not a founder on the evidence found)",
+   "linkedin": "Not verified (web search unavailable this run)",
+   "background": "CEO of Generation India, quoted as CEO in the 2024 Annual Report and the 10-year report. Prior career not verified in this run.",
+   "full_time": "Yes",
+   "full_time_evidence": "Listed as CEO on both india.generation.org/people and generation.org/our-people. Signs the CEO letter in the 2024 and 2026 reports.",
+   "sources": [
+    "https://india.generation.org/people/",
+    "https://www.generation.org/our-people/",
+    "https://india.generation.org/wp-content/uploads/2025/01/Corporate-Annual-Report-Generation-India-2025_V1-4.pdf",
+    "https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf"
+   ]
+  }
+ ],
+ "contact": "Contact form at https://india.generation.org/contact/ (no public email shown). LinkedIn: https://www.linkedin.com/company/generationindia. Senior team: Arunesh Singh (CEO), Dipti Singhal (Chief Strategy Officer), Vivek Pandit (COO), Niharika Virmani (AVP Business Development).",
+ "funding_backers": "Supporting partners listed on its site: AWS re/Start, Axis Bank Foundation, Bank of America, Credit Suisse (UBS), Hays Business Solutions, J.P. Morgan India, McKinsey & Company, Microsoft Philanthropies India, NSDC, Sutherland Global, Temasek, Wadhwani Foundation. IKEA Foundation was an anchor donor for 4 years from 2019. World Bank-funded MSDE SANKALP funded AMBER. State skill missions fund programmes under outcome-based and blended-finance models. The global parent received McGovern Foundation grants (USD 750k in 2024, USD 600k in 2025) for AI curriculum. It holds FCRA registration: FCRA audited statements are published for FY24-25 and FY25-26. Paid-up capital is Rs 56.6 crore per Qorpiq.",
+ "team_size": "Unknown headcount. The site lists 9 senior and leadership staff, a 4-member governing board and a 2-member advisory board. The 2024 report mentions all-women trainer and placement teams. LinkedIn headcount was not retrieved.",
+ "reach_metrics": "61,000+ learners trained, 25 states, 300+ centres, 6,700+ employer partners (10-year report, as of Feb 2026). The site says 70,500+ graduates and 75-77% placed within 3 months. Mathematica: 66% vs 21% employment at 90 days. 2020: 119,000+ nurses upskilled online.",
+ "recent_activity": "Manthan thought-leadership report uploaded Oct 2026. FY2025-26 audited and FCRA financials uploaded Sep 2026. 10-year India Impact Report (data as of 10 Feb 2026). New 2026 state partnerships: Rajasthan, Jharkhand, Meghalaya. Mahatma Award for Social Good and Impact (2025).",
+ "red_flags": [
+  "Founding-date tension: the site says 'established in 2015' and that India programmes launched in 2015, but the Indian Section 8 entity was incorporated 4 Oct 2016 (CIN U74999HR2016NPL065999). The upstream age check passed it on the registration date; the 2015 activity was a pre-registration phase under the foreign parent.",
+  "Reach figures are inconsistent across own sources: 61,000+ learners trained (Feb 2026 report) vs 70,500+ graduates (website). Placement is 75% or 77% at 3 months depending on the page.",
+  "Not an early-stage organization. It is the affiliate of a large global non-profit (17 countries, 150+ funders) with Rs 56.6 crore paid-up capital and McKinsey promoters. Fit for an incubator is doubtful.",
+  "Founders of the Indian entity are registry promoters (Rajat Gupta, Amit Khera) rather than operating founders. Amit Khera's background is unverified."
+ ],
+ "insights": [
+  "Its tech angle is in government systems rather than a product: Project AMBER digitised outcome-based payouts and placement and retention tracking on government IT systems, and cut assured payments to training partners from 70% to 55%. A pitch about building a skilling-outcomes data or verification platform could land well.",
+  "Strong evidence culture and data assets: a Mathematica quasi-experimental evaluation, a Grant Thornton employer ROI study, alumni surveys at 2-5 years, and a 45M+ data-point set. Gaurav Verma (VP Data and Research) is a natural technical contact.",
+  "The global parent is actively funding AI pilots: McGovern grants, global AI and learning-tech roles, and an AI job-matching app with published AI principles. India's 2030 plan names AI integration, so the Delta could position itself as helping the India team build India-specific AI or tech tools instead of relying on global tooling."
+ ],
+ "sources_note": "Web search budget was exhausted this run. Founder LinkedIn URLs and backgrounds could not be verified, and Statesman, Financial Express, Zauba and thecompanycheck returned 403 or could not be fetched. Registry facts come from Qorpiq (T1 aggregator) plus upstream Tofler and InstaFinancials snippets.",
+ "source_tiers": {
+  "T1": [
+   "https://qorpiq.com/company/generation-india-foundation/U74999HR2016NPL065999",
+   "https://tofler.in/generation-india-foundation/company/U74999HR2016NPL065999"
+  ],
+  "T2": [
+   "https://www.mcgovern.org/grants/page/13/",
+   "Mathematica evaluation as reported in https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf"
+  ],
+  "T3": [
+   "https://india.generation.org/",
+   "https://india.generation.org/about-us/",
+   "https://india.generation.org/people/",
+   "https://india.generation.org/impact/",
+   "https://india.generation.org/governments/",
+   "https://india.generation.org/wp-content/uploads/2026/03/Generation-India-10-Year-Impact-Report-.pdf",
+   "https://india.generation.org/wp-content/uploads/2025/01/Corporate-Annual-Report-Generation-India-2025_V1-4.pdf",
+   "https://www.generation.org/ai-guiding-principles/",
+   "https://www.generation.org/careers/",
+   "https://www.generation.org/our-people/"
+  ]
+ }
+}

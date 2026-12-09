@@ -1,0 +1,20 @@
+{
+  "id": "reage-004",
+  "checked": "2026-12-07",
+  "criteria": "criteria/delta-incubator-indian-nonprofits-2026.yaml",
+  "reviews": [
+    {
+      "name": "Tata Steel Foundation",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 (not-for-profit) public unlisted company, CIN U85300MH2016NPL284815, ROC Mumbai; wholly-owned subsidiary of Tata Steel Limited",
+      "L1_note": "Three registry mirrors of MCA data agree that it is an active not-for-profit (NPL) company. The organization's own page says 'We are a Section 8 Company, a wholly-owned subsidiary of Tata Steel Limited'. It is not a for-profit, a government body or a foreign entity. It is a corporate-promoted non-profit, which the criteria do not exclude.",
+      "L1_source": "https://www.tofler.in/tata-steel-foundation/company/U85300MH2016NPL284815 (T1); https://www.falconebiz.com/company/TATA-STEEL-FOUNDATION-U85300MH2016NPL284815 (T1); https://www.instafinancials.com/company/tata-steel-foundation/U85300MH2016NPL284815 (T1); https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation (T3)",
+      "L2": "Pass",
+      "L2_founded": "2016-08-16 (incorporation of the Section 8 entity)",
+      "L2_note": "AGE: three registry sources (Tofler, Falcon Ebiz, InstaFinancials) give an incorporation date of 16 Aug 2016. The 'NPL' and '2016' segments of the CIN agree. Under the 2026-12-07 rule, the registration date of the Indian non-profit entity counts. TSF is a newly incorporated company, not a renamed or re-registered older entity, so the date stands. No older non-profit was found to be the legal host of TSF's current work. The programmes started before TSF existed (MANSI in 2009, Aakanksha in 2012). Earlier operations do not count under the rule, and the parent, Tata Steel Ltd, is a for-profit company, so its CSR history does not set the date. UNVERIFIED RISK: Tata Steel's community work before 2016 is understood to have run partly through older Tata Steel-promoted registered societies, such as a rural development society and a tribal culture society. I could not confirm in this run whether those societies still legally host any TSF programmes or were merged into TSF: the web-search budget was used up, and tatasteelfoundation.org returned 503. If one of them is the legal host of a core programme, that host's older registration date would decide the case. NOT INCUBATOR: Pass. It implements its own health, education, livelihood and tribal-identity programmes, and nothing shows that it incubates or invests in other ventures. SCHEDULE VII: Pass. Maternal and newborn health (MANSI) falls under (i); bridge schools for child labourers and PVTG schooling, plus livelihood work, fall under (ii); work with tribal and PVTG communities falls under (iii). FLAG FOR HUMAN REVIEW: it passes the letter of the age rule, but it is a large corporate CSR foundation running programmes since 2009. That probably does not fit the purpose of finding young, tech-first non-profits, and L3 tech-first is likely weak.",
+      "L2_source": "https://www.tofler.in/tata-steel-foundation/company/U85300MH2016NPL284815 (T1, 'incorporated on 16 August, 2016', 'not for profit company'); https://www.falconebiz.com/company/TATA-STEEL-FOUNDATION-U85300MH2016NPL284815 (T1, incorporated with MCA on 2016-08-16); https://www.tatasteel.com/corporate/our-organisation/csr/tata-steel-foundation (T3, programmes and Section 8 status)",
+      "reason": "Upheld. L1 is confirmed by registries: an NPL Section 8 company. L2 age is confirmed by registries: incorporated 2016-08-16, with no earlier name or re-registration found. It is not an incubator, and its core programmes fall under Schedule VII (i)-(iii). Flags: (1) whether older Tata Steel-promoted societies still legally host any of its programmes was not checked, because the search budget ran out; (2) a large corporate CSR foundation with programmes since 2009 is a poor fit for the intent of the brief, so a human should review it."
+    }
+  ]
+}

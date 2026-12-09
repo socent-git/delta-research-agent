@@ -1,0 +1,128 @@
+{
+  "name": "NavGurukul",
+  "legal_name_note": "Navgurukul Foundation for Social Welfare, Section 8 company (NPL), CIN U85300HR2016NPL066468, incorporated 23 Nov 2016, RoC Delhi, registered office Gurugram, Haryana, status Active (aggregators qorpiq.com/infyner.com, T4 copies of MCA data; CIN also shown on navgurukul.org). give.do lists 12A AAFCN4164JE20214, FCRA 83781304, CSR-1 CSR00000409. Conflicts: give.do says 'Since 2007' (contradicts CIN and every other source); qorpiq shows 's.a.m.a.digital Foundation' holding 51% (unverified, T4).",
+  "website": "https://www.navgurukul.org/",
+  "one_liner": "Section 8 non-profit (2016) running free residential tech-career programmes for underserved youth, mostly young women, plus in-house digital products: the Zuvy LMS and AI assessment engine, AI Learning Labs tools, an open-source on-device voice-AI layer, and Sama laptop refurbishment for government-school labs.",
+  "sector": "Education / employability skilling (Schedule VII (ii) and (iii))",
+  "hq": "Gurugram, Haryana (registered office); 9 residential campuses, including Dantewada and Raipur (Chhattisgarh), Kishanganj (Bihar) and Himachal Pradesh",
+  "product": "Residential programmes (programming, business, education streams). Zuvy: custom-built, mobile-first, low-bandwidth LMS with Zuvy Eval, an AI adaptive assessment engine (OpenAI LLMs plus a vector DB). AI Learning Labs (labs.navgurukul.org): AI Interviewer, Socratic Tutor, Abracadraw, English Tutor, Flashcard and YouTube question generators, and other tools. An open-source (GPL) in-browser speech-to-speech layer (github.com/navgurukul/stt-tts-lib; Piper TTS via ONNX with an Indian-accent voice they trained). NAVigo: an AI career and life-skills programme for government-school students. Sama: e-waste laptop refurbishment for digital labs. 'Hire from Us' placement.",
+  "tech_first": {
+    "status": "Tech-building: substantial in-house technology built alongside the residential programmes. Zuvy's remote finishing school is tech-first in its own right, but the flagship delivery is still residential, in-person teaching.",
+    "finding": "NavGurukul builds and maintains its own software. Its GitHub organisation (github.com/navgurukul) has 161 public repositories, many pushed in the week of 1-8 Dec 2026: zuvy-client, zuvy-server, sama, AFE-Learning-App (an offline-first Electron app), Admission-Dashboard and windows-rms-server. NITI Aayog's Frontier Tech repository (updated 22 Jul 2026) describes the Zuvy LMS and the Zuvy Eval AI assessment engine as 'developed in-house'. labs.navgurukul.org documents an open-source speech-to-speech layer that the page says has 5,000 users in production. The layer has a public repo, npm package and API docs, and the team spent a year engineering it. MIT Solve (updated 14 May 2026) lists a 'home-grown LMS with adaptive assessments' and client-side voice AI said to cut voice costs by 96%. The team page lists a Product Leader (Nilesh Yadav, Zuvy) but no CTO. The open-roles board loads by JavaScript, so engineering postings could not be confirmed.",
+    "sources": [
+      "https://github.com/navgurukul",
+      "https://github.com/navgurukul/stt-tts-lib",
+      "https://labs.navgurukul.org/",
+      "https://frontiertech.niti.gov.in/story/ai-powered-remote-finishing-school-connects-first-generation-learners-to-careers-at-amazon-google-and-microsoft/",
+      "https://solve.mit.edu/solutions/105999",
+      "https://www.navgurukul.org/ailearninglabs",
+      "https://www.navgurukul.org/zuvy"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The solution is tested at large reach, though most numbers are self-reported. The organisation reports 1,100+ residential students on 9 campuses and 1,500+ alumni (homepage, 2026). Its careers board reports 1,145+ students and 830+ placed in software jobs; NITI Aayog's Frontier Tech page (Jul 2026) reports 8,000+ active Zuvy learners in 25+ states, about 95% women, 1.5M+ learning hours and 130+ placements at Google, Microsoft, SAP, Infosys and Deloitte. The voice-AI tools report 1,663 AI Interviewer sessions (83% completion) and 2,300+ learners on adaptive assessment. Self-reported large figures are 2.7M ITI students using its curriculum and AI curriculum integrated into the national ITI framework (homepage, About, MIT Solve), 10,000+ refurbished laptops and 400+ digital labs. Government deployments are independently reported: the Dantewada campus, run with the district administration, was covered by Organiser on 12 Jul 2025 (150 seats, 100 enrolled, 30-70 placements reported). The partners page lists Telangana, Punjab and Chhattisgarh. NavGurukul's own CEO posted on LinkedIn (2022) about an MoU with Goa's Department of Higher Education. The 2.7M ITI and Punjab-syllabus claims were not independently confirmed in this pass. No independent impact evaluation was found.",
+    "sources": [
+      "https://www.navgurukul.org/",
+      "https://www.navgurukul.org/about-us",
+      "https://frontiertech.niti.gov.in/story/ai-powered-remote-finishing-school-connects-first-generation-learners-to-careers-at-amazon-google-and-microsoft/",
+      "https://solve.mit.edu/solutions/105999",
+      "https://organiser.org/2025/07/12/302339/bharat/chhattisgarh-nav-gurukul-scripting-new-identity-of-naxal-hit-dantewada/",
+      "https://www.navgurukul.org/partners",
+      "https://labs.navgurukul.org/",
+      "https://recruiterflow.com/navgurukul/jobs",
+      "https://theprint.in/ground-reports/young-bihari-women-are-indias-brave-new-coders-bengaluru-is-their-dream/2373908/",
+      "https://www.linkedin.com/posts/nidhianarkat_navgurukul-signed-an-mou-with-the-department-activity-6984406910846291969-mzdn"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "NavGurukul uses AI widely. Zuvy Eval runs on OpenAI LLMs, Moodlens uses Google Generative AI, and its tutors, interviewer and NAVigo are AI-based. Responsible-AI signals are design choices rather than a formal policy. (1) The voice layer is privacy by design: speech synthesis always runs on the device, recognition can run on the device, and 'nothing routes through our servers', which the page explicitly ties to keeping DPDP compliance tractable. (2) The voice layer is open source (GPL) with public documentation, and the page discloses its own limits ('honest state of V1'). (3) The Socratic Tutor is built to catch reasoning gaps rather than hand over answers. (4) The 'Beyond Wrappers' build principle. (5) NAVigo's curriculum teaches the ethical use of AI. Missing: no published AI or ethics principles, no bias or safety evaluation, and the privacy policy (effective 2020-12-01) does not mention AI or LLM data sharing, even though learner data goes to OpenAI. The policy also says the service is not for under-13s, while NAVigo serves government-school students.",
+    "sources": [
+      "https://labs.navgurukul.org/",
+      "https://www.navgurukul.org/ailearninglabs",
+      "https://www.navgurukul.org/legal-and-privacy-policy",
+      "https://www.navgurukul.org/navigo",
+      "https://frontiertech.niti.gov.in/story/ai-powered-remote-finishing-school-connects-first-generation-learners-to-careers-at-amazon-google-and-microsoft/"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-building: 161 public GitHub repos with active commits in Dec 2026, an in-house LMS and AI assessment engine confirmed by NITI Aayog, and an open-source voice-AI layer. Tested: Pass, with 1,100+ residential students, 8,000+ Zuvy learners in 25+ states, and district government partnerships. Responsible AI: Partial, from privacy-by-design on-device voice, openness and pedagogical guardrails, but no formal AI policy and an outdated privacy policy. Caveat: the flagship is residential teaching, so this is tech-building rather than tech-first (core). It is also a mature, 10-year-old, 130+ staff organisation, which matters for incubator fit.",
+  "founders": [
+    {
+      "name": "Abhishek Gupta",
+      "role": "Co-founder (2016); now listed as Partner & CEO; director since incorporation (DIN 05308107)",
+      "linkedin": "Not found (search snippets returned no confirmed profile URL)",
+      "background": "IIT Delhi alumnus. Co-founded Zumbl (a social chat app started at IIT Delhi and later acquired) and Frankly.me. Worked with the Delhi government's education department before NavGurukul. Leads NavGurukul's MIT Solve 2026 entry as CEO.",
+      "full_time": "Yes",
+      "full_time_evidence": "He is named 'Partner & CEO' on the current team page and as CEO and team lead on MIT Solve (updated May 2026). give.do lists him as Managing Director. An employee's LinkedIn post describes him as 'Our CEO' at the 10th-anniversary event. No other current role was found.",
+      "sources": [
+        "https://www.navgurukul.org/our-team",
+        "https://solve.mit.edu/solutions/105999",
+        "https://india.entrepreneur.com/en-in/technology/bridging-skill-gap/363822",
+        "https://thebetterindia.com/102699/navgurukul-skilling-underprivileged-delhi-computer-engineering-jobs",
+        "https://qorpiq.com/company/navgurukul-foundation-for-social-welfare/U85300HR2016NPL066468"
+      ]
+    },
+    {
+      "name": "Rishabh Verma",
+      "role": "Co-founder (2016); now 'Former Partner'; still shown as a director/promoter (DIN 07531774) on an aggregator (may be stale)",
+      "linkedin": "Not confirmed (many namesakes; no profile tied to NavGurukul/Airwoot found)",
+      "background": "A self-taught programmer who left school after Class 10. Previously co-founded Airwoot, a social customer-service startup.",
+      "full_time": "No",
+      "full_time_evidence": "The NavGurukul team page lists him under 'Former partners'. Third-party profiles report he exited in Nov 2019. His current role was not found, and namesakes (an UrbanMatrix drone founder, a Mumbai investor) are different people.",
+      "sources": [
+        "https://www.navgurukul.org/our-team",
+        "https://unstop.com/blog/meet-the-makers-navgurukul-brings-rural-students-closer-to-education",
+        "https://india.entrepreneur.com/en-in/technology/bridging-skill-gap/363822",
+        "https://qorpiq.com/director/nidhi-vasant-anarkat/08010320"
+      ]
+    },
+    {
+      "name": "Nidhi Anarkat",
+      "role": "Styled 'Co-founder & CEO' in profiles from Nov 2022 (joined Dec 2021 as Director of Residential Programs); now listed as 'Former Partner'; director (DIN 08010320)",
+      "linkedin": "https://www.linkedin.com/in/nidhianarkat/",
+      "background": "Ed.M. in Educational Technology from Harvard Graduate School of Education. Co-founder and CEO of EmpowerED (2017-2021), Learning Experience and Strategy at Hero Vired (2021), and Content Integration Analyst at Knewton (2014-2016). Global Shaper. (Career details are from T4 profiles.)",
+      "full_time": "No",
+      "full_time_evidence": "The current NavGurukul team page lists her under 'Former partners', and Abhishek Gupta is again CEO. Her LinkedIn search snippet still shows NavGurukul (it may be stale). She is not an original 2016 founder.",
+      "sources": [
+        "https://www.navgurukul.org/our-team",
+        "https://www.linkedin.com/in/nidhianarkat/",
+        "https://www.affluense.ai/profile/nidhi-anarkat-navgurukul-798e4b",
+        "https://qorpiq.com/director/nidhi-vasant-anarkat/08010320"
+      ]
+    }
+  ],
+  "contact": "hi@navgurukul.org (website footer); https://www.linkedin.com/company/navgurukul/",
+  "funding_backers": "Donors named on the partners page are Accenture, Macquarie, DXC, Amazon (Amazon Future Engineer; Zuvy trained 500 students a year, expanding to 2,000 in 2024), KPMG, Ares, Affle, AVPN and The Nudge Institute. Zuvy also lists MSDF. CB Insights lists MIT Solve and N/Core (Nudge) as backers. In a Nudge interview the CEO gave a budget of Rs 12-15 crore; an aggregator estimates FY2023 net worth at Rs 5-10 crore. The organisation is FCRA-registered and has CSR-1.",
+  "team_size": "130+ full-time employees per the Nudge interview with then-CEO Nidhi Anarkat (c. 2023-24; the page now returns 404, so this comes from a search snippet). The team page says 75% of staff are alumni and 67%+ are women or non-binary.",
+  "reach_metrics": "Self-reported (2026): 1,100+ residential students on 9 campuses; 1,500+ alumni earning Rs 50 crore+ a year; 2,000-3,500+ Remote Finishing School learners and 8,000+ Zuvy users in 25+ states (NITI Aayog, Jul 2026); 2.7M ITI students on its curriculum; 10,000+ refurbished laptops and 400+ digital labs reaching 1M+ school students; 30,000+ students and teachers trained in AI; NAVigo with 4,503 learners in 22 pilot schools.",
+  "recent_activity": "GitHub commits on 7-8 Dec 2026 (zuvy-server, sama, assets dashboard). NITI Aayog Frontier Tech story updated 22 Jul 2026. MIT Solve 'AI Learning Ecosystem' entry updated 14 May 2026. The labs.navgurukul.org voice-AI layer launched in 2026. Its 10th-anniversary celebrations took place in 2026.",
+  "red_flags": [
+    "Leadership churn: Nidhi Anarkat (CEO from Nov 2022) is now a 'Former Partner' and Abhishek Gupta is back as CEO. The date and reason for the change were not found.",
+    "Registry inconsistency: an aggregator still lists Rishabh Verma (exited 2019) as a director and shows a 51% holding by 's.a.m.a.digital Foundation'. This should be checked against MCA master data.",
+    "give.do shows 'Since 2007' and an 80G number with a different PAN prefix. These are likely directory errors, but L2 age rests on the 2016 CIN.",
+    "The largest reach claims (2.7M ITI students, Punjab syllabus co-design) are self-reported and were not independently confirmed.",
+    "The privacy policy dates from 2020, does not cover AI or LLM data flows, and excludes under-13s, while AI products serve school students.",
+    "Maturity: a 10-year-old organisation with 130+ staff and a Rs 12-15 crore budget may be past the incubator stage."
+  ],
+  "insights": [
+    "Its newest bet is infrastructure rather than programmes. The open-source on-device voice layer (labs.navgurukul.org) is pitched for farmer service points, ASHA centres and CSCs. A Delta conversation could frame NavGurukul as a builder of reusable digital public goods beyond its own students.",
+    "Zuvy has its own co-founder and CEO (Sandhya Dittakavi) and a product leader (Nilesh Yadav), and it already appears on NITI Aayog's Frontier Tech repository. A Zuvy- or Labs-specific track may fit an incubator better than the parent organisation.",
+    "Government channels are already open: the Dantewada district administration, Telangana, Punjab, Chhattisgarh, and an earlier Goa Higher Education MoU. Its AI tools (Abracadraw in 22 government schools, NAVigo) are being trialled in public schools, so responsible-AI support for minors is a concrete gap The Delta could offer to fill."
+  ],
+  "assessed_on": "2026-12-08",
+  "source_tiers": {
+    "T1": ["CIN U85300HR2016NPL066468 (via qorpiq/infyner aggregator copies of MCA data; treated as T4 copies of T1)"],
+    "T2": ["frontiertech.niti.gov.in", "solve.mit.edu", "organiser.org", "entrepreneur.com", "thebetterindia.com", "theprint.in"],
+    "T3": ["navgurukul.org (home, about-us, our-team, partners, zuvy, navigo, ailearninglabs, legal-and-privacy-policy, careers)", "labs.navgurukul.org", "github.com/navgurukul", "recruiterflow.com/navgurukul/jobs", "linkedin.com/in/nidhianarkat"],
+    "T4": ["give.do", "qorpiq.com", "infyner.com", "affluense.ai", "unstop.com", "cbinsights.com"]
+  },
+  "unverified": [
+    "LinkedIn URLs for Abhishek Gupta and Rishabh Verma",
+    "Open engineering roles (the job board renders by JavaScript)",
+    "The 2.7M ITI curriculum and Punjab syllabus claims",
+    "NGO Darpan ID",
+    "The date of the CEO change back to Abhishek Gupta"
+  ]
+}

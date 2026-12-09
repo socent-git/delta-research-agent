@@ -1,0 +1,84 @@
+{
+  "name": "VigyanShaala International",
+  "website": "https://vigyanshaala.com/",
+  "one_liner": "Delhi-registered charitable trust (2019), run from Pune. It builds STEM career pathways for young women and rural, first-generation learners through mentoring fellowships (Kalpana: She for STEM), rural college labs (Rural STEM Champions) and Curie, an AI mentor on WhatsApp.",
+  "sector": "Education / gender equality: women and rural youth in STEM (Schedule VII (ii) and (iii))",
+  "hq": "Head office Pune, Maharashtra; registered office North West Delhi; teams in Dehradun and Hyderabad (T3: vigyanshaala.com footer)",
+  "product": "Kalpana: She for STEM (online incubator and accelerator mentoring fellowship with research projects); Rural STEM Champions (3 community labs in Uttarakhand government colleges); Curie AI, a WhatsApp AI mentor in English and Hindi built on Glific with Project Tech4Dev, Tekdi and Tattle; an Integrated Learning Platform on Open edX launched 22 Aug 2026, built by TitanEd and funded by Koita Foundation; a student community app (apps.mycommunity.vigyanshaala.com); a mentor portal; and a weekly Opportunity Tracker.",
+  "tech_first": {
+    "status": "Tech-building: substantial tech built alongside a mentoring-led program model. Technology is not the core delivery mechanism, and much of the build is done with partners.",
+    "finding": "The GitHub org VigyanShaala-Tech has 42 repositories, with commits as recent as 7 Dec 2026. They include a customised Open edX platform and Android app (forks), deployment_scripts, koita-api, curie_tas_integration and curie-frontend-app-template-assignment (a Curie assignment system), a no-login-resume-builder, a theme plugin, a dbt_pipeline and several data pipelines (Google Forms to MySQL). A second account, VigyanShaala-International, holds an lms_openedx_titened repo. The team page names Co-founder Vijay Venugopalan as COO and Product Head, plus a Function Lead for Programs and Product Excellence and two Senior Associates for IT and Data Operations. It lists no CTO or software engineers. Curie AI was 'built with Glific, Project Tech4Dev, Tekdi and Tattle', and the Learning Platform was 'built by TitanEd', so key products are partner-built on open-source stacks, with in-house integration and data work. Delivery remains mentor-led (1,000+ volunteer mentors), with tech as an enabling layer that is growing quickly in 2026.",
+    "sources": [
+      "https://github.com/VigyanShaala-Tech (T3, fetched 2026-12-08)",
+      "https://github.com/VigyanShaala-International (T3)",
+      "https://vigyanshaala.com/ (T3: #team, #curie and milestones sections)",
+      "https://apps.mycommunity.vigyanshaala.com/authn/login (T3)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The programs are tested at meaningful scale with two state governments. The org reports 30,000+ students on STEM pathways (20,000+ through Kalpana, 10,000+ through Rural STEM Champions), 1,000+ volunteer mentors and 330+ districts (T3, 2026). Free Press Journal (19 Dec 2025, T2) independently reports 30,000+ students, 330 districts in 28 states and 14,000+ girls, and won the Nikkei Asia Award 2025 Grand Prize (T2, nikkeiasiaaward.org). Government partnerships: in Uttarakhand, UCOST and the Department of Higher Education (Kalpana runs in 14 colleges across 7 districts with SBI Foundation; the CM took part in a She for STEM Uttarakhand workshop where VigyanShaala was an organiser, T2 LatestLY/ANI). In Telangana, the welfare residential societies TSWREIS, TTWREIS and MJPTBCWREIS reached 1,983 Incubator and 300 Accelerator students in 2024-25 (T3). The CCMB/TIFR exposure visit was covered by Telangana Today (T2), and Project Kalpana launched with TMREIS on 31 Oct 2026 across 115 colleges with 3,500+ students (T3). The AI tool is only at pilot stage: Curie logged 4,973 questions in a 50-day pilot with 59 Rural STEM Champions, with an 8/10 rating and 4 in 5 finding answers correct (T3, self-reported). There is no independent evaluation of outcomes.",
+    "sources": [
+      "https://vigyanshaala.com/ (T3)",
+      "https://www.freepressjournal.in/pune/pune-ngo-vigyanshaala-wins-prestigious-nikkei-asia-award-2025 (T2)",
+      "https://nikkeiasiaaward.org/winners/index.html (T2)",
+      "https://telanganatoday.com/kalpana-she-for-stem-girl-students-from-welfare-colleges-explore-indias-top-research-labs-in-hyderabad (T2)",
+      "https://www.latestly.com/agency-news/india-news-cm-dhami-participates-in-she-for-stem-uttarakhand-workshop-7310697.html (T2)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "Curie AI (a WhatsApp LLM mentor) has several responsible-AI design signals, all self-reported. Any message that signals distress is escalated to a human; Curie 'works beside our human mentors'; the pilot measured answer accuracy (4 in 5 judged right); it is built on open-source Glific with Tattle, an Indian organisation known for content-safety work (Tattle has published guardrail pipelines for Glific chatbots, but this is not confirmed to be used in Curie); and AI-safety literacy is taught in cohorts. The website privacy policy (updated 30 Nov 2026) covers only website data, and no Curie-specific data or consent policy, AI principles, or published bias or safety evaluation was found.",
+    "sources": [
+      "https://vigyanshaala.com/ (T3: #curie section and privacy policy)",
+      "https://aatmanvaidya.github.io/assets/talk/ai-safety-guardrails.pdf (T4 context on Tattle/Glific guardrails, not Curie-specific)"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "This is a real and active tech build: 42 GitHub repos with commits in Dec 2026, an Open edX platform, a Curie integration and data pipelines, plus a COO who is also Product Head. The programs are tested at scale (30,000+ students, 330+ districts, Uttarakhand and Telangana government partnerships, independently corroborated). It falls short of Strong because the main products are partner-built and the delivery model is mentor-led, so the tech is Tech-building rather than core. Curie AI is also only pilot-tested, and its responsible-AI evidence is design-level only (human escalation, accuracy check, Tattle partner) with no published AI or data policy.",
+  "founders": [
+    {
+      "name": "Dr Darshana Joshi",
+      "role": "Co-founder and CEO; Trustee",
+      "linkedin": "https://www.linkedin.com/in/darshana-joshi1210/",
+      "background": "First-generation learner and a farmer's daughter from a village in Almora, Uttarakhand, mentored by Udayan Care. PhD in Physics, Cavendish Laboratory, University of Cambridge (2017), as a Schlumberger Faculty for the Future fellow. Full-time sabbatical President of the Cambridge University Graduate Union and an ex-officio University Council trustee (2017-18). Co-founded VigyanShaala as a volunteer group in 2015 and has been CEO of the registered trust since April 2019. Echoing Green Global Fellow 2023, Ford Global Fellow (Cohort 6), Falling Walls Engage winner 2022, NITI Aayog Women Transforming India award, and Faculty for the Future Impact Prize 2026. Sits on the advisory boards of Falling Walls Engage and Udayan Care.",
+      "full_time": "Yes",
+      "full_time_evidence": "Her profile lists Founder and CEO since Apr 2019 as her only operating role; the other current entry is the Echoing Green Fellowship, which supports full-time leaders. Media and award citations describe her as running VigyanShaala.",
+      "sources": [
+        "https://vigyanshaala.com/ (T3)",
+        "https://fellows.echoinggreen.org/fellow/darshana-joshi/ (T2)",
+        "https://www.affluense.ai/profile/darshana-joshi-vigyanshaala-international-f45d09 (T4)",
+        "https://falling-walls.com/foundation/people/darshana-joshi (T2)"
+      ]
+    },
+    {
+      "name": "Dr Vijay Venugopalan",
+      "role": "Co-founder, COO and Product Head; Trustee (described elsewhere as managing trustee)",
+      "linkedin": "https://www.linkedin.com/in/vijay-venugopalan/",
+      "background": "Physicist and Darshana Joshi's husband. Research assistant at JNCASR Bangalore (2010-12) and NCL Pune (2012-14); Marie Curie Fellow at Istituto Italiano di Tecnologia / Politecnico di Milano (2014-16); Visiting Researcher at the University of Cambridge (2017-18); Scientist (postdoc) at Cambridge Display Technology (2018). Co-Founder (Operations) at VigyanShaala International since Apr 2019. Now leads product, which includes the tech build.",
+      "full_time": "Likely",
+      "full_time_evidence": "Profile aggregator lists VigyanShaala co-founder (Apr 2019 to present) as his only current role; the org site names him COO and Product Head; Telangana Today reports him co-leading sessions in person.",
+      "sources": [
+        "https://vigyanshaala.com/ (T3)",
+        "https://www.affluense.ai/profile/vijay-venugopalan-vigyanshaala-international-91ebb6 (T4)",
+        "https://www.freepressjournal.in/pune/pune-ngo-vigyanshaala-wins-prestigious-nikkei-asia-award-2025 (T2)"
+      ]
+    }
+  ],
+  "contact": "communications@vigyanshaala.com (contact form on https://vigyanshaala.com/); LinkedIn https://www.linkedin.com/company/vigyanshaala/",
+  "funding_backers": "Koita Foundation (funded the Integrated Learning Platform), SBI Foundation, AMD India, Mphasis F1 Foundation, Schlumberger Foundation, Chintu Gudiya Foundation, Atlassian, Echoing Green and Ford Foundation fellowships; Nikkei Asia Award 2025 Grand Prize (reported ¥5M). It claims selection by The Delta with Meta for Pragati AI for Impact (Curie), which needs internal verification. GiveIndia lists 12A AADTV0336R25DL01, 80G AADTV0336R25DL02, CSR-1 CSR00017961, PAN AADTV0336R, Trust reg. 491/Book No.4/Vol.2110, and no FCRA. It also reports total income Rs 3.72 Cr and expenses Rs 3.49 Cr for the latest year (labelled 2026). Audited financials are on the website for FY2021-22, FY2023-24 and FY2024-25.",
+  "team_size": "About 30 staff named on the team page (2 founders, 9 programs, 6 operations/tech/finance, 9 in Uttarakhand, 4 in Telangana), plus 6 advisors and consultants, 5 trustees and 1,000+ volunteer mentors (T3, Dec 2026)",
+  "reach_metrics": "30,000+ students on STEM pathways (20,000+ Kalpana, 10,000+ Rural STEM Champions); 1,000+ mentors; 330+ districts in 28 states; 2 state government partnerships (Uttarakhand, Telangana); 2024-25 Telangana: 2,283 students; TMREIS launch Oct/Nov 2026: 115 colleges, 3,500+ students; Curie pilot: 59 users, 4,973 questions in 50 days; 2026 Accelerator: 95 fellows, 53 projects.",
+  "recent_activity": "22 Aug 2026: Integrated Learning Platform went live. 31 Oct 2026: Project Kalpana launched across 115 TMREIS colleges in Telangana. 14 Nov 2026: inaugurated by the DST Secretary. 30 Nov 2026: privacy policy updated; November 2026 newsletter. GitHub commits on 7 Dec 2026. 2026 Faculty for the Future Impact Prize.",
+  "red_flags": [
+    "Probable existing Delta relationship: the website says Curie AI was 'Selected from 61 applicants by The Delta with Meta for Pragati AI for Impact'. Check internally whether they are already a Delta/Pragati grantee before outreach. This could be a conflict, or a reason to deprioritise for the incubator.",
+    "Origin-date nuance: work began in 2015 as a volunteer group of Indian graduate students abroad. The registered Indian trust dates from April 2019, so L2 still passes under the registration-date rule.",
+    "Key tech is partner-built (Curie with Glific/Tech4Dev/Tekdi/Tattle; the platform by TitanEd). There is no in-house engineering lead or CTO, only IT and Data Operations associates.",
+    "No FCRA listed (GiveIndia), so foreign grants are limited. Reach figures are mostly self-reported, with no independent impact evaluation found."
+  ],
+  "insights": [
+    "They are in an active product build phase: 42 GitHub repos and Open edX, Curie and resume-builder commits in Nov-Dec 2026, led by co-founder and Product Head Vijay Venugopalan with no CTO. An incubator offering engineering leadership or tech-architecture support would meet a clear current gap.",
+    "Their distribution runs through state residential welfare societies (TSWREIS, TTWREIS, MJPTBCWREIS, TMREIS) and Uttarakhand UCOST/Higher Education. That is a government-embedded channel where an AI mentor could scale to tens of thousands of first-generation students quickly, so they could be pitched as a scale case for Curie.",
+    "The founder story (Almora village to Cambridge Graduate Union President) and awards (Nikkei 2025, Echoing Green, Ford, Falling Walls) give strong visibility. Funders so far are CSR and fellowship money (SBI, AMD, Mphasis, Koita) at about Rs 3.7 Cr per year, and Darshana Joshi is the lead contact."
+  ]
+}

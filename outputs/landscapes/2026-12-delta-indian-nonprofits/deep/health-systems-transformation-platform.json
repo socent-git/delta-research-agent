@@ -1,0 +1,129 @@
+{
+  "name": "Health Systems Transformation Platform (HSTP), legal entity: Forum for Health Systems Design and Transformation",
+  "website": "https://www.hstp.org.in/",
+  "one_liner": "Section 8 not-for-profit set up under Tata Trusts. It acts as a long-term technical partner to the Union and state governments on health financing, primary and urban health care, health insurance, human resources for health and NCDs. Since 2023-24 it has also managed the National NCD IT Portal for MoHFW.",
+  "sector": "Health systems strengthening (Schedule VII (i) health care); public-health policy, technical assistance and implementation research",
+  "hq": "New Delhi (AISF Building, First Floor, Kalka Devi Marg, Lajpat Nagar IV). Company registered in Mumbai, Maharashtra.",
+  "registration": "Section 8 company, CIN U74999MH2018NPL309807, incorporated 23-05-2018 (RoC Mumbai). NGO Darpan ID MH/2020/0260750. The site also posts 12A, 80G, FCRA and CSR-1 certificates. Sources: https://www.hstp.org.in/wp-content/uploads/2025/03/NGO-Darpan.pdf (copy of an NGO Darpan record, T1 content hosted on T3), https://www.hstp.org.in/financials/ (T3)",
+  "product": "Mainly not a product. HSTP does state-embedded technical assistance and evidence work: costed plans, policy briefs, insurance claim-adjudication manuals, empanelment guidelines and HRH policies (Odisha BSKY, Meghalaya MHIS, Karnataka SAST, Rajasthan, Chhattisgarh, Mysuru, Bhopal). It also runs the India HPSR Fellowship. Its one large technology role is the National NCD IT Portal (CPHC-NCD app and portal). Tata Trusts and Dell Technologies built the portal and launched it in 2018. Tata Trusts handed HSTP management of Phase II (Oct 2023 to Oct 2025). Under that mandate, HSTP's IT Technical Support Unit (IT-TSU) runs monitoring, production and staging deployments, release management (e.g. Portal 5.8.x, ABDM M2 integration, NIN integration), Redmine helpdesk and L1/L2 support. HSTP also builds a mobile Digital Learning Management System for frontline NCD workers and produces quarterly district analytics from portal data.",
+  "tech_first": {
+    "status": "Tech-building (borderline). HSTP operates and maintains a government digital platform at national scale but did not originate it, and technology is not its core delivery mechanism.",
+    "finding": "Evidence for: Tata Trusts handed HSTP management of Phase II of the National NCD IT Portal (Oct 2023 to Oct 2025). The FY2023-24 annual report describes an HSTP IT-TSU that is 'responsible for daily monitoring and maintenance of the entire NCD infrastructure, including production and staging deployments', with an L1 team (3 members) and an L2 team for database management. Annexure-1, 'Activities & contribution towards CPHC-NCD App & Portal Development', logs month-by-month releases: ABDM M2 5.4.1 deployed to production, NIN integration enabled, hotfix 5.6.1.1, Portal 5.8.2 and Admin portal 5.8.3 deployed. The FY2024-25 report says HSTP developed a self-paced, mobile Digital Learning Management System for frontline workers and produces quarterly district reports from portal data. The then-CEO's Jan 2024 blog says HSTP will apply data analytics and data mining to portal data and link the portal to ABDM/ABHA. Evidence against or caveats: (1) Dell Technologies and Tata Trusts built the portal, and the government (MoHFW/NHSRC) owns it. The release log also mentions working 'with the vendor', so it is unclear how much code HSTP writes itself. (2) The site has no CTO or engineering lead. The team page lists one 'IT Consultant' among 10 staff, plus 3 leaders. (3) No GitHub organisation or open-source code was found. GitHub API searches for 'Health Systems Transformation Platform' and 'hstp' found nothing related. (4) The careers page shows no openings at all, so there are no engineering job posts. (5) The Phase II MoU ended in October 2025, and no public source confirms HSTP's portal role after that. NHSRC's 2025 EOI hires its own IT firm to maintain the National NCD Portal, which suggests in-house government support is taking over. HSTP's mission statement and FY2024-25 report define its core as policy, technical assistance and research. Technology is a significant secondary workstream, not the core.",
+    "sources": [
+      "https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2023-24.pdf (T3; NCD section pp.13-14 and Annexure-1)",
+      "https://www.hstp.org.in/wp-content/uploads/2026/03/annual-report-fy-2024-25.pdf (T3; National NCD Program section p.12)",
+      "https://www.hstp.org.in/non-communicable-diseases/ (T3)",
+      "https://hstpindia.blogspot.com/2024/01/hstp-commences-work-on-national.html (T3; CEO blog, 31 Jan 2024)",
+      "https://www.business-standard.com/article/pti-stories/health-min-partners-dell-tata-trusts-for-screening-and-management-of-non-communicable-diseases-118092001049_1.html (T2; Dell built the portal, 2018)",
+      "https://medicaldialogues.in/health-ministry-partners-with-dell-tata-trusts-to-provide-technology-solution-for-nationwide-ncd-program (T2)",
+      "https://nhsrcindia.org/sites/default/files/2025-04/EOI%20for%20Hiring%20of%20IT%20Firm%20for%20IT%20Div%20NHSRC_0.pdf (T1-equivalent government document; NHSRC hiring an IT firm to maintain the National NCD Portal, 2025)",
+      "https://www.hstp.org.in/our-team/ (T3)",
+      "https://www.hstp.org.in/careers/ (T3)"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The reach is government-scale, but most of it is the government's NCD programme and portal, which HSTP supports. HSTP did not deliver it alone. National NCD Portal, FY2023-24 (HSTP annual report): 95.3 million people enrolled (65.9 million aged 30+), 105.6 million screenings (83.7 million first-time), 8.36 million referrals, 10.7 million people on treatment for at least one NCD. FY2024-25: 8.2 crore enrolment records digitised, 8.04 crore screening records generated in the year. The portal is deployed in 31-33 States/UTs and more than 600 districts, with more than 2 lakh trained health workers. HSTP gives targeted support in 45 districts across 7 states (Meghalaya, Odisha, Chhattisgarh, Jharkhand, Rajasthan, Maharashtra, Karnataka). State adoption of HSTP's policy work: MoUs with Odisha, Meghalaya, Karnataka and Madhya Pradesh. It has supported Odisha's BSKY insurance scheme since Nov 2018, with a Claim Adjudication Manual submitted Aug 2023 and empanelment guidelines Dec 2023. Meghalaya created Regional Health Societies following an HSTP roadmap. In Mysuru, 192 health staff were trained. India HPSR Fellowship: 4 cohorts, the first with 14 fellows, and 95 applications for cohort 4. No independent evaluation of HSTP's own contribution was found. A Phase II evaluation RFP exists, but no result was found.",
+    "sources": [
+      "https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2023-24.pdf (T3)",
+      "https://www.hstp.org.in/wp-content/uploads/2026/03/annual-report-fy-2024-25.pdf (T3)",
+      "https://www.hstp.org.in/non-communicable-diseases/ (T3)",
+      "https://www.hstp.org.in/health-insurance/ (T3)",
+      "https://www.hstp.org.in/about/ (T3)",
+      "https://hstpindia.blogspot.com/2024/01/hstp-commences-work-on-national.html (T3; phase-1 totals: 308M registered, 137M screened, 10.5M on treatment)",
+      "https://www.samsstc.com/Uploads/Rfp/RfpDocuments/RfpDocuments_1273fa67684e4547b8cec0fb51528dd0.pdf (T2/T4; Phase II evaluation RFP: 31 States/UTs, more than 2 lakh health workers; read only via search snippet)"
+    ]
+  },
+  "responsible_ai": {
+    "status": "N/A (no AI in use found)",
+    "finding": "No deployed AI system was found. The FY2022-23 annual report states an aspiration ('HSTP will incorporate artificial intelligence, business intelligence, and big data analytics'), and the Jan 2024 CEO blog plans 'data analytics and data mining' of portal data. The FY2023-24 and FY2024-25 reports describe no AI product. The portal handles personal health records of tens of millions of people, but HSTP has published no data-protection, privacy or consent policy of its own. Privacy governance sits with MoHFW/NHSRC as the platform owner. If HSTP moves into AI analytics on portal data, it should be asked about this.",
+    "sources": [
+      "https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2022-23.pdf (T3)",
+      "https://hstpindia.blogspot.com/2024/01/hstp-commences-work-on-national.html (T3)",
+      "https://www.hstp.org.in/wp-content/uploads/2026/03/annual-report-fy-2024-25.pdf (T3)"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "The formula would give Strong (Tech-building + tested Pass + AI N/A). It is held at Good as a judgment call, flagged for human review, because the tech-building is borderline. HSTP runs and maintains the government-owned National NCD Portal at very large scale (more than 105M screenings in FY2023-24), but Dell and Tata Trusts built it. HSTP has no CTO, open-source code or engineering hiring. Its documented mandate (Phase II) ended Oct 2025, and continuation is unverified while NHSRC is hiring its own IT firm for the portal. Its core identity is policy, technical assistance and research, not building technology. If the program team counts platform operation, release management and the Digital LMS as tech-building, the rating becomes Strong.",
+  "founders": [
+    {
+      "name": "Prof. (Dr.) Maharaj Kishan Bhan",
+      "role": "Founder (with Tata Trusts). Deceased 26 Jan 2020.",
+      "linkedin": "Not found",
+      "background": "Paediatrician and scientist. His AIIMS team isolated rotavirus strain 116E, which became Bharat Biotech's Rotavac vaccine. Secretary, Department of Biotechnology, Govt of India (c. 2004/05-2012); helped set up BIRAC. HSTP's About page names him as founder alongside Tata Trusts, and the FY2021-22 report calls him 'HSTP's pillar of strength'.",
+      "full_time": "No",
+      "full_time_evidence": "Died 26 January 2020 in New Delhi (PATH, Deccan Herald, Wikipedia). He was not an operating founder.",
+      "sources": [
+        "https://www.hstp.org.in/about/ (T3)",
+        "https://www.path.org/our-impact/articles/celebrating-dr-mk-bhan-the-visionary-scientist-behind-indias-rotavirus-vaccine/ (T2)",
+        "https://www.deccanherald.com/national/maharaj-kishan-bhan-the-man-behind-rotavirus-vaccine-passes-away-798380.html (T2)",
+        "https://en.wikipedia.org/wiki/Maharaj_Kishan_Bhan (T4)"
+      ]
+    },
+    {
+      "name": "Tata Trusts (institutional founder and promoter)",
+      "role": "Founding institution. HSTP is 'incorporated under the aegis of Tata Trusts' and 'a Tata Trusts initiative'. Tata Trusts seeded it and remains its main funder. Board directors include Burzis Taraporevala (Senior Advisor, Tata Trusts) and HSD Srinivas (Director, Health, Tata Trusts).",
+      "linkedin": "https://www.linkedin.com/company/tata-trusts/",
+      "background": "One of India's largest philanthropies, which holds about 66% of Tata Sons.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Not applicable to an institution. Governance is through board seats held by Tata Trusts executives.",
+      "sources": [
+        "https://www.hstp.org.in/ (T3)",
+        "https://www.hstp.org.in/board-advisory/ (T3)",
+        "https://tatatrusts.org/our-work/healthcare/health-systems-strengthening/health-systems-transformation-platform (T2)"
+      ]
+    },
+    {
+      "name": "Rajeev Sadanandan",
+      "role": "Founding-phase CEO (not a named founder). He is listed as CEO on the NGO Darpan record (2020) and authored CEO messages in the FY2021-22 to FY2023-24 reports and the Jan 2024 blog. He is no longer on the leadership page.",
+      "linkedin": "Not found via search",
+      "background": "Former IAS officer, Kerala cadre (1985-2019). Additional Chief Secretary, Health, Kerala; former CEO of Rashtriya Swasthya Bima Yojana (national health insurance). MPhil in Applied Economics, CDS Thiruvananthapuram. Now a Pandemic Fund TAP expert.",
+      "full_time": "No",
+      "full_time_evidence": "The current HSTP leadership page lists Dr. Sita Rama Budaraju as CEO. The Pandemic Fund bio says Sadanandan was CEO 'till recently'.",
+      "sources": [
+        "https://www.hstp.org.in/wp-content/uploads/2025/03/NGO-Darpan.pdf (T1 record copy)",
+        "https://en.wikipedia.org/wiki/Rajeev_Sadanandan (T4)",
+        "https://www.thepandemicfund.org/node/58 (T2; read only via search snippet)",
+        "https://www.hstp.org.in/leadership/ (T3)"
+      ]
+    },
+    {
+      "name": "Dr. Sita Rama Budaraju",
+      "role": "Current Chief Executive Officer (not a founder)",
+      "linkedin": "Not found via search",
+      "background": "Physician and public-health and hospital administrator with 39+ years of experience. Government health services (National Malaria Eradication Programme epidemic response), Sir HN Reliance Foundation Hospital (JCI accreditation), Cerner Healthcare Solutions (healthcare IT) and medical education in Community Medicine. Currently Senior Advisor, Health, Tata Trusts.",
+      "full_time": "Unclear",
+      "full_time_evidence": "HSTP's own bio says he 'currently serves as Senior Advisor - Health' at Tata Trusts while CEO of HSTP, which suggests a concurrent or seconded role.",
+      "sources": [
+        "https://www.hstp.org.in/leadership/ (T3)",
+        "https://tatatrusts.org/topics/healthcare (T2; names 'Dr Sita Rama Budaraja' as health advisor; read via search snippet)"
+      ]
+    }
+  ],
+  "other_leadership": "Vineet Seth, CFO (ex-CRY). Dr. Pratheeba John, Associate Director & Interim Chief Program Officer (PhD Economics; ex-WHO India, MoHFW, NHSRC, Population Foundation of India). Source: https://www.hstp.org.in/leadership/",
+  "contact": "communications@hstp.org.in (org email on the site, annual reports and contact page). Contact page: https://www.hstp.org.in/contact-us/. LinkedIn: https://www.linkedin.com/company/hstpindia/",
+  "funding_backers": "Tata Trusts (founder and main funder). Infosys Foundation (Samagra Urban Mother and Child Project, Mysuru). Dell Technologies (NCD portal partnership; Dell grant of about Rs 1.26 crore in 2020-21 for the L2 TSU, per a Tata Trusts source seen via search snippet). Works with the Gates Foundation, WHO and BIRAC/CEEW (Odisha climate-resilient health project), per the leadership bios and the FY2024-25 report. Holds FCRA registration. FY2024-25 income Rs 14.08 crore (grants Rs 13.46 crore), expenditure Rs 13.52 crore, up from Rs 7.99 crore in FY2023-24 (FY2024-25 annual report financials, Rs '000). No Gates grant to this entity was verified in the Gates grants database.",
+  "team_size": "Small core team. The site lists 3 leaders and 10 staff. Employee benefit expense was Rs 1.42 crore in FY2024-25, down from Rs 2.09 crore in FY2023-24. Programme expenses rose to Rs 9.79 crore, so field and TSU staff are probably on programme budgets. No LinkedIn headcount could be read.",
+  "reach_metrics": "National NCD Portal, FY2023-24: 95.3M enrolled, 105.6M screenings, 10.7M on treatment. FY2024-25: 80.4M screening records. Portal live in 31-33 States/UTs and 600+ districts. HSTP gives targeted support in 45 districts across 7 states and has MoUs with 4 state governments.",
+  "recent_activity": "FY2024-25 annual report (signed 15 Sep 2025, uploaded to the site Mar 2026). Audited FY2024-25 statement and FCRA statement uploaded Dec 2025. A CEO change (Dr. Sita Rama Budaraju) and an interim CPO now appear on the leadership page. Newest blog and impact-story posts date from Mar 2025, so the site's editorial activity is thin.",
+  "red_flags": [
+    "Its technology role depends on a Tata Trusts-MoHFW MoU for the National NCD Portal that ran to October 2025, and no extension was found. NHSRC's 2025 EOI to hire its own IT firm for the portal suggests the government is taking support in-house.",
+    "Leadership turnover. The long-time CEO Rajeev Sadanandan has left. The new CEO also holds a Tata Trusts Senior Advisor role, and the programme head is 'Interim'.",
+    "The reach figures are the government NCD programme's totals. HSTP's own contribution is technical support, and there is no independent attribution.",
+    "L2 borderline, carried from the screen. HSTP is a policy and technical-assistance body that delivers no services directly, so a strict reading of 'think-tank' could challenge the Schedule VII (i) pass.",
+    "It is a Tata Trusts-anchored institution with Rs 14 crore annual income and a high-level board. It is not an early-stage founder-led start-up, which may fit an incubator programme poorly."
+  ],
+  "insights": [
+    "The real tech asset is operations, not ownership. HSTP has run release management, ABDM integration and helpdesk for one of the world's largest digital NCD screening systems (more than 100M screenings a year). Outreach could ask whether HSTP wants to build its own data and analytics layer on top of the portal, which its CEO said in 2024 was the plan. That would be a stronger incubator angle than its policy work.",
+    "Timing matters. The Phase II portal mandate ended Oct 2025, and the CEO and programme leadership are in transition. HSTP may now be redefining its digital-health strategy. The FY2024-25 CEO message says 'digital health innovation will receive increased attention'. This is an opening, but confirm first whether the NCD portal role continues.",
+    "The legal name differs from the brand. MCA and NGO Darpan records are under 'Forum for Health Systems Design and Transformation' (CIN U74999MH2018NPL309807). Use that name for due diligence. Note too that the NGO Darpan record still lists the former CEO and CFO."
+  ],
+  "level2_carryover": "L1 Pass (Section 8, NGO Darpan). L2 age Pass (incorporated 23 May 2018). Not-incubator Pass. Schedule VII (i) Pass, borderline: the work is technical assistance to government health systems, not direct service delivery.",
+  "unverified": [
+    "Whether HSTP still manages the National NCD Portal after Oct 2025.",
+    "How much of the portal code HSTP writes versus vendors.",
+    "LinkedIn profiles and headcount (no public snippets found).",
+    "MCA director list (Zauba Corp and thecompanycheck were blocked by a bot check). The registration was confirmed via the NGO Darpan record copy."
+  ],
+  "assessed_on": "2026-12-07"
+}

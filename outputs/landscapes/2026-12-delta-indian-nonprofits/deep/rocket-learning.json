@@ -1,0 +1,118 @@
+{
+  "name": "Rocket Learning",
+  "legal_name_note": "Ekho Foundation, CIN U80902DL2020NPL366388 ('NPL' = Section 8 licensed), incorporated 18 Jul 2020, Delhi. Sources: Tofler and thecompanycheck search snippets (T1; both pages returned 403, so the full record was not read); give.do lists the sub-type as Section 8; GPTW lists the employer as 'Rocket Learning (EKHO Foundation)'.",
+  "website": "https://rocketlearning.org/",
+  "one_liner": "Delhi-based Section 8 non-profit that turns India's government Anganwadi (public pre-school) network into play-based learning hubs. It runs WhatsApp parent and educator groups on its own tech back-end with behavioural nudges, AI assistants (Appu tutor; Shiksha Saathi built with OpenAI) and educator training, in partnership with MWCD and state governments.",
+  "sector": "Early childhood care and education (ECCE); Schedule VII (ii)",
+  "hq": "New Delhi, India",
+  "product": "WhatsApp-based parent/educator communities served from a centralised tech back-end with automated nudges, rewards and virtual report cards. Also: an AI habit-building coach for parents; Appu, a voice-first LLM tutor for children aged 3-6 built with Google.org Fellows and launched Mar 2025 (Hindi first, ~20 languages planned); Shiksha Saathi, a multilingual WhatsApp AI assistant for Anganwadi workers built with OpenAI and launched statewide in Maharashtra on 20 Feb 2026; a video library uploaded to the government Poshan app; educator training and certification; government systems and policy support.",
+  "tech_first": {
+    "status": "Tech-first (core): technology it builds is how the program is delivered",
+    "finding": "Delivery runs on Rocket Learning's own centralised back-end: automated nudges, gamified engagement and data at Anganwadi-group level, with WhatsApp as the channel. Mulago (Apr 2026) reports that about two-thirds of the $1.90 per child per year unit cost is technology. It builds AI products itself: Appu, an LLM voice tutor (Google.org $1.5M grant 2023, six-month Fellowship build 2024, launched Mar 2025), and Shiksha Saathi (with OpenAI, deployed statewide by the Maharashtra government in Feb 2026). It has a tech team: co-founder CTO Vishal Sunil (who has since posted that he is stepping down), a Head of AI & Data (Sudeep Gowrishankar), and roles such as Data Scientist, Product Manager-Personalisation (posted 29 Apr 2026, recommendation systems) and Product Analyst. IIT Ropar MoU on AI for ECCE. Not found: a public GitHub organisation (the GitHub user search showed none) or app-store listings.",
+    "sources": [
+      "https://rocketlearning.org/",
+      "https://blog.google/intl/en-in/transforming-early-childhood-education-with-appu-the-genai-powered-learning-companion/",
+      "https://analyticsindiamag.com/ai-news-updates/google-org-backed-rocket-learning-launches-ai-tutor-appu/",
+      "https://www.freepressjournal.in/mumbai/mumbai-maha-cm-devendra-fadnavis-launches-shiksha-saathi-ai-enabled-assistant-for-anganwadi-workers-statewide-at-india-ai-impact-summit-2026",
+      "https://www.mulagofoundation.org/portfolio/rocket-learning",
+      "https://jobs.ffwd.org/companies/rocket-learning/jobs/76649958-product-manager-personalisation",
+      "https://remotive.com/remote/jobs/data/data-scientist-5532104",
+      "https://www.tribuneindia.com/news/india/iit-ropar-rocket-learning-sign-mou-to-leverage-ai-for-early-childhood-education/",
+      "https://in.linkedin.com/in/vish2727"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Very large scale. Self-reported (T3, 2024-26): 6M children and parents, 400K Anganwadi workers, 18 states/UTs, 280 districts, about 30% of India's public pre-schools. Mulago (T2, Apr 2026): about 5M kids served, about 400K centres (~28% of India), projected 8M by 2026, $1.90 per child per year. Government adoption: MWCD/NIPCCD partnership; video library in the government Poshan app; statewide Maharashtra deployment of Shiksha Saathi (Feb 2026); co-founders sit on the national ECCE taskforce and curriculum committee. Independent evidence: AEA RCT registry AEARCTR-0017446 (Muralidharan, Romero, Singh, Keskar; Amravati, Maharashtra, Nov 2021-Nov 2023; published 26 Dec 2025). The base WhatsApp program engaged parents at scale but did NOT improve math or language. The intensive version improved learning by 0.12 SD at $3.39 per student. Mulago cites a separate third-party RCT showing +0.2 SD on developmental milestones, with no executive-function effect. A second RCT in Haryana (309 AWCs) has no results yet. Appu is still a pilot ('thousands of children'), with no published outcomes.",
+    "sources": [
+      "https://rocketlearning.org/",
+      "https://www.mulagofoundation.org/portfolio/rocket-learning",
+      "https://www.socialscienceregistry.org/trials/17446",
+      "https://www.socialscienceregistry.org/trials/16756",
+      "https://rocketlearning.org/who-we-are/",
+      "https://www.freepressjournal.in/mumbai/mumbai-maha-cm-devendra-fadnavis-launches-shiksha-saathi-ai-enabled-assistant-for-anganwadi-workers-statewide-at-india-ai-impact-summit-2026",
+      "https://blog.google/intl/en-in/transforming-early-childhood-education-with-appu-the-genai-powered-learning-companion/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "It uses generative AI with children (Appu) and with frontline workers (Shiksha Saathi, AI parent coach). Evidence found: a privacy policy aligned with India's DPDP Act, with a named Data Protection Officer (suresh.u@rocketlearning.org), a privacy@ address, verifiable parental consent for children's data where Rocket Learning is the data fiduciary, consent that can be withdrawn without losing program access, and only anonymised or aggregate data shared with donors and evaluators. Appu is limited to one structured session per day to limit screen time. It builds with established partners (Google.org, OpenAI) and runs research partnerships (J-PAL-linked RCTs, IIT Ropar). Not found: published AI or ethics principles, child-safety guardrails or content-moderation design for Appu, bias or safety evaluations of its LLM tools, or any mention of AI processors in the privacy policy. Launch coverage of Appu and Shiksha Saathi says nothing about safety.",
+    "sources": [
+      "https://rocketlearning.org/privacy-policy/",
+      "https://blog.google/intl/en-in/transforming-early-childhood-education-with-appu-the-genai-powered-learning-companion/",
+      "https://analyticsindiamag.com/ai-news-updates/google-org-backed-rocket-learning-launches-ai-tutor-appu/",
+      "https://www.freepressjournal.in/mumbai/mumbai-maha-cm-devendra-fadnavis-launches-shiksha-saathi-ai-enabled-assistant-for-anganwadi-workers-statewide-at-india-ai-impact-summit-2026"
+    ]
+  },
+  "L3_rating": "Strong",
+  "L3_reason": "Tech-first (core): it runs its own nudging and data back-end and builds LLM tools (Appu, Shiksha Saathi), with a CTO and AI/data team. Tested Pass: about 5-6M children and 400K Anganwadi workers, government deployments, and RCT evidence (0.12-0.2 SD for the intensive or measured versions). Responsible AI Partial: a DPDP privacy and consent policy with a DPO and a screen-time limit, but no published AI principles or safety evaluation. Caveats for the human reviewer: it is already large and heavily funded, so it is arguably beyond incubator stage, and the base WhatsApp program showed null learning effects in the Muralidharan et al. RCT.",
+  "founders": [
+    {
+      "name": "Azeez Gupta",
+      "role": "Co-founder (public face; announced Shiksha Saathi with OpenAI, Feb 2026)",
+      "linkedin": "Not found in search snippets",
+      "background": "IIT Delhi; Harvard Business School. Worked at Pratham Education Foundation (Jul 2019-May 2020) and held a Harvard education fellowship (2018-19, per an aggregator). Member of the Government of India ECCE Taskforce and a UNICEF working group. Ashoka Fellow (2025), Gates Goalkeeper, DRK Fellow, BW 40 Under 40, PMI Future 50 (2022). Namya Mahajan's brother.",
+      "full_time": "Yes",
+      "full_time_evidence": "Leads Rocket Learning publicly as co-founder (2026 Maharashtra launch). Ashoka and Skoll bios describe Rocket Learning as his venture, with no other current role.",
+      "sources": ["https://rocketlearning.org/who-we-are/", "https://www.ashoka.org/en/fellow/azeez-gupta", "https://www.pmi.org/future-50/2022-honorees/azeez-gupta", "https://www.freepressjournal.in/mumbai/mumbai-maha-cm-devendra-fadnavis-launches-shiksha-saathi-ai-enabled-assistant-for-anganwadi-workers-statewide-at-india-ai-impact-summit-2026"]
+    },
+    {
+      "name": "Namya Mahajan",
+      "role": "Co-founder",
+      "linkedin": "Not found in search snippets",
+      "background": "Harvard College (applied mathematics); Harvard Business School MBA. Previously at McKinsey, then led the SEWA Cooperative Federation in Gujarat (MD, 2017-19 per an aggregator). Serves on the Government of India ECCE Curriculum Committee. Forbes 30 Under 30 Asia, Elevate Prize winner, DRK Fellow, Mulago Rainer Arnhold Fellow.",
+      "full_time": "Yes",
+      "full_time_evidence": "Fellowships (Mulago, DRK) are tied to her role at Rocket Learning. A McKinsey alumni piece (Mar 2025) profiles her as Rocket Learning's founder. No other current role found.",
+      "sources": ["https://rocketlearning.org/who-we-are/", "https://www.mulagofoundation.org/fellows/namya-mahajan", "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2025-03-impact-first-rocket-learnings-mission-to-improve-school-readiness-in-india", "https://www.pressreader.com/india/business-standard/20210604/281861531432003"]
+    },
+    {
+      "name": "Siddhant Sachdeva",
+      "role": "Co-founder",
+      "linkedin": "Not found in search snippets",
+      "background": "IIT Delhi; IIM Calcutta. Former Project Leader at BCG (India and Indonesia). Forbes 30 Under 30, GLG Fellow, ECDAN member. Has written for the WEF on digital literacy.",
+      "full_time": "Likely",
+      "full_time_evidence": "Listed as co-founder on the current Who We Are page (2026). Left BCG to join (Business Standard, 2021). No other current role found, but no recent bio states his day-to-day role.",
+      "sources": ["https://rocketlearning.org/who-we-are/", "https://www.pressreader.com/india/business-standard/20210604/281861531432003", "https://www.weforum.org/agenda/authors/siddhanth-sachdeva/"]
+    },
+    {
+      "name": "Utsav Kheria",
+      "role": "Co-founder",
+      "linkedin": "Not found in search snippets",
+      "background": "St. Xavier's College Kolkata; IIM Ahmedabad. Co-founded and headed operations at EduBridge (vocational skilling). BW 40 Under 40, IIM-A Social Impact Alumni Award, Agency Fund Fellow, LSE 100x Disruptor, WISE speaker.",
+      "full_time": "Likely",
+      "full_time_evidence": "Listed as co-founder on the current Who We Are page. Deloitte and WISE bios present Rocket Learning as his current venture. No other current role found.",
+      "sources": ["https://rocketlearning.org/who-we-are/", "https://wise-qatar.org/biography/mr-utsav-kheria/", "https://www.deloitte.com/in/en/Industries/health-human-services/case-studies/rocket-learning.html"]
+    },
+    {
+      "name": "Vishal Sunil",
+      "role": "Co-founder and CTO (stepping down per his own LinkedIn post; undated)",
+      "linkedin": "https://in.linkedin.com/in/vish2727",
+      "background": "University of Rochester (2012-16, per RocketReach); MITx data and poverty coursework. Previously co-founded Kestrel Agritech (drone thermal imaging) and Parfect Market. Forbes 30 Under 30. Built Rocket Learning's tech stack and Appu.",
+      "full_time": "Unclear",
+      "full_time_evidence": "His LinkedIn snippet carries a post: 'As I step down as the CTO, I'm incredibly proud of the tech backbone we built' (date not visible). The current Who We Are page lists only four co-founders and omits him. theorg and Stackforce still show him as CTO, probably out of date. He was quoted as CTO in Mar 2025.",
+      "sources": ["https://in.linkedin.com/in/vish2727", "https://analyticsindiamag.com/ai-news-updates/google-org-backed-rocket-learning-launches-ai-tutor-appu/", "https://nextbillion.net/authors/vishal-sunil/", "https://rocketlearning.org/who-we-are/"]
+    }
+  ],
+  "contact": "Contact form at https://rocketlearning.org/ (query categories). privacy@rocketlearning.org is for privacy enquiries only. LinkedIn company page: https://www.linkedin.com/company/rocket-learning-org/. No general email is published.",
+  "funding_backers": "Gates Foundation, DRK Foundation, ACT Grants, Google.org ($1.5M AI for Global Goals grant, 2023, plus a Fellowship), Mulago (1.1M invested since 2022), The Agency Fund, Central Square Foundation, RippleWorks, FFWD, LGT Venture Philanthropy, Founders Pledge, Fidelity International, The Convergence Foundation, Twilio, Deloitte, Horace W. Goldsmith Foundation, Elevate Prize, MIT Solve and others (Who We Are page). OpenAI is a tech partner for Shiksha Saathi. The advisory council includes Ashish Dhawan, Iqbal Dhaliwal (J-PAL) and Margo Drakos (DRK).",
+  "team_size": "Not confirmed. AmbitionBox gives a 51-200 band (undated, T4). The sizeable program/PMU and trainer hiring suggests it may be larger. GPTW-certified (needs 10+ employees).",
+  "reach_metrics": "6M children and parents; 400K Anganwadi workers; 18 states/UTs; 280 districts; about 30% of India's public pre-schools (self-reported). About 5M kids and about 400K centres (Mulago, Apr 2026).",
+  "recent_activity": "20 Feb 2026: Maharashtra CM launched Shiksha Saathi (Rocket Learning and OpenAI) statewide at the India AI Impact Summit. 29 Apr 2026: Product Manager-Personalisation role posted. Mulago portfolio updated Apr 2026. Udaan 2026 ECCE convening.",
+  "red_flags": [
+    "The independent RCT (AEARCTR-0017446, published Dec 2025) found that the base WhatsApp program, its core at-scale model, did not improve children's math or language outcomes. Only the intensive version (+0.12 SD) worked. The self-reported '75% school-ready' rests on an internal index that Mulago calls an open question.",
+    "Co-founder CTO Vishal Sunil has posted that he is stepping down (date unverified) while the organisation leans more on AI. Tech leadership continuity is unclear.",
+    "No published responsible-AI principles or child-safety evaluation for an LLM tutor used by children aged 3-6. The privacy policy does not mention AI processors (e.g. OpenAI, Google).",
+    "Stage fit: Rocket Learning is already large, multi-state and backed by Gates, DRK, Google.org and Mulago, so it may be beyond incubator stage for The Delta."
+  ],
+  "insights": [
+    "The live strategic question is moving from WhatsApp delivery to government ownership (district-level posts, the Poshan app library) plus AI personalisation. Outreach framed around AI safety for young children, or around government handover of an AI layer, fits their current gap.",
+    "The rigorous evidence shows engagement alone is not enough and intensity drives learning. Their personalisation PM hire and the Appu tutor are their answer, which makes AI evaluation support (e.g. RCT design for Appu) a credible value proposition.",
+    "Rocket Learning already holds Indian state-level AI deployments with OpenAI (Maharashtra) and Google.org, so it could serve as an anchor or peer mentor in a cohort rather than a typical incubatee. The co-founders also sit on national ECCE committees, which gives policy reach."
+  ],
+  "level2_carryover": {
+    "L2_age": "Pass: Ekho Foundation incorporated 18 Jul 2020 (CIN U80902DL2020NPL366388)",
+    "not_incubator": "Pass",
+    "schedule_vii": "Pass (ii) education"
+  },
+  "assessed_on": "2026-12-07"
+}

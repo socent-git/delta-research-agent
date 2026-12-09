@@ -1,0 +1,18 @@
+{
+  "verified_on": "2026-12-06",
+  "reviews": [
+    {
+      "name": "CEGIS",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company (CEGIS Foundation, company limited by guarantee, CIN U85300DL2019NPL354371, RoC Delhi)",
+      "L1_note": "Section 8 status is now confirmed directly. CEGIS's audited FC balance sheet (YE 2024) heads the entity 'A company registered under section 8 of the Companies Act, 2013', and I extracted that text from the PDF myself. MCA-derived directories agree: CIN class NPL, guarantee company, active, zero share capital, directors Ashish Dhawan and Karthik Muralidharan. give.do lists 12A/80G. The site's FC Financials for FY2023-24 onward suggest an FCRA registration, but I did not check that. It is not a for-profit, a government body, a university or a foreign entity, though it works with state governments under MoUs. Namesake warning: the Bangladeshi 'CEGIS' (Center for Environmental and Geographic Information Services) is a different organization.",
+      "L1_source": "https://cegis.org/sites/default/files/financial-reports/FC%20Balance%20Sheet%20YE%202024.pdf (audited statement, T1/T3) ; https://www.tofler.in/cegis-foundation/company/U85300DL2019NPL354371 (T1, page returned 403; CIN and details taken from search snippet) ; https://www.registrationwala.com/company/cegis-foundation/U85300DL2019NPL354371 ; https://give.do/discover/19LF/cegis-foundation/ (T2)",
+      "L2": "Pass",
+      "L2_founded": "2019-08-28",
+      "L2_note": "Incorporated 28 Aug 2019; the CIN year is 2019. The earliest financials on cegis.org/financials are for FY2019-20, which fits a 2019 start. The Nov 2022 Karnataka MoU coverage also says 2019. I found no predecessor organization or earlier program. Karthik Muralidharan's long-standing J-PAL affiliation is a personal link, and no source says CEGIS came out of J-PAL. No 'since 20xx' claim earlier than 2019 turned up.",
+      "L2_source": "https://www.registrationwala.com/company/cegis-foundation/U85300DL2019NPL354371 (T1) ; https://cegis.org/financials (T3) ; https://udayavani.com/english-news/karnataka-govt-inks-mou-with-centre-for-effective-governance-of-indian-states (T2) ; https://onthinktanks.org/think-tank/cegis-foundation/ (T4)",
+      "reason": "Both passes hold. The audited statements confirm a Section 8 Indian non-profit, and the 2019 incorporation is backed by the CIN, the first financial year (FY2019-20) and news reports. No earlier predecessor was found."
+    }
+  ]
+}

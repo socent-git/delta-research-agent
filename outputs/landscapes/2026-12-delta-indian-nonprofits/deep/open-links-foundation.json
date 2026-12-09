@@ -1,0 +1,101 @@
+{
+  "name": "Open Links Foundation (OpenLinks Foundation)",
+  "legal_name_note": "Public charitable trust, Pune. give.do (T4) lists Registration No. E/7950/PUNE, PAN AAATO6204C, 12A AAATO6204CE20211, 80G AAATO6204CF20185, FCRA 83930766; CSR-1 'Not Available'. The org site confirms 80G. No MCA/CIN expected because it is a trust, not a Section 8 company. Trust registration date not seen in a T1 registry; the org says it was 'set up in 2017', and an aggregator profile (affluense.ai, T4) dates the founder's trustee role from June 2016. Both dates are after 1 Jan 2016, so L2.age holds either way. Not the same entity as 'Pune Open Foundation' (CIN U92419PN2017NPL171728), a namesake.",
+  "website": "https://vinoba.info/",
+  "one_liner": "Pune-based education trust that builds and runs the Vinoba app, a teacher-motivation and district-administration platform used by Zilla Parishad and government schools in Maharashtra, Chhattisgarh and other states.",
+  "sector": "Education (government school quality, teacher motivation, FLN), Schedule VII (ii)",
+  "hq": "403-404, 4th Floor, Kedari Landmark, Wanwadi, Pune 411040, Maharashtra",
+  "product": "Vinoba app (Android, package com.ticklinks.vinoba). Teachers post classroom work and are recognised peer-to-peer. Districts get monthly performance metrics and recognition ('Post of the Month', felicitations by Collectors and CEOs). Administrators get a decentralised data-collection and analysis toolkit. Academic modules cover FLN tests, scholarship and JNV practice tests with OMR sheets and automatic correction, Utkrisht monthly Class 10/12 exams, attendance tracking and JEE/NEET mentoring. Life-skills modules cover spoken English, poetry and spelling bee. Delivery has three levers: the app as 'backbone', two on-site officers per district, and a central back office doing software development, OMR design, data analysis and content curation. Before Vinoba, OLF developed tickLinks 2.0 (2019), an open-source teacher app launched with Bharti Foundation.",
+  "tech_first": {
+    "status": "Tech-first (core): the Vinoba app, which OLF builds and maintains, is the delivery backbone. It is paired with field officers who work alongside government district administrations.",
+    "finding": "The org's 'What We Do' page names the 'Vinoba App' as 'the backbone for the program'. It also lists a centralised back office whose work includes 'Software development and support: designing and reading OMRs, forms, developing new features, incorporating AI, troubleshooting and upgrades' plus data analysis. The leadership includes a Development Head, Shrikant Gurav ('10+ years in software development'). Chief of Staff Reena Dalmia also has a software background, and careers list an Associate (IT Ops) role. The app is on Google Play under package com.ticklinks.vinoba. OLF's earlier product, tickLinks 2.0, was described in 2019 as an 'open source mobile application' developed by OpenLinks Foundation for Bharti Foundation's Satya Bharti schools (Careers360, T2). The e-governance magazine Elets (Feb 2025, T2) describes the app's OMR auto-correction, district toolkit and recognition engine. No public GitHub organisation was found; a GitHub user search for 'ticklinks' returned only an unrelated personal account. The tech is real in-house software rather than off-the-shelf tools, though the model is 'tech + on-site district support' rather than pure tech.",
+    "sources": [
+      "https://vinoba.info/what-we-do/",
+      "https://vinoba.info/about-us/",
+      "https://egov.eletsonline.com/2025/02/vinoba-bhave-app-digital-governance-in-education/",
+      "https://news.careers360.com/bharti-foundation-openlinks-foundation-launch-ticklinks-20-mobile-app-for-teachers/amp",
+      "https://play.google.com/store/apps/details?id=com.ticklinks.vinoba"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "The app runs inside government systems at district scale, with formal Zilla Parishad partnerships. Independent T2 media: Free Press Journal (5 May 2023) reports the Pune ZP partnership, 11,000+ teachers active on the platform, about 3,500 schools in the FLN programme, about 8% of students improving at least one level, and expansion to 4 more Maharashtra districts with 12,500 schools and 40,000 teachers. Elets eGov (14 Feb 2025) reports 16-17 districts (9 Maharashtra, 7 Chhattisgarh), 28,000+ ZP schools, 1,05,000+ teachers and 23 lakh+ students; practice tests for about 50,000 students in 8 districts in 2023-24, with 31,163 teacher hours saved; a 15% rise in NIPUN students in Gariaband; and 210,787 Share-and-Learn posts from June 2023 to June 2024. Free Press Journal (26 Jul 2026) reports Nashik ZP honouring 29 teachers for March-June 2026 under the programme. Self-reported (T3, vinoba.info, 2026): 44 districts, 76,000 schools, 2.76 lakh teachers, 55 lakh students; 2025 expansion to 36 districts across Maharashtra, Chhattisgarh, Madhya Pradesh and Bihar; 37,000+ Pune students advanced at least one FLN level; a 68% rise in Gadchiroli Class 5 scholarship passes; an 11% rise in Gariaband Class 12 board passes; 176 test cycles in 2024-25; 6 lakh hours saved. Collector and ZP CEO testimonials (Jalgaon, Nagpur) and a Chief Minister of Chhattisgarh felicitation event are shown on the site. No independent (third-party) impact evaluation was found. Outcome figures are self-reported or relayed by media, and the MP and Bihar expansion is not independently confirmed.",
+    "sources": [
+      "https://www.freepressjournal.in/pune/pune-olf-partners-with-zp-to-improve-education-in-government-primary-schools",
+      "https://egov.eletsonline.com/2025/02/vinoba-bhave-app-digital-governance-in-education/",
+      "https://freepressjournal.in/pune/nashik-29-teachers-honoured-with-post-of-the-month-award-for-digital-teaching-innovation",
+      "https://vinoba.info/our-impact/",
+      "https://vinoba.info/about-us/",
+      "https://vinoba.info/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "No evidence",
+    "finding": "AI use is marginal or emerging. The only mention is the back-office task list, which includes 'incorporating AI' (vinoba.info/what-we-do). Media descriptions of the app (Elets 2025, FPJ 2023 and 2026) mention no AI; the automation they describe is OMR auto-correction. No AI principles, bias or safety evaluation, or responsible-AI partnership was found. No privacy policy was found on vinoba.info (/privacy-policy/ returns 404), even though the app holds teacher, student-test and attendance data from government schools. The Play Store listing could not be read in full to check its linked privacy policy. This would become N/A if a human check confirms that no AI is in production.",
+    "sources": [
+      "https://vinoba.info/what-we-do/",
+      "https://vinoba.info/privacy-policy/",
+      "https://egov.eletsonline.com/2025/02/vinoba-bhave-app-digital-governance-in-education/"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "OLF builds its own platform (Vinoba app, plus the earlier open-source tickLinks app) and has a software development team. The app is deployed through government district administrations: independently reported at 16-17 districts, 28,000+ schools and 1 lakh+ teachers (Feb 2025), and self-reported at 44 districts and 2.76 lakh teachers (2026). Tech and testing would justify Strong. It is held at Good only because the org says it is 'incorporating AI' and has no public privacy policy or responsible-AI evidence. AI appears minor, so a human reviewer could reasonably move it to Strong if AI is not yet in production.",
+  "founders": [
+    {
+      "name": "Sanjay Dalmia",
+      "role": "Founder & CEO; President / Founder Trustee",
+      "linkedin": "Not found: no LinkedIn profile URL for this Sanjay Dalmia surfaced in search snippets. Beware the namesake Sanjay Dalmia, Chairman of the Dalmia Group, New Delhi, an unrelated industrialist.",
+      "background": "B.Tech, IIT Delhi; MBA, IIM Ahmedabad (org About page). Banking and fintech career: System Analyst at Contech Control Services (1988-90), HSBC Relationship Manager (1992-95), Head of Trade Services at ABN AMRO Bank India (1995-2001), CEO of CashTech Solutions India (2001-16) and CEO & MD of Fundtech India Ltd (affluense dates this 2007-2016; the org About page says 2011-2016). Founded OpenLinks Foundation in 2016/17. Earlier led OLF's tickLinks 2.0 open-source teacher app with Bharti Foundation (2019).",
+      "full_time": "Yes",
+      "full_time_evidence": "The org lists him as Founder & CEO. The aggregator profile shows OpenLinks Foundation (CEO & Founder Trustee, Jun 2016-present) as his only current role, after leaving Fundtech in June 2016. Media credit him as founder of OLF in 2019, 2023 and 2025 coverage.",
+      "sources": [
+        "https://vinoba.info/about-us/",
+        "https://www.affluense.ai/profile/sanjay-dalmia-openlinks-foundation-a30f95",
+        "https://www.freepressjournal.in/pune/pune-olf-partners-with-zp-to-improve-education-in-government-primary-schools",
+        "https://news.careers360.com/bharti-foundation-openlinks-foundation-launch-ticklinks-20-mobile-app-for-teachers/amp",
+        "https://give.do/discover/19DA/open-links-foundation/"
+      ]
+    }
+  ],
+  "other_leadership_note": "Not labelled as co-founders: Reena Dalmia (Chief of Staff; Vice-President/trustee per give.do; 15+ years in software development and management), Vishvajit Pawar (COO; Gandhi Fellow, 12+ years in the social sector), Rajeev Kumar Singh (Strategy & Networking; 27 years corporate; boards of Snehalaya and Myna Mahila Foundation), Shrikant Gurav (Development Head), Vijayan Krishnakutty (Director/trustee per give.do). Sources: https://vinoba.info/about-us/ , https://give.do/discover/19DA/open-links-foundation/",
+  "contact": "contact@openlinksfoundation.org (org site footer); US donor queries: sowmya@openlinksfoundation.org; LinkedIn: https://www.linkedin.com/company/openlinks-foundation/",
+  "funding_backers": "Donors listed on the org site (T3): JC Flowers, HSBC, Meta, EY, The/Nudge Institute, KR Shroff Foundation, Kotak, IIM Ahmedabad, GE Shipping, Rustomjee, Mastek Foundation, Koita Foundation, Bandhan Bank, IndusInd Bank, Persistent Foundation, Sesame Street, WestBridge Capital, MM Forgings, Metta Social and others. In-kind support comes from refurbished-laptop partners (Persistent, GS Lab, Finastra, Coforge, TomTom and others). It has FCRA registration and a US 501(c)(3) conduit via Arpan Foundation. No grant amounts or financials were found; no independent funder page confirming a grant was found.",
+  "team_size": "100+ employees per a T4 directory (village.ai). Consistent with the model of two on-site officers per district across 36-44 districts plus a Pune back office. Careers page lists many open Project Officer, Program Manager and Division Manager roles.",
+  "reach_metrics": "Independent (Feb 2025): 16-17 districts, 28,000+ ZP schools, 1,05,000+ teachers, 23 lakh+ students. Self-reported (2026): 44 districts, 76,000 schools, 2,76,000 teachers, 55,00,000 students, in Maharashtra, Chhattisgarh, Madhya Pradesh and Bihar. Cost claim: Rs 25 per student.",
+  "recent_activity": "26 Jul 2026: Free Press Journal reports Nashik ZP 'Post of the Month' awards to 29 teachers for March-June 2026 work under the Vinoba programme. The site reports 1,36,600+ life-skills posts in 2025-26, shows uploads dated 2026/04, and has active hiring for many district roles.",
+  "red_flags": [
+    "No public privacy policy on vinoba.info (/privacy-policy/ 404), while the app processes teacher and student data from government schools. This matters more because the org says it is 'incorporating AI'.",
+    "Impact outcomes (FLN gains, exam pass rates) are self-reported or media-relayed; no independent or third-party evaluation was found.",
+    "Reach figures differ by source (16 vs 17 districts in the same 2025 article; 36 vs 44 districts on the org site). The Madhya Pradesh and Bihar expansion is not independently confirmed.",
+    "Founder's Fundtech tenure is dated differently by the org (2011-16) and an aggregator (2007-16); minor.",
+    "Trust registration date was not confirmed in a T1 registry (NGO Darpan not found in this pass). The '2017' founding year comes from the org and directories."
+  ],
+  "insights": [
+    "The/Nudge Institute and Koita Foundation are already listed as OLF donors. A warm intro through the Nudge network is likely available, and The Delta should check for any existing relationship before cold outreach.",
+    "The founder is a former fintech CEO (Fundtech, CashTech) with an IIT/IIM background. He has built tech-led products twice (tickLinks with Bharti Foundation in 2019, then Vinoba). The pitch should be about scaling a govt-embedded platform and AI readiness, not basic tech-building.",
+    "The model's real moat is government embedding: ZP and DIET partnerships, Collector and CEO-led recognition events, and a Chhattisgarh CM felicitation. Its declared next step is 'incorporating AI', so responsible-AI and data-governance support (it has no public privacy policy) is a concrete value-add to offer."
+  ],
+  "level1_level2_carried": "Passed L1 (registered Indian trust with 12A/80G/FCRA) and L2 (registered 2016/2017; delivers its own program, not an incubator; Schedule VII (ii) education) per the screen stage.",
+  "assessed_on": "2026-12-08",
+  "source_tiers": {
+    "T1": [],
+    "T2": [
+      "https://www.freepressjournal.in/pune/pune-olf-partners-with-zp-to-improve-education-in-government-primary-schools",
+      "https://freepressjournal.in/pune/nashik-29-teachers-honoured-with-post-of-the-month-award-for-digital-teaching-innovation",
+      "https://egov.eletsonline.com/2025/02/vinoba-bhave-app-digital-governance-in-education/",
+      "https://news.careers360.com/bharti-foundation-openlinks-foundation-launch-ticklinks-20-mobile-app-for-teachers/amp"
+    ],
+    "T3": [
+      "https://vinoba.info/",
+      "https://vinoba.info/about-us/",
+      "https://vinoba.info/what-we-do/",
+      "https://vinoba.info/our-impact/",
+      "https://www.linkedin.com/company/openlinks-foundation/"
+    ],
+    "T4": [
+      "https://give.do/discover/19DA/open-links-foundation/",
+      "https://www.affluense.ai/profile/sanjay-dalmia-openlinks-foundation-a30f95",
+      "https://village.ai/company/openlinks-foundation"
+    ]
+  }
+}

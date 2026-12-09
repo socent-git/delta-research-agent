@@ -1,0 +1,109 @@
+{
+  "name": "Ally (Ally For Mental Health Foundation)",
+  "website": "https://helloally.ai/",
+  "one_liner": "Not-for-profit building open-source AI tools for India's mental health workforce: Ally Learn (trainer-led courses, multilingual voice AI clients for roleplay, AI debrief, human supervisor review) and Ally Assist (session transcription and notes copilot).",
+  "sector": "Health / mental health workforce training (Schedule VII (i) health care; (ii) vocational skills)",
+  "hq": "Mumbai, Maharashtra (from co-founder Kriti Krishnan's LinkedIn location; no registered address found)",
+  "founded_note": "Site copyright '(c) 2025 Ally For Mental Health Foundation'; engineering partner KeyValue Systems reports collaboration since October 2024. Both after 2016.",
+  "tech_first": {
+    "status": "Tech-first (core): Ally's own software is how it delivers its work. It runs a multi-repo platform with a public developer wiki that is actively maintained (pages reconciled on 2026-12-07).",
+    "finding": "Ally builds and runs its own software platform. Its public developer wiki (tech.helloally.ai) documents several repos: ally-be (NestJS backend, multi-tenant, role-based access), ally-ai (FastAPI + Weaviate: summaries, transcription, nudges), ally-ai-learn (LiveKit + LangGraph voice training agent), ally-web (Next.js/React dashboards), ally-mobile, infra (Terraform/Ansible on Hetzner + AWS), and an Ally-side deployment of the open-source 'calibrate' voice-agent evaluation framework (from ARTPARK). A generated stats page dated 2026-12-07 counts 481 PostgreSQL entities, 901 migrations, 99 backend feature modules and 14 TTS/STT/LLM providers. The wiki says the projects are MIT-licensed open source under GitHub org HelloAllyTech. I could not open the GitHub repos from this session (GitHub access blocked), so their public visibility is unverified. The team includes two Founding Engineers, a Product & Research Manager, and a 'Product Engineering Steward' (Ajey Gore, ex-Group CTO Gojek). KeyValue Systems (an outsourced engineering firm) reports a 10-person build team on Ally since Oct 2024 and lists the stack (OpenAI, Deepgram, ElevenLabs, Sarvam, Hume, Gemini; AWS). The ACT Grants portfolio describes Ally as 'Building an open-source tech stack to scale and supercharge India's mental health workforce'.",
+    "sources": [
+      "https://tech.helloally.ai/wiki/index.md",
+      "https://tech.helloally.ai/wiki/platform/overview.md",
+      "https://tech.helloally.ai/wiki/platform/stats.md",
+      "https://tech.helloally.ai/wiki/repos/calibrate.md",
+      "https://helloally.ai/team",
+      "https://helloally.ai/ally-learn",
+      "https://helloally.ai/ally-assist",
+      "https://www.keyvalue.systems/success-stories/ally/",
+      "https://www.actgrants.in/portfolio"
+    ]
+  },
+  "tested": {
+    "status": "Partial",
+    "finding": "The platform is live: the developer wiki marks multi-tenant learner, roleplay and debrief features 'Live', and the product ships in several Indian languages. Ally Learn lists 13 named design partners: Sangath, SCARF, KHPT, Agatsu Foundation, Institute of Palliative Medicine, Lissun, Amaha, PARC, Wysa, Allen Institute and Yale School of Medicine. Search snippets mention a Sangath session (about early 2026) that used an Ally-powered AI client simulation. ElevenLabs named Ally an India partner of its Impact Program at the India AI Impact Summit (Feb 2026), for voice simulations to train teachers, ASHA workers and caregivers. However, I found no public numbers on learners, sessions or counsellors trained, no state or government deployment, and no evaluation results. The organization is about one year old, so its reach is real (well-known partners) but not quantified.",
+    "sources": [
+      "https://helloally.ai/ally-learn",
+      "https://tech.helloally.ai/wiki/platform/concepts.md",
+      "https://businessnewsthisweek.com/business/elevenlabs-impact-program-expands-into-india-and-launches-professors-initiative/",
+      "https://analyticsindiamag.com/ai-news/elevenlabs-expands-impact-programme-to-india-launches-professors-initiative-at-iit-delhi",
+      "https://www.keyvalue.systems/success-stories/ally/"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Pass",
+    "finding": "AI is central to Ally (LLM voice clients, AI debrief, transcription and summaries). The public evidence of responsible practice is substantial but sits mostly in engineering documentation, not in a published AI-principles page. (1) Human in the loop: Ally Learn has trainers and supervisors review practice sessions ('Human feedback in the loop'), and a wiki page on AI-product patterns says 'Model proposes, person decides: provenance, human-in-the-loop review'. (2) Safety evaluation: an 'AI Lab' collects structured human and LLM-judge evaluations, there is a language-quality evaluation and root-cause-analysis process, voice agents are benchmarked with calibrate, and a 'Safety core' adds a crisis-text floor that cannot be switched off, a go-live crisis check in every enabled language, escalation alerts, and safety-pack rules that fail closed. (3) Privacy: per-chatbot data retention, an erase-in-chat option, memory consent, time-limited staff access with view logs, a HIPAA-compliance claim, and Ally Assist describes itself as 'Privacy-first; we don't store your data'. (4) Openness: the platform says it is open source under MIT. Gaps: the privacy policy (updated 2025-09-08) is a generic SaaS template that does not mention AI, India's DPDP Act or model training, and it allows third-party session-replay recording. No external audit or responsible-AI partnership was found apart from the OpenAI and ElevenLabs impact programs.",
+    "sources": [
+      "https://helloally.ai/ally-learn",
+      "https://helloally.ai/ally-assist",
+      "https://helloally.ai/policy",
+      "https://tech.helloally.ai/wiki/index.md",
+      "https://tech.helloally.ai/wiki/platform/assistants-safety-and-data.md",
+      "https://tech.helloally.ai/wiki/platform/overview.md"
+    ]
+  },
+  "L3_rating": "Good",
+  "L3_reason": "Ally is tech-first at its core (its own open-source multi-repo AI platform, actively maintained) and shows good responsible-AI evidence (human in the loop, safety and evaluation tooling, privacy controls). Testing is only Partial: the platform is live with 13 named design partners (Sangath, Wysa, Amaha, SCARF, KHPT, Yale School of Medicine and others) and an ElevenLabs Impact Program partnership, but no reach numbers or evaluation are published. Under the rating rule, 'testing only Partial' gives Good. Ally would move to Strong once usage or outcome numbers are published.",
+  "founders": [
+    {
+      "name": "Kriti Krishnan",
+      "role": "Co-Founder (public face; quoted for Ally in the ElevenLabs announcement; first contact listed on the site)",
+      "linkedin": "https://www.linkedin.com/in/kriti-krishnan-005927108/",
+      "background": "Law degree from the University of Mumbai and an MPH from Yale. Led philanthropic investments in health tech, set up Mann Talks (a national mental-health helpline), and advised philanthropists and large NGOs. Earlier worked at ACT Grants, Dasra and Shardul Amarchand Mangaldas. Wrote an op-ed in The Pioneer (13 Oct 2026) as co-founder of Ally for Mental Health Foundation.",
+      "full_time": "Likely",
+      "full_time_evidence": "Her LinkedIn headline (search snippet) reads 'Kriti Krishnan - Ally for Mental Health', with no other current role shown. The Pioneer bio (Oct 2026) names Ally as her organization. She is the primary contact on the website. No explicit 'full-time' statement was found.",
+      "sources": ["https://helloally.ai/team", "https://www.linkedin.com/in/kriti-krishnan-005927108/", "https://dailypioneer.com/news/its-okay-to-not-be-okay-but-who-is-there-to-help"]
+    },
+    {
+      "name": "Sandeep Malhotra",
+      "role": "Co-Founder (tech, product and design lead by his bio)",
+      "linkedin": "https://www.linkedin.com/in/linkedinsandeepmalhotra/",
+      "background": "Self-taught engineer with an MBA from MICA. Describes himself as neurodivergent. Has built digital mental health products for about 10 years. Led product and marketing roles at global SaaS companies. Co-founded two mental health ventures, Betterly (Crunchbase lists him as Managing Director) and Gentle Reminder (digital nudges for mental health, on Product Hunt).",
+      "full_time": "Likely",
+      "full_time_evidence": "His team-page bio frames earlier roles as 'Prior to Ally'. He is the second contact listed on the site. Crunchbase still lists him at Betterly, which may be out of date. No explicit full-time statement was found.",
+      "sources": ["https://helloally.ai/team", "https://www.crunchbase.com/organization/betterly", "https://www.producthunt.com/products/gentle-reminder/makers"]
+    },
+    {
+      "name": "Mohit Bhatnagar",
+      "role": "Co-Founder (non-executive / patron by all evidence)",
+      "linkedin": "https://www.linkedin.com/in/mohit-bhatnagar-8228474/",
+      "background": "Managing Director at Peak XV Partners (formerly Sequoia India) since 2006, investing in consumer internet, payments, SaaS, healthtech and AI. One of the co-founders of ACT Grants, the venture-philanthropy platform that funds Ally.",
+      "full_time": "No",
+      "full_time_evidence": "Ally's own team page says he 'is a Managing Director at Peak XV since 2006', which is a full-time VC role.",
+      "sources": ["https://helloally.ai/team"]
+    }
+  ],
+  "contact": "kriti.krishnan@helloally.ai and sandeep.malhotra@helloally.ai (both published on https://helloally.ai/team). LinkedIn page: https://www.linkedin.com/company/hello-ally/",
+  "funding_backers": "ACT Grants: Non-Profit, Seed stage, 'Act 2.0' cohort (T2, actgrants.in/portfolio). C-CAMP / MeitY TIDE 2.0 Entrepreneur-in-Residence: government funding and incubation. OpenAI Impact Program: credits and advisory. ElevenLabs Impact Program: free enterprise voice-AI licences, announced at the India AI Impact Summit in Feb 2026. United Way is listed as a partner or supporter (nature not stated). Grant amounts were not found.",
+  "team_size": "Small. The team page lists 8 people: 3 co-founders, a Clinical Consultant (Tanuja Babre, ex-head of iCALL at TISS), a Product Engineering Steward (Ajey Gore, Peak XV operating partner and ex-Gojek Group CTO), 2 Founding Engineers and a Product & Research Manager. Advisors are Aparna Piramal Raje, Sandeep Singhal and Nachiket Mor. Separately, KeyValue Systems reports a 10-person outsourced build team (AI, UX, backend, frontend, QA, DevOps, SecOps, PM).",
+  "reach_metrics": "No quantified reach is published. Ally lists 13 named design partner organizations (community mental health, service providers and academic institutions) and says the platform supports major Indian languages.",
+  "recent_activity": "The developer wiki stats page was regenerated on 2026-12-07, and the platform overview was reconciled on 2026-11-09. Kriti Krishnan's op-ed in The Pioneer appeared on 2026-10-13. The ElevenLabs Impact Program India partnership was announced at the India AI Impact Summit in Feb 2026.",
+  "red_flags": [
+    "Legal entity not verified in any registry: no MCA, Zauba, Tofler or NGO Darpan record for 'Ally For Mental Health Foundation' was found. Level 1 rests on the site's 'NOT FOR PROFIT' label, its copyright line and ACT Grants' 'Non-Profit' tag. Get the CIN and 12A/80G details at outreach.",
+    "Governance overlap: co-founder Mohit Bhatnagar co-founded ACT Grants, which funds Ally, and Kriti Krishnan previously worked at ACT Grants. This is not improper in itself, but ACT's backing is not an arm's-length signal.",
+    "Only two founders appear to work on Ally day to day. The third co-founder is a sitting Peak XV MD. Much of the engineering appears to be outsourced to KeyValue Systems.",
+    "No reach or outcome numbers have been published yet. The organization is about one year old.",
+    "The privacy policy is a generic US-style SaaS template ('state and federal laws', HIPAA). It does not mention AI or DPDP and allows third-party session replay. This is a sensitive gap for a mental-health product.",
+    "The open-source claim could not be checked directly because GitHub was not reachable from this session. One component (calibrate) comes from ARTPARK under CC BY-SA, not MIT."
+  ],
+  "insights": [
+    "Ally is a 'workforce infrastructure' play, not a consumer app. It sells to training organizations as tenants (Sangath, SCARF, KHPT, Wysa, Amaha) and aims at the non-specialist cadre (teachers, ASHAs, caregivers). This fits The Delta's tech-for-systems lens. The open question is a path to government programs such as Tele-MANAS or NHM training.",
+    "The engineering is unusually mature for a one-year-old non-profit. Its public wiki runs with CI-enforced docs, LLM-judge evaluation, safety packs, and agent-driven development ('Builder Agent'). A useful discussion topic is how they will measure learning outcomes, since the AI-simulated practice literature (for example, Stanford's RCT) gives them a ready evaluation design.",
+    "Kriti Krishnan comes from ACT Grants and Dasra and is articulate in public (Pioneer op-ed arguing India should 'measure which design actually improves access, quality and continuity of care'). Pitching The Delta around rigorous evaluation and moving from design partners to measured scale is likely to land well."
+  ],
+  "level2_recheck": {
+    "age": "Pass: started 2024-25.",
+    "not_incubator": "Pass: Ally builds its own tools. It is itself incubated (C-CAMP TIDE EiR) and does not incubate others.",
+    "schedule_vii": "Pass: (i) health care (mental health care capacity); (ii) vocational skills (counsellor and frontline worker training)."
+  },
+  "source_tiers": {
+    "T1": "None found (registry search on Zauba/Tofler/TheCompanyCheck returned no match).",
+    "T2": ["https://www.actgrants.in/portfolio", "https://businessnewsthisweek.com/business/elevenlabs-impact-program-expands-into-india-and-launches-professors-initiative/", "https://dailypioneer.com/news/its-okay-to-not-be-okay-but-who-is-there-to-help"],
+    "T3": ["https://helloally.ai/", "https://helloally.ai/team", "https://helloally.ai/ally-learn", "https://helloally.ai/ally-assist", "https://helloally.ai/policy", "https://tech.helloally.ai/wiki/index.md", "https://www.linkedin.com/in/kriti-krishnan-005927108/"],
+    "T3_partner": ["https://www.keyvalue.systems/success-stories/ally/"],
+    "T4": ["https://www.crunchbase.com/organization/betterly", "https://www.producthunt.com/products/gentle-reminder/makers"]
+  },
+  "unverified": ["Public visibility of the HelloAllyTech GitHub repos", "Registration type and number (Section 8 / CIN)", "Number of learners or sessions", "Exact date of the ElevenLabs announcement (coverage ties it to the India AI Impact Summit, Feb 2026)"],
+  "assessed_on": "2026-12-07"
+}

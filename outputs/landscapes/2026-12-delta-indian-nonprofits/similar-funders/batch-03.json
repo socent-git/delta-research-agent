@@ -1,0 +1,364 @@
+{
+  "funders": [
+    {
+      "name": "Skoll Foundation",
+      "website": "https://skoll.org",
+      "hq": "Palo Alto, USA (no India office found)",
+      "type": "Private foundation; gives unrestricted awards and grants to social entrepreneurs",
+      "portfolio_url": "https://skoll.org/community/awardees/",
+      "portfolio_public": "Yes. A public directory of about 139 Skoll Awardees, filterable by issue area and countries served.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Each Skoll Award gives USD 2M in unrestricted funding to social-innovation organisations (T3).",
+          "source": "https://skoll.org/about/skoll-awards/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Has an India portfolio but no India office. Indus Action (India) won a 2026 Skoll Award of USD 2M (T2 press release, confirmed by DRK news). Noora Health and SaveLIFE Foundation are earlier India-linked awardees (T2 search snippets).",
+          "source": "https://www.prnewswire.com/in/news-releases/skoll-foundation-announces-indias-indus-action-as-a-2026-skoll-award-for-social-innovation-recipient-302734810.html"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Not tech-first. The awards page does not mention technology. Some awardees are tech-driven, e.g. Indus Action's open-source benefit-delivery tools and Benetech.",
+          "source": "https://www.drkfoundation.org/news/smartstart-and-indus-action-receive-the-2026-skoll-award-for-social-innovation/"
+        },
+        {
+          "attribute": "4 Early/growth-stage, young orgs",
+          "score": 0.5,
+          "evidence": "Targets organisations at an inflection point that are 'poised to scale' and working above community level. These are proven, growth-stage organisations, not young ones (T3).",
+          "source": "https://skoll.org/about/skoll-awards/"
+        },
+        {
+          "attribute": "5 Scale and evidence-backed impact",
+          "score": 1,
+          "evidence": "Its criteria require proven impact and a system 'poised to shift' at sub-national, national or global scale (T3).",
+          "source": "https://skoll.org/about/skoll-awards/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Awardees work in health, education, justice, climate, livelihoods and governance. Indus Action, for example, works on access to welfare benefits (T2).",
+          "source": "https://skoll.org/community/awardees/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Awardees join a global community and get Skoll network collaboration, media access, fundraising opportunities and the Skoll World Forum (T3).",
+          "source": "https://skoll.org/about/skoll-awards/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "Public awardee directory (T3).",
+          "source": "https://skoll.org/community/awardees/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Gives USD 2M in unrestricted funding per award (T3).",
+          "source": "https://skoll.org/about/skoll-awards/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0.5,
+          "evidence": "The Skoll World Forum has held sessions on 'AI for good', e.g. with Digital Green's Farmer.chat (T2 sponsored media snippet). No dedicated responsible-AI or DPG grant programme was found.",
+          "source": "https://sponsored.foreignpolicy.com/?p=4652"
+        }
+      ],
+      "total": 8.5,
+      "summary": "Strong match (8.5/10) on unrestricted, scale-focused funding, a public portfolio and India awardees such as Indus Action (2026). Weak spots: it backs proven organisations at an inflection point rather than young ones, it is not tech-first, and it has no India office."
+    },
+    {
+      "name": "Dasra",
+      "website": "https://www.dasra.org",
+      "hq": "Mumbai, India",
+      "type": "Indian strategic-philanthropy intermediary and 'systems orchestrator'; runs donor collaboratives and regranting funds",
+      "portfolio_url": "https://dasra.org/our-partners",
+      "portfolio_public": "Partly. There is a partners page, and the Rebuild India Fund has a state-wise portfolio map at rebuildindiafund.org/portfolio/. No single scannable grantee list was found.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Regrants to NGOs through the Rebuild India Fund (pooled, flexible funding for 5 years) and Grassroot Non-Profit Support (long-term flexible funding) (T3).",
+          "source": "https://rebuildindiafund.org/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Indian organisation, headquartered in Mumbai, that works only in India (T3).",
+          "source": "https://www.dasra.org"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Not tech-first as a funder, but runs Project Tech4Dev, which provides open-source tech, data and AI tools to more than 200 Indian NGOs (T3).",
+          "source": "https://dasra.org/what-we-do/project-tech4dev"
+        },
+        {
+          "attribute": "4 Early/growth-stage, young orgs",
+          "score": 0.5,
+          "evidence": "Began as a venture-philanthropy fund for early-stage Indian non-profits. It now funds grassroots NGOs through the Rebuild India Fund, which sets no stated age limit. The 'Dasra Accelerator' named in the candidate note could not be verified.",
+          "source": "https://rebuildindiafund.org/"
+        },
+        {
+          "attribute": "5 Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Its systems-change framing and Research and Insights programme support impact, but none of the fetched pages states an explicit 'evidence-backed impact at scale' grant criterion (T3).",
+          "source": "https://dasra.org/what-we-do"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Works on adolescents and youth, gender, climate (ClimateRISE), sanitation, family welfare and workers (T3).",
+          "source": "https://dasra.org/what-we-do"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Provides needs-based capacity building (50+ spaces a year through the Rebuild India Fund), fractional CxOs and tech consulting through Tech4Dev, and funder advisory (T3).",
+          "source": "https://rebuildindiafund.org/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0.5,
+          "evidence": "Has a partners page and a Rebuild India Fund portfolio map, but no consolidated grantee list (T3).",
+          "source": "https://dasra.org/our-partners"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Rebuild India Fund gives 5 years of flexible funding, about USD 13,500 per NGO per year in general operating grants (T3 plus a T4 listing).",
+          "source": "https://rebuildindiafund.org/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 1,
+          "evidence": "Project Tech4Dev maintains open-source Digital Public Goods (Glific, Avni, Dalgo) and the Kaapi AI hub for NGOs (T3).",
+          "source": "https://dasra.org/what-we-do/project-tech4dev"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Good match (8/10). An India-native intermediary giving flexible 5-year grants to grassroots NGOs, with heavy capacity building and a strong tech-for-good and DPG arm (Project Tech4Dev). Weak spots: its grantee lists are fragmented, and the 'Dasra Accelerator' could not be verified."
+    },
+    {
+      "name": "Villgro",
+      "website": "https://villgro.org",
+      "hq": "Chennai, India (IIT Madras Research Park)",
+      "type": "Social-enterprise incubator and early-stage funder (Villgro Innovations Foundation, a non-profit)",
+      "portfolio_url": "https://villgro.org/companies/",
+      "portfolio_public": "Yes. A portfolio page lists current and graduated companies, filterable by sector and stage, with founder names and instruments.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 0.5,
+          "evidence": "Seed funding comes as equity, debt, grant or a mix. Recipients are mostly for-profit social enterprises, not non-profits (T3).",
+          "source": "https://villgro.org/incubation/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Indian incubator with more than 300 enterprises incubated across India (T3; Wikipedia T4 for history).",
+          "source": "https://villgro.org/"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 1,
+          "evidence": "Backs innovation-led ventures, e.g. BeamOptics' AI-powered milk analyser and Gramophone's agri-advisory platform (T3).",
+          "source": "https://villgro.org/companies/"
+        },
+        {
+          "attribute": "4 Early/growth-stage, young orgs",
+          "score": 1,
+          "evidence": "Portfolio stages are pre-revenue, market-ready and growth. Financing targets early commercialisation (T3).",
+          "source": "https://villgro.org/innovative-financing/"
+        },
+        {
+          "attribute": "5 Scale and evidence-backed impact",
+          "score": 1,
+          "evidence": "Tracks lives impacted (20M+), jobs and follow-on funding. Gives impact-measurement training and publishes impact reports (T3).",
+          "source": "https://villgro.org/incubation/"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Sectors are healthcare, climate-smart agriculture, climate action and inclusive livelihoods (T3).",
+          "source": "https://villgro.org/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Provides mentoring, a 100-day plan, diagnostic panels, compliance support and market-access partnerships (T3).",
+          "source": "https://villgro.org/incubation/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "Public portfolio page (T3).",
+          "source": "https://villgro.org/companies/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 0.5,
+          "evidence": "Uses philanthropic capital catalytically to de-risk debt (credit guarantees, RAIIn). Seed funding is milestone-based, not multi-year unrestricted (T3).",
+          "source": "https://villgro.org/innovative-financing/"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "No responsible-AI, DPG or tech-for-good ecosystem engagement found (T3).",
+          "source": "https://villgro.org/"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Good match on paper (8/10): India-focused, early-stage, tech and innovation-led, with a public portfolio and strong incubation support. Important caveat: it mainly backs for-profit social enterprises with equity and debt, so its pipeline only partly overlaps with non-profit applicants."
+    },
+    {
+      "name": "Rainmatter Foundation",
+      "website": "https://rainmatter.org",
+      "hq": "Bengaluru, India",
+      "type": "Domestic philanthropy (Zerodha founders); gives organisational grants and fellowships",
+      "portfolio_url": "https://rainmatter.org/partners",
+      "portfolio_public": "Yes. Lists the 86 organisations it has partnered with, by year. The page does not say the list is complete.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Gives organisational grants and fellowships to non-profits (Bridgespan, T2).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rainmatter-foundation"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Indian foundation that funds only Indian organisations, e.g. Paani Foundation, IIHS and Saahas (T3).",
+          "source": "https://rainmatter.org/partners"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0.5,
+          "evidence": "Not tech-first. Its funding focuses on climate and place-based work, but it funds several tech-enabled partners, e.g. CoRE Stack, Platform for Commons, Civis and Veditum (T3).",
+          "source": "https://rainmatter.org/partners"
+        },
+        {
+          "attribute": "4 Early/growth-stage, young orgs",
+          "score": 0.5,
+          "evidence": "No stage criterion is stated. Its partners range from young organisations to IIHS (T2/T3).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rainmatter-foundation"
+        },
+        {
+          "attribute": "5 Scale and evidence-backed impact",
+          "score": 0.5,
+          "evidence": "Stresses place-ownership and community-centred work. No explicit 'scale and evidence-backed impact' criterion was found (T3).",
+          "source": "https://rainmatter.org"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Funds climate, environment, water, soil, food systems, energy and livelihoods (T3).",
+          "source": "https://rainmatter.org"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Offers visioning workshops, expert access and networking, plays an 'ecosystem weaver' role, and runs The Grove forum (T2/T3).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rainmatter-foundation"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 1,
+          "evidence": "Public list of its 86 partner organisations (T3).",
+          "source": "https://rainmatter.org/partners"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Organisational grants run at least 3 years and include unrestricted core support (Bridgespan 2024, T2).",
+          "source": "https://www.bridgespan.org/insights/funder-profiles-pay-what-it-takes-principles-in-action/rainmatter-foundation"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0.5,
+          "evidence": "Funds digital public infrastructure (CoRE Stack) and the Tech4Good Community. No explicit responsible-AI programme was found (T3).",
+          "source": "https://rainmatter.org/partners"
+        }
+      ],
+      "total": 8.0,
+      "summary": "Good match (8/10). A new-wealth Indian funder giving multi-year unrestricted grants with capacity support and a public partner list. Its sector focus is narrower (climate, environment and livelihoods), and tech-enabled grants are present but not central."
+    },
+    {
+      "name": "Co-Impact",
+      "website": "https://www.co-impact.org",
+      "hq": "Global collaborative; regional teams in Brazil, India and Kenya",
+      "type": "Philanthropic collaborative (pooled fund) making systems-change grants",
+      "portfolio_url": "https://www.co-impact.org/about-us/program-partners/",
+      "portfolio_public": "Partly. A program-partners page lists 16 partners and says the list is not complete. No India partner can be identified on it.",
+      "scores": [
+        {
+          "attribute": "1 Grants to non-profits",
+          "score": 1,
+          "evidence": "Gives 'multi-year, flexible grants' to locally rooted, women-led organisations (T3).",
+          "source": "https://www.co-impact.org/about-us/what-we-fund/"
+        },
+        {
+          "attribute": "2 Active in India",
+          "score": 1,
+          "evidence": "Has a regional India programme team. Lend-A-Hand India received a USD 6M systems-change grant (Co-Impact handbook, T3), and RySS (Andhra Pradesh) is named on the homepage (T3).",
+          "source": "https://www.co-impact.org/wp-content/uploads/2020/02/Co-Impact-Handbook-digital.pdf"
+        },
+        {
+          "attribute": "3 Tech-first/digital/AI",
+          "score": 0,
+          "evidence": "Funds health, education and economic-systems change, with no tech-first emphasis. Technology appears only in one news item (ImpulsoGov's health data) (T3).",
+          "source": "https://www.co-impact.org"
+        },
+        {
+          "attribute": "4 Early/growth-stage, young orgs",
+          "score": 0,
+          "evidence": "Backs established organisations with proven approaches to systems change. Grants of USD 10-50M over 5 years point to mature partners, not young ones (T3).",
+          "source": "https://www.co-impact.org/wp-content/uploads/2020/02/Co-Impact-Handbook-digital.pdf"
+        },
+        {
+          "attribute": "5 Scale and evidence-backed impact",
+          "score": 1,
+          "evidence": "Explicit focus on systems change at scale, with learning and evaluation support. Has mobilised over USD 910M for more than 140 initiatives (T3).",
+          "source": "https://www.co-impact.org"
+        },
+        {
+          "attribute": "6 Social sectors",
+          "score": 1,
+          "evidence": "Funds health, education, economic opportunity and gender equality (T3).",
+          "source": "https://www.co-impact.org/about-us/what-we-fund/"
+        },
+        {
+          "attribute": "7 Non-financial support",
+          "score": 1,
+          "evidence": "Provides strategic support for strategy, learning, evaluation and leadership (T3).",
+          "source": "https://www.co-impact.org/about-us/what-we-fund/"
+        },
+        {
+          "attribute": "8 Public portfolio",
+          "score": 0.5,
+          "evidence": "A partial partner list is public, and the page says it is not complete (T3).",
+          "source": "https://www.co-impact.org/about-us/program-partners/"
+        },
+        {
+          "attribute": "9 Multi-year/unrestricted/catalytic",
+          "score": 1,
+          "evidence": "Gives multi-year, flexible grants plus up to USD 500k of flexible funding for organisational capabilities (T3).",
+          "source": "https://www.co-impact.org/wp-content/uploads/2020/02/Co-Impact-Handbook-digital.pdf"
+        },
+        {
+          "attribute": "10 Responsible AI/DPG/tech-for-good",
+          "score": 0,
+          "evidence": "No responsible-AI, DPG or tech-for-good engagement found. Its 'data initiatives' (e.g. IDInsight) are evaluation support (T3).",
+          "source": "https://www.co-impact.org/about-us/program-partners/"
+        }
+      ],
+      "total": 6.5,
+      "summary": "Partial match (6.5/10). Gives large, multi-year, flexible systems-change grants and has an India team (Lend-A-Hand India, RySS). However, it backs mature organisations, is not tech-focused, takes no unsolicited proposals and publishes only a partial partner list. Below the 7 threshold."
+    }
+  ]
+}

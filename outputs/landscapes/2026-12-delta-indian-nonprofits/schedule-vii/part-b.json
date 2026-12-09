@@ -1,0 +1,68 @@
+[
+ {"org": "Udhyam Learning Foundation", "deep_file": "udhyam-learning-foundation.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(ii)"], "other_items": [],
+  "primary_program": "Udhyam Shiksha: entrepreneurial-mindset / 21st-century-skills curriculum in government schools (grades 9-12) via state education departments, plus a WhatsApp AI mentor.",
+  "beneficiaries": "Government-school students (age 14+) and their teachers; nano-entrepreneurs (street-food and ironing vendors, rural and peri-urban women).",
+  "share_in_i_iii": "~100% of programs (education + livelihood enhancement)",
+  "reasoning": "Both programs fit (ii): Shiksha is school education and employability skills for government-school students in 15 states [1][2][3], and Vyapaar is livelihood enhancement for nano-entrepreneurs with a reported income uplift [1][4]. A women nano-entrepreneurship track adds (iii) in a small way [1]. No part of the work falls outside (i)-(iii).",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://udhyam.org/", "tier":"T3", "date":"2026", "evidence":"Shiksha builds entrepreneurial mindsets in government-school students in grades 9-12 (4.7M+ students, 15 states). Vyapaar partners with nano-entrepreneurs (street food, ironing vendors, rural women): 12,000+ vyapaaris and Rs 124+ Cr annualised income uplift (self-reported)."},
+   {"n":2, "url":"https://www.tribuneindia.com/news/schools/uttarakhand-to-make-4000-govt-schools-ready-through-entrepreneurial-learning/", "tier":"T2", "date":"undated", "evidence":"Uttarakhand's education council partnered with Udhyam to roll out Kaushal Bodh across 4,000+ government schools."},
+   {"n":3, "url":"https://news.careers360.com/uttarakhand-kaushalam-programme-brings-business-mentorship-to-over-15000-school-students-scert-udhyam-learning-foundation", "tier":"T2", "date":"undated", "evidence":"Kaushalam programme run by SCERT Uttarakhand with Udhyam brings business mentorship to more than 15,000 school students."},
+   {"n":4, "url":"https://yourstory.com/socialstory/2021/08/this-ngo-is-helping-uplift-local-nano-entrepreneurs/amp", "tier":"T2", "date":"2021-08", "evidence":"Udhyam Vyapaar supports nano-entrepreneurs ('vyapaaris') with mentorship, training and savings tools."}
+  ]},
+ {"org": "Centre for Research in Schemes and Policies (CRISP)", "deep_file": "centre-for-research-in-schemes-and-policies-crisp.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(i)", "(ii)", "(iii)"], "other_items": ["(x) rural development (panchayat strengthening)"],
+  "primary_program": "Pro-bono, government-embedded design and implementation of social schemes; flagship NISHE runs apprenticeship-embedded degree programmes (AEDPs) for employability.",
+  "beneficiaries": "Non-professional degree students in state colleges (~49.5k admitted), anganwadi children (ECCE), ultra-poor households, and women's SHGs. All reached through state governments.",
+  "share_in_i_iii": "~85-95% (FY2024-25 foreign contributions: Rs 8.80 cr for apprenticeship degrees (ii) and Rs 1.36 cr for ultra-poor graduation (i), out of Rs 13.51 cr; the Gates Rs 3.35 cr is general state SDG support)",
+  "reasoning": "CRISP works through government, and under the calibration that counts here because its program content and end beneficiaries are (i)-(iii). Its programmes are employability-enhancing apprenticeship degrees for students (ii), anganwadi early-childhood education (ii), ultra-poor graduation with BRAC/SERP (i) and women's SHGs (iii) [1][2][3][4]. Its own MHA FCRA return shows most restricted funding tied to the apprenticeship and ultra-poor programmes [2], so this is not think-tank work without a beneficiary link. The panchayat work and the general Gates-funded state support sit closer to governance and (x).",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://crispindia.net/assets/files/NISHE/NISHE_Brochure.pdf", "tier":"T3", "date":"undated", "evidence":"AEDPs initiated 'to increase employability of non-professional degree students through OJT & practical learning'. Compulsory stipendiary apprenticeship in the final year."},
+   {"n":2, "url":"https://crispindia.net/assets/files/finance/FCRA_Annual_Return_FY2024-25.pdf", "tier":"T1", "date":"2025", "evidence":"FC-4 lists Rs 13.51 cr in foreign contributions: MSDF Rs 8.80 cr 'Embedding Apprenticeships in Degree Programs', Gates Rs 3.35 cr state SDG policy support, Stichting BRAC International Rs 1.36 cr ILP concurrent evaluation (per the deep profile)."},
+   {"n":3, "url":"https://www.gatesfoundation.org/about/committed-grants/2026/03/inv-094659", "tier":"T1", "date":"2026-02", "evidence":"USD 1.84M over 36 months 'to support state governments in India through data and research'."},
+   {"n":4, "url":"https://crispindia.net/quest.html", "tier":"T3", "date":"undated", "evidence":"QUEST supports 11 states on the Aadharshila anganwadi ECCE model and runs a 132-anganwadi pilot in AP (per the deep profile)."},
+   {"n":5, "url":"https://www.thehansindia.com/telangana/ugc-takes-a-major-decision-empowering-heis-to-offer-aedp-ug-courses-915156", "tier":"T2", "date":"undated", "evidence":"UGC to issue guidelines enabling HEIs to offer AEDP undergraduate courses (independent context for the AEDP model CRISP piloted in Telangana)."}
+  ]},
+ {"org": "Health Systems Transformation Platform", "deep_file": "health-systems-transformation-platform.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(i)"], "other_items": [],
+  "primary_program": "Technical assistance to Union and state governments on primary and urban health care, health financing and insurance, HRH and NCDs, including managing the National NCD IT Portal (2023-25).",
+  "beneficiaries": "Public-health-system users, especially patients of primary care, NCD screening and state insurance schemes, reached through government health departments. Health researchers through the HPSR Fellowship.",
+  "share_in_i_iii": "~90% (all program areas are health care; only the India HPSR Fellowship is professional capacity-building)",
+  "reasoning": "HSTP strengthens public health systems: primary care, UHC financing, insurance and the national NCD screening portal (95M enrolled) [1][2][3]. The calibration counts this as (i) health care including preventive care [1][2][3]. Its main end beneficiaries are public-health patients, not only policymakers. The HPSR Fellowship, which is sector-professional development, is a minor exception.",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://www.hstp.org.in/", "tier":"T3", "date":"2026", "evidence":"'Strengthening health systems through evidence-based research and implementation across India.' Areas include urban health, health financing toward UHC, HRH, NCDs, health insurance and access to medicines."},
+   {"n":2, "url":"https://tatatrusts.org/our-work/healthcare/health-systems-strengthening/health-systems-transformation-platform", "tier":"T2", "date":"undated", "evidence":"Search-result text: a Tata Trusts-seeded non-profit 'aimed at building a more resilient public healthcare system and supporting progress toward Universal Health Coverage'. When fetched directly, the page showed no HSTP text."},
+   {"n":3, "url":"https://www.hstp.org.in/wp-content/uploads/2025/03/HSTP-Annual-Report-2023-24.pdf", "tier":"T3", "date":"2024", "evidence":"National NCD Portal FY2023-24: 95.3M enrolled, 105.6M screenings, 10.7M on treatment. HSTP IT-TSU manages the portal. State work in Odisha, Meghalaya, Chhattisgarh and Karnataka (per the deep profile)."},
+   {"n":4, "url":"https://www.hstp.org.in/wp-content/uploads/2025/03/NGO-Darpan.pdf", "tier":"T1", "date":"2020", "evidence":"Copy of the NGO Darpan record (MH/2020/0260750) for the Forum for Health Systems Design and Transformation, which lists health as its sector (per the deep profile)."}
+  ]},
+ {"org": "Paani Foundation", "deep_file": "paani-foundation.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(ii)", "(iii)"], "other_items": ["(iv) water conservation / environmental sustainability", "(x) rural development"],
+  "primary_program": "Satyamev Jayate Farmer Cup: training and a competition that help farmer groups adopt collective, scientific, climate-resilient farming to raise incomes. Scaling to all 351 talukas of Maharashtra in 2026 with the state government.",
+  "beneficiaries": "Rural Maharashtra farmer families (2.4 lakh participating in 2026), nearly half of past participants women, many in women's collectives.",
+  "share_in_i_iii": "~80%+ (the current flagship is farmer livelihood enhancement; the legacy Water Cup work was mainly (iv))",
+  "reasoning": "The current flagship is a farmer livelihood-enhancement program: training, collective farming and an explicit goal of doubling farmer incomes [1][2][3]. Under the calibration, environmental work that raises farmer incomes counts as (ii) livelihood enhancement. Women make up nearly half of participants and women's collectives are a stated focus, a secondary (iii) element [2]. The water-conservation legacy and sustainable-farming framing are (iv) and (x), but they are not the primary area now. Income-impact figures are self-reported and have not been independently evaluated.",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://www.paanifoundation.in/", "tier":"T3", "date":"2026", "evidence":"'Train[s] farmers in collective and scientific farming'. The Farmer Cup motivates groups to apply these practices across 351 talukas and 34 districts. Goal is to boost farmer incomes (self-reported profit growth per acre)."},
+   {"n":2, "url":"https://thebetterindia.com/farming/maharashtra-farmer-cup-collective-farming-scale-up-initiative-10816004", "tier":"T2", "date":"2025-12", "evidence":"50,000+ farmers in 46 talukas, nearly half of them women. Women's collectives highlighted. State partnership to form 15,000 Farmer Producer Groups in 2026-27."},
+   {"n":3, "url":"https://www.paanifoundation.in/wp-content/uploads/2025/08/PF_Annual-Report-2024-25.pdf", "tier":"T3", "date":"2025-08", "evidence":"Plan to scale the Farmer Cup to all rural talukas of Maharashtra. Aim to double farmer incomes."},
+   {"n":4, "url":"https://www.freepressjournal.in/amp/mumbai/pune-parivartan-shetkari-gat-wins-paani-foundation-satyamev-jayate-farmer-cup", "tier":"T2", "date":"undated", "evidence":"Independent coverage of the Farmer Cup as a competition among farmer groups ('shetkari gat')."}
+  ]},
+ {"org": "A-PAG", "deep_file": "a-pag.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(i)"], "other_items": ["(iv) environmental sustainability / air quality"],
+  "primary_program": "Government-embedded air-pollution reduction: data collection, citywide action plans, PMUs and pilots with municipal and state bodies (dust, garbage, crop-residue burning) in Delhi NCR and the Indo-Gangetic plain.",
+  "beneficiaries": "Residents of Delhi NCR and Punjab/Indo-Gangetic cities exposed to toxic air, reached indirectly through government action. No specific disadvantaged group is targeted.",
+  "share_in_i_iii": "~100% under the calibration (all work is air-pollution reduction = preventive health); 0% under a literal sector reading",
+  "reasoning": "All of A-PAG's work is reducing air pollution through government partnerships [1][2][3]. The program team's 2026-12-07 calibration explicitly counts environmental health such as air pollution as (i) preventive health care, so it passes. Without that calibration it would sit under (iv): the sources frame health as the problem context, and A-PAG sets no health outcomes or targets any specific beneficiary group [1]. Confidence is medium because the official site (a-pag.org) is behind a bot check and could not be read.",
+  "confidence": "medium",
+  "sources": [
+   {"n":1, "url":"https://www.mulagofoundation.org/fellows/mohit-beotra", "tier":"T2", "date":"2026", "evidence":"Mission 'Improve air quality'. A-PAG helps cities collect the right data, choose proven fixes, build a funded citywide plan and run trials. Notes that the health impacts (respiratory and heart disease, reduced life expectancy) are severe. Vision: 'clean air for all Indians'."},
+   {"n":2, "url":"https://yourstory.com/socialstory/2019/11/man-quit-corporate-job-reduce-air-pollution-action-group", "tier":"T2", "date":"2019-11", "evidence":"Founded by ex-Airtel executive Mohit Beotra to raise citizen awareness of air pollution and work with government to improve air quality."},
+   {"n":3, "url":"https://theconvergencefoundation.notion.site/Air-Pollution-Action-Group-32d3ec3b856347f6b7fd85b2fe64f026", "tier":"T3", "date":"undated", "evidence":"Search-result text: a foundation 'set up to help reduce air pollution in India', with an initial focus on the Indo-Gangetic plain."},
+   {"n":4, "url":"https://www.forbesindia.com/life/climate-sustainability/whats-really-driving-delhis-pollution-crisis-article/3000758", "tier":"T2", "date":"2026-11", "evidence":"A-PAG founder quoted on what drives Delhi's pollution crisis (per the deep profile)."}
+  ]}
+]

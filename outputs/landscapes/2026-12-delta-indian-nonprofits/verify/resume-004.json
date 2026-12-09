@@ -1,0 +1,43 @@
+{
+  "reviews": [
+    {
+      "name": "Ally",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Non-profit foundation, 'Ally For Mental Health Foundation' (likely Section 8; CIN not found)",
+      "L1_note": "The site footer names the entity '© 2025 Ally For Mental Health Foundation'. ACT Grants lists it as Non-Profit. The Pioneer bio calls co-founder Kriti Krishnan 'co-founder of Ally for Mental Health Foundation, a non-profit'. No for-profit or foreign entity was found. No registry record was found: search engines returned nothing and thecompanycheck returned 403.",
+      "L1_source": "https://helloally.ai/ (T3); https://www.actgrants.in/portfolio (T2); https://dailypioneer.com/news/its-okay-to-not-be-okay-but-who-is-there-to-help (T2)",
+      "L2": "Pass",
+      "L2_founded": "2025",
+      "L2_note": "Age: the site copyright is 2025, LinkedIn says founded 2025, and the site's milestones run Nov to Dec 2025. No earlier predecessor was found. Not an incubator: it builds its own counsellor-training and support tools (AI clients, AI supervision, Ally Learn), and it is itself incubated (C-CAMP MeitY TIDE 2.0 EiR), so it does not incubate others. Schedule VII: building mental health care workforce capacity counts as item (i), promoting health care, with item (ii) vocational skills as a second area.",
+      "L2_source": "https://helloally.ai/ (T3); https://www.linkedin.com/company/ally-mental-health/ (T3)",
+      "reason": "Refutation failed on every check. L1 rests on the T2 ACT listing, the T3 entity name, and the media bio, with no registry record. The age (2025), the not-incubator check, and the item (i) health-care fit all survive."
+    },
+    {
+      "name": "Barabari Collective",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 non-profit, 'Barabari Collective Social Welfare Foundation', Hyderabad (CIN not found)",
+      "L1_note": "The official site says 'Registered as Barabari Collective Social Welfare Foundation'. ACT Grants lists it as Non-Profit. SVP India lists it as an investee and, per its search snippet, a Hyderabad-based Section 8 non-profit. Give.do lists the foundation as an NGO partner in Telangana since 2024. No MCA record surfaced in search.",
+      "L1_source": "https://barabaricollective.org/ (T3); https://www.actgrants.in/portfolio (T2); https://svpindia.org/investees/barabari-collective/ (T2); https://give.do/ngos/barabari-collective-social-welfare-foundation (T4)",
+      "L2": "Pass",
+      "L2_founded": "2022",
+      "L2_note": "Age: LinkedIn says founded 2022, and the Give.do partnership (2024), the SVP support (2025) and the ACT pre-MVP grant all fit a recent start. No earlier date or predecessor was found. Not an incubator: it runs its own skilling, edtech and placement programs. The/Nudge lists it as one of its own incubated organizations, so it is an incubatee, not an incubator. Schedule VII: its college-integrated vocational tech skilling and job placement fall under item (ii), employment-enhancing vocational skills and livelihood; it also fits item (iii), serving low-income marginalised graduates.",
+      "L2_source": "https://www.linkedin.com/company/the-barabari-collective/ (T3); https://barabaricollective.org/ (T3); https://www.thenudge.org/portfolio/barabari-collective/ (T2, from search snippet)",
+      "reason": "Refutation failed. It is a non-profit foundation confirmed by ACT and SVP. It started in 2022, it is not an incubator, and its core skilling and placement work falls under item (ii). The registration date has not been verified in a registry."
+    },
+    {
+      "name": "Farmers for Forests",
+      "upheld": true,
+      "L1": "Pass",
+      "L1_legal_form": "Section 8 company: Efficient Ecosystem Protection Association, CIN U85300PN2019NPL188351 (Pune), with ClimateSense Private Limited and Farmers for Forests Inc (USA) as hybrid affiliates",
+      "L1_note": "A registry aggregator gives CIN U85300PN2019NPL188351. 'NPL' in the CIN marks a licensed non-profit (Section 8) company, and the record shows it incorporated 12 Dec 2019 and Active. The site names it as the Indian registered entity. ACT lists F4F as Non-Profit. The Pvt Ltd and US affiliates do not change the fact that an Indian non-profit entity exists.",
+      "L1_source": "https://qorpiq.com/company/efficient-ecosystem-protection-association/U85300PN2019NPL188351 (T1-derived aggregator of MCA data); https://www.farmersforforests.org/ (T3); https://www.actgrants.in/portfolio (T2)",
+      "L2": "Pass",
+      "L2_founded": "December 2019 (incorporated 12 Dec 2019)",
+      "L2_note": "Age: the site says 'Founded in December 2019', and the MCA-derived record gives incorporation on 12 Dec 2019. No earlier predecessor was found. Not an incubator: it runs its own agroforestry, forest-protection and payments-for-ecosystem-services programs, and it is itself a The/Nudge incubatee. Schedule VII: FLAGGED, since its primary area is item (iv) environment and agroforestry. Its mission states it 'improves climate, biodiversity, and rural livelihoods' and works to 'fight climate-change and poverty'. Its agroforestry helps smallholders 'increase incomes', and its model pays farmers directly. That makes livelihood and poverty work under items (i) and (ii) a significant secondary area, which passes with a flag under the criteria note. A reviewer may judge this borderline.",
+      "L2_source": "https://www.farmersforforests.org/ (T3); https://qorpiq.com/company/efficient-ecosystem-protection-association/U85300PN2019NPL188351",
+      "reason": "L1 and age are now backed by a registry-derived CIN (Section 8, incorporated Dec 2019), and it is not an incubator. Schedule VII passes only on the secondary-area rule: environment (iv) is primary, and livelihood and poverty under items (i)/(ii) is significant but secondary. Upheld with a flag for human review."
+    }
+  ]
+}

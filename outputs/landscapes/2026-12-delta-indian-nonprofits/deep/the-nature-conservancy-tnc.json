@@ -1,0 +1,120 @@
+{
+  "name": "The Nature Conservancy (TNC). Indian entity: TNC-The Nature Conservancy Centre (TNCC), CIN U74999DL2017NPL319416",
+  "website": "https://www.tncindia.in",
+  "one_liner": "India affiliate of the 1951 US conservation NGO. TNCC is a Section 8 company incorporated 20 Jun 2017 (New Delhi). It does science-led conservation, restoration, freshwater and climate work with government and partners. The flagship PRANA no-burn agriculture project is run under a Bezos Earth Fund grant to TNC (US) and is implemented by a separate for-profit subsidiary, Nature Conservancy India Solutions Pvt Ltd (NCIS), not by TNCC.",
+  "sector": "Environment and conservation (biodiversity, freshwater, regenerative agriculture, renewable-energy siting), with farmer-livelihood and air-pollution co-benefits",
+  "hq": "New Delhi (registered office: 37, Second Floor, Link Road, Lajpat Nagar Part-3, New Delhi 110024, per Registrationwala/MCA data)",
+  "product": "No software product of its own. Programmes and tools across TNC's India entities: PRANA (Punjab no-burn agriculture, run by NCIS); SiteRight geospatial tool for siting solar and wind (2020, built with Vasudha Foundation, CSTEP and FES); an ML-based solar-farm map of India (with Microsoft, 2022); CRM Connect crop-residue platform (built by IBM developers through the IBM Sustainability Accelerator, with TNCC as partner); community-led conservation in Meghalaya; Bandhavgarh elephant work; freshwater programmes.",
+  "tech_first": {
+    "status": "Tech-enabled only (borderline: in-house geospatial and ML science, but the tools are partner-built or outsourced)",
+    "finding": "TNCC describes itself as a science-led organisation doing conservation initiatives, applied research and technical support (tncindia.in About). It is not a tech builder. The technology tied to TNC India is built with or by partners. CRM Connect was built by IBM developers through the IBM Sustainability Accelerator, with TNCC as the partner that championed it. SiteRight (2020) is a geospatial tool built jointly with Vasudha Foundation, CSTEP and FES. The ML solar-farm map was built with Microsoft's pro bono help; it is a research dataset published in Nature Scientific Data, not a maintained product. NCIS issued an RFP (listed on NGOBox) to have an outside vendor develop and deploy a Decision Support System. TNCC's public staff list has 9 people (ED, finance, HR, MEL, partnerships, freshwater scientist, programme lead, field officer). It shows no CTO, engineering team, GitHub, app-store listing or engineering job posting. TNC applied scientists exist (e.g. a senior applied scientist co-authored the solar ML paper), but their entity is not stated. PRANA's monitoring uses satellite imagery and ML to detect residue burning, but PRANA is run by NCIS (a Pvt Ltd), not by the Section 8 entity.",
+    "sources": [
+      "https://www.tncindia.in/about-us/",
+      "https://www.tncindia.in/about-us/our-people/",
+      "https://www.ibm.com/case-studies/blog/transforming-sustainable-agriculture-the-nature-conservancy-centre-and-ibm-unite-to-reduce-crop-residue-burning-in-north-india",
+      "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/siteright/",
+      "https://renewablewatch.in/2020/09/25/nature-conservancy-launches-tool-to-identify-land-for-potential-solar-and-wind-projects-in-india/",
+      "https://blog.nature.org/science/science-brief/using-artificial-intelligence-to-understand-solar-energys-impact-in-india/",
+      "https://ngobox.org/full_rfp_eoi_RFP-FOR-DEVELOPMENT-AND-DEPLOYMENT-OF-DECISION-SUPPORT-SYSTEM-FOR-NCIS-_19063",
+      "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/prana/"
+    ]
+  },
+  "tested": {
+    "status": "Partial",
+    "finding": "PRANA reports large reach, but the figures are self-reported and the project is not run by TNCC. Reported figures: 370,802 farmers adopting no-burn practices and 847,776 ha under no-burn management across 6,200+ Punjab villages in 18 districts; 3.8+ Mt CO2e avoided and about 400 bn litres of water saved (TNC PRANA page, updated 4 Mar 2025; 'Seeds of Change' implementation report 2022–2026, published 13 Aug 2026). Government data shows Punjab farm fires fell from about 80,000 (2020) to 5,114 (2025), but that fall has many causes (ThePrint). CRM Connect: about 1,000 farmers and 2,200 ha, against a 2024 target of 12,000 farmers (IBM). SiteRight: smart-siting collaborations added Tamil Nadu and Karnataka in 2025. No independent evaluation was found. Rated Partial because PRANA's scale is implemented by NCIS (a Pvt Ltd) under a grant to TNC US, and TNCC's own attributable reach is not reported separately.",
+    "sources": [
+      "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/prana/",
+      "https://www.conservationgateway.org/collections/land/seeds-of-change-the-implementation-story-of-prana/",
+      "https://theprint.in/opinion/punjab-stubble-burning-bans-gurudwaras/2977349/",
+      "https://www.ibm.com/case-studies/blog/transforming-sustainable-agriculture-the-nature-conservancy-centre-and-ibm-unite-to-reduce-crop-residue-burning-in-north-india",
+      "https://www.nature.org/content/dam/tnc/nature/en/documents/c/e/CET_2025AnnualReport_Final-d1.pdf",
+      "https://origin-www.nature.org/content/dam/tnc/nature/en/documents/india/AssistantFieldOperationsPRANA.pdf"
+    ]
+  },
+  "responsible_ai": {
+    "status": "Partial",
+    "finding": "AI and ML are used in research and monitoring: field-level burn detection from satellite imagery for PRANA, and the solar-farm mapping model with Microsoft, whose predictions human experts validated (human in the loop) and whose output was published as an open scientific dataset. CRM Connect lists AI as a planned next step. At the TNC global level, a 'responsible AI use' perspective page frames AI as useful 'if it is used responsibly'. No India-specific AI principles, data-privacy or consent policy for farmer data, or bias evaluation was found.",
+    "sources": [
+      "https://blog.nature.org/science/science-brief/using-artificial-intelligence-to-understand-solar-energys-impact-in-india/",
+      "https://www.nature.org/en-us/what-we-do/our-insights/perspectives/responsible-ai-use-infrastructure-development/",
+      "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/prana/",
+      "https://www.ibm.com/case-studies/blog/transforming-sustainable-agriculture-the-nature-conservancy-centre-and-ibm-unite-to-reduce-crop-residue-burning-in-north-india"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "TNCC is a science and conservation implementer, not a tech builder. Its tools are research outputs or were built by partners: IBM built CRM Connect, SiteRight was a consortium, the solar map was built with Microsoft, and the decision-support system was outsourced by RFP. It has no tech team or product. The large PRANA reach is self-reported and is delivered by the for-profit subsidiary NCIS under a grant to TNC US, so it cannot be credited to the Section 8 entity. It is also a 9-person affiliate of a 1951 global NGO, which is a poor fit for an incubator. The Schedule VII flag (mainly environment, item iv) is held for later review and did not affect this rating.",
+  "founders": [
+    {
+      "name": "Sushil Saigal",
+      "role": "Director of TNCC (DIN 08995674, about 6 years per Tofler); TNC pages list him as Interim Managing Director (TNC India / NCIS) and elsewhere as Executive Director; associated with TNC since its India start in 2017",
+      "linkedin": "Not found (search snippets only)",
+      "background": "Expertise in community-based conservation, landscape restoration, natural climate solutions and political ecology (TNC bio). Prior roles were not verified in this pass.",
+      "full_time": "Likely",
+      "full_time_evidence": "TNC staff bio lists a TNC leadership role. Titles conflict across pages (Interim MD vs Executive Director), and the page on tncindia.in now returns 404, so his current role is uncertain.",
+      "sources": [
+        "https://www.tofler.in/tnc-the-nature-conservancy-centre/company/U74999DL2017NPL319416",
+        "https://www.nature.org/en-us/about-us/who-we-are/our-people/sushil-saigal/",
+        "https://www.registrationwala.com/company/tnc-the-nature-conservancy-centre/U74999DL2017NPL319416"
+      ]
+    },
+    {
+      "name": "Annapurna Vancheswaran",
+      "role": "Director of TNCC (DIN 02293057); listed on a TNC page as Managing Director – India (undated, dev subdomain)",
+      "linkedin": "Not found",
+      "background": "Former Managing Director, TNC India (per TNC page). Other background was not verified in this pass.",
+      "full_time": "Unclear",
+      "full_time_evidence": "Her MD title appears only on an undated dev.nature.org page. TNC later listed an interim MD and advertised the MD role, so she may no longer be in an executive role.",
+      "sources": [
+        "https://dev.nature.org/en-us/about-us/where-we-work/india/our-people/annapurna-vancheswaran/",
+        "https://www.tofler.in/tnc-the-nature-conservancy-centre/company/U74999DL2017NPL319416"
+      ]
+    },
+    {
+      "name": "Shantanu Rastogi",
+      "role": "Director of TNCC (DIN 06732021, about 6 years per Tofler)",
+      "linkedin": "Not found",
+      "background": "Not verified (only registry listings found).",
+      "full_time": "Unclear",
+      "full_time_evidence": "Registry listing only.",
+      "sources": [
+        "https://www.tofler.in/tnc-the-nature-conservancy-centre/company/U74999DL2017NPL319416",
+        "https://www.registrationwala.com/company/tnc-the-nature-conservancy-centre/U74999DL2017NPL319416"
+      ]
+    },
+    {
+      "name": "Anita Arjundas",
+      "role": "Director of TNCC (DIN 00243215, about 5 years per Tofler)",
+      "linkedin": "Not found",
+      "background": "Not verified (only a registry listing found). Probably a non-executive board member.",
+      "full_time": "No",
+      "full_time_evidence": "Listed only as a board director. There is no TNC staff page for her.",
+      "sources": ["https://www.tofler.in/tnc-the-nature-conservancy-centre/company/U74999DL2017NPL319416"]
+    },
+    {
+      "name": "Ishwar Narayanan",
+      "role": "Executive Director, TNCC (current head of the Section 8 entity; not a founder)",
+      "linkedin": "Not found",
+      "background": "PhD (2002) on rainforest fragmentation and reptiles in the Western Ghats. Worked at UNDP (post-tsunami coastal programmes), IUCN India (species and landscape projects), UNCCD 2022–24 (Land Degradation Neutrality support to the Government of India, G20), then the Wildlife Trust of India (species recovery).",
+      "full_time": "Yes",
+      "full_time_evidence": "Listed as the Executive Director of TNCC on the staff page, with a tnc.org email.",
+      "sources": ["https://www.tncindia.in/about-us/our-people/ishwar-narayanan/", "https://www.tncindia.in/about-us/our-people/"]
+    }
+  ],
+  "contact": "asiapacific@tnc.org (India contact on nature.org); ED Ishwar Narayanan: Ishwar@tnc.org (public staff page); https://www.tncindia.in",
+  "funding_backers": "TNC global (US 501(c)(3)) is the parent. The Bezos Earth Fund gave a grant to TNC for PRANA, implemented by NCIS. MacArthur Foundation backs SiteRight-related renewable-siting work. Pro bono or tech partners include IBM (Sustainability Accelerator) and Microsoft. TNCC is MCA-registered for CSR. Per earlier stages, the peer funder's grant went to the US parent for non-India work.",
+  "team_size": "TNCC staff page lists 9 people (Dec 2026). The wider TNC India footprint, including NCIS and PRANA's 600+ field teams per a 2025 press release, is larger but sits in other entities.",
+  "recent_activity": "Rajesh Arya joined TNCC in 2026 as Associate Director, Finance and Operations. tncindia.in stories dated 24 Sep 2026 cover Meghalaya community-conservation recognition and the Bandhavgarh elephant dossier. The PRANA 'Seeds of Change' implementation report was published 13 Aug 2026.",
+  "red_flags": [
+    "Affiliate of a 1951 global organization with $1bn+ scale; the 2017 Section 8 date passes L2 on paper, but this is not a young venture.",
+    "The flagship PRANA is implemented by Nature Conservancy India Solutions Pvt Ltd (a for-profit wholly owned subsidiary) under a Bezos Earth Fund grant to TNC US, not by the Section 8 TNCC. Reach claims in earlier stages should not be credited to TNCC.",
+    "Leadership titles conflict across TNC pages (Saigal as Interim MD vs Executive Director; Vancheswaran as MD on an undated dev page; Narayanan as TNCC ED).",
+    "The peer funder's grant went to the US parent for non-India work, per earlier stages.",
+    "Schedule VII: mainly environment (iv); (i)/(ii) links are via PRANA, which sits in NCIS. Flag only, reviewed later.",
+    "Not found in sources/delta-portfolio.json (checked: not a Delta alumnus)."
+  ],
+  "insights": [
+    "Three TNC entities operate in India: the TNCC Section 8 (2017, 9 listed staff), NCIS Pvt Ltd (about Dec 2020, consulting and PRANA delivery), and TNC US as grantee. Any outreach would reach the small TNCC, which has little tech capacity.",
+    "TNCC's new ED (Ishwar Narayanan, ex-IUCN/UNCCD/WTI) has a species and landscape background. TNCC's tech work is partner-led (IBM, Microsoft, CSTEP), so it is more natural as a partner or data source for Delta startups (e.g. CRM Connect, SiteRight datasets) than as an incubatee.",
+    "PRANA's four-year Bezos-funded phase (2022–2026) has just closed with a wrap-up report (Aug 2026). A follow-on phase or spin-out of PRANA's farmer-engagement tools could be a more relevant conversation than incubating TNCC itself."
+  ]
+}

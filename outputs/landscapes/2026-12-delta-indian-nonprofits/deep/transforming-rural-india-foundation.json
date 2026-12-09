@@ -1,0 +1,89 @@
+{
+  "name": "Transforming Rural India Foundation (Transform Rural India, TRI)",
+  "website": "https://www.trif.in",
+  "hq": "New Delhi (TRI Square, Zamrudpur, Kailash Colony Extension); regional offices in Lucknow, Raipur, Bhopal, Ranchi, Kokrajhar (Assam)",
+  "sector": "Rural development: women's livelihoods (Lakhpati Didi/NRLM), local governance (GPDP/VPRP), farm prosperity, health and nutrition, primary education. Schedule VII (i)-(iii) pass via livelihoods, poverty, health and women's empowerment.",
+  "one_liner": "Section 8 non-profit, incorporated January 2016 and incubated by Tata Trusts and PRADAN leaders, that embeds teams in state and central government systems (NRLM, Panchayati Raj, health) to transform the poorest 100,000 villages. Its model is systems change and community institutions, not technology products.",
+  "product": "Programme and system-change delivery: the Locality Compact convergence approach, embedded government support (Lakhpati Didi with MoRD/DAY-NRLM, GPDP-VPRP planning), Community Action Labs in 32 blocks, Public Policy in Action, and Bending Markets for Flourishing Localities. Digital elements are mostly co-designed government tools: the Enterprise Planning Tool, support for the Digital Aajeevika Register rollout, the Model CLF Portal and the VPRP app. TRI also has an internal TRISight dashboard, the Foundation for Inclusive Technology (a centre of excellence run with Dhwani), and Mission Anandi, which uses third-party NIRAMAI AI screening devices.",
+  "contact": "info@trif.in; +91 11 2923 1314; contact page https://www.trif.in (footer); careers jobs@trif.in",
+  "founders": [
+    {
+      "name": "Anish Kumar",
+      "role": "Co-founder. Managing Director through at least FY2024-25; listed on the Board in the FY2025-26 annual report (MCA director since 13 Jan 2016).",
+      "linkedin": "Not found in public search snippets",
+      "background": "Postgraduate in Forest Management, IIFM Bhopal. Former leadership-team member at PRADAN (strategy, institution building, finance). Pioneered the smallholder poultry model and was CEO of India's first poultry cooperative. Board member of the National Smallholder Poultry Development Trust. Member of the Planning Commission Working Group on disadvantaged farmers.",
+      "full_time": "Likely",
+      "full_time_evidence": "MD of TRIF in the 2020-21 and 2024-25 annual reports, and a co-lead on IDR. The FY2025-26 report names Anirban Ghose as 'present Managing Director' and lists Anish in the board section, so his current executive role is unclear (possible transition to a board or non-executive role).",
+      "sources": [
+        "https://www.trif.in/wp-content/uploads/2025/07/TRI-Annual-Report-2024-25.pdf",
+        "https://www.trif.in/TRI-Annual-Report-2025-26/TRI-Annual-Report-2025-26.pdf",
+        "https://impact.stanford.edu/people/anish-kumar",
+        "https://www.tofler.in/transforming-rural-india-foundation/company/U74900DL2016NPL289589/directors",
+        "https://idronline.org/gu-in/contributor/anish-kumar"
+      ]
+    },
+    {
+      "name": "Anirban Ghose",
+      "role": "Co-founder and current Managing Director (Joint MD in earlier reports)",
+      "linkedin": "https://www.linkedin.com/in/anirban-ghose-5207a63",
+      "background": "Joined PRADAN in 1995. Led field teams in Lohardaga and Khunti (Jharkhand), then joined PRADAN's leadership team (institution building, stakeholder relations). Pioneer of automated bookkeeping systems for women's SHGs. Expert in women's livelihoods, community-managed irrigation and NRM livelihoods. Senior Fellow at TRIF's Foundation for Inclusive Technology. Education not found publicly.",
+      "full_time": "Yes",
+      "full_time_evidence": "The FY2025-26 annual report describes him as 'Co-founder & present Managing Director of Transform Rural India'. The TRIF speaker page says he 'leads the integration of all activities across the organization'.",
+      "sources": [
+        "https://www.trif.in/TRI-Annual-Report-2025-26/TRI-Annual-Report-2025-26.pdf",
+        "https://www.trif.in/india-rural-colloquy-2022/anirban-ghose/",
+        "https://impact.stanford.edu/people/anirban-ghose",
+        "https://www.trif.in/fit"
+      ]
+    }
+  ],
+  "tech_first": {
+    "status": "Tech-enabled only: the operating model is embedded government support and community institutions. TRI co-designs digital tools for government systems but shows no in-house engineering.",
+    "finding": "TRI's core model is human and system-change work: embedded state teams, Locality Compact convergence, and community cadres. Digital signals found: (1) the FY2024-25 annual report says it 'developed digital livelihood tools including the Enterprise Planning Tool and Aajeevika Register, rolled out to 5 crore members across 2.5 crore SHG households'. The government platform itself (LokOS / Digital Aajeevika Register) is built and run by Digital India Corporation, which suggests TRI's role is design and rollout support, not engineering. (2) The 'VPRP app supported 4.3 lakh household plans' in UP. The developer is not stated. (3) TRISight, an internal interoperability dashboard covering grants, HR and finance. (4) The Foundation for Inclusive Technology, a TRIF Centre of Excellence run with Dhwani (a tech partner), with 3 senior fellows and no named products. (5) Mission Anandi uses AI devices built by NIRAMAI, a third party. Not found: a CTO or tech team, a GitHub presence, app-store listings by TRI, or engineering job postings. The careers page lists only programme roles. The team page has an 'Information Technology' function filter but no tech leadership.",
+    "sources": [
+      "https://www.trif.in/wp-content/uploads/2025/07/TRI-Annual-Report-2024-25.pdf",
+      "https://www.trif.in/TRI-Annual-Report-2025-26/TRI-Annual-Report-2025-26.pdf",
+      "https://dic.gov.in/lakhpati-didi",
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2280986",
+      "https://www.trif.in/fit",
+      "https://www.trif.in/careers/",
+      "https://www.trif.in/about/team/",
+      "https://www.trif.in/mission-anandi-reaching-rural-women-with-ai-enabled-health-checks/"
+    ]
+  },
+  "tested": {
+    "status": "Pass",
+    "finding": "Very large, government-embedded reach. Website: 8 states, 42 districts, 165 blocks, 2,405 gram panchayats, 20,399 villages. FY2024-25: contributed to Lakhpati Didi since its design phase. The initiative reached over 10 million women nationally (8.77 lakh in Jharkhand by March 2025). VPRP-GPDP convergence anchored over USD 40M in demand. UP SRLM reached 3.5M SHG households. Mission Anandi Phase 3 (Maharashtra) screened 6 lakh people for NCDs and trained 1,500 ASHAs. FY2025-26: work across 3,649 villages and more than 2,000 GPs. Lakhpati Didi is at about 38 lakh women nationally. 8,262 Atal Digital Suvidha Kendras in Chhattisgarh. ₹5,023.7 crore (502,372.84 lakh) in investment mobilised through TRI efforts, certified by a social auditor (Lawfin Services, needed for Social Stock Exchange reporting). These are TRI-reported and social-audited figures. Attribution to TRI versus government programmes is not independently evaluated.",
+    "sources": [
+      "https://www.trif.in",
+      "https://www.trif.in/wp-content/uploads/2025/07/TRI-Annual-Report-2024-25.pdf",
+      "https://www.trif.in/TRI-Annual-Report-2025-26/TRI-Annual-Report-2025-26.pdf",
+      "https://www.gatesfoundation.org/about/committed-grants/2021/09/inv-032298"
+    ]
+  },
+  "responsible_ai": {
+    "status": "No evidence",
+    "finding": "AI use is limited and third-party. Mission Anandi (with the Osmanabad/Dharashiv district administration) uses AI-enabled screening devices developed by NIRAMAI Health Analytix, and FY2025-26 mentions a pilot of AI-enabled NCD screening tools in Jharkhand and MP. No AI or ethics principles, data-privacy or consent policy for screening data, or bias or safety evaluation by TRI was found. The only safeguard mentioned is referral of suspected cases for confirmatory diagnosis at hospitals, which is standard clinical practice rather than a stated responsible-AI commitment. It does not affect the rating because TRI is Tech-enabled only.",
+    "sources": [
+      "https://www.trif.in/mission-anandi-reaching-rural-women-with-ai-enabled-health-checks/",
+      "https://www.trif.in/wp-content/uploads/2025/07/TRI-Annual-Report-2024-25.pdf"
+    ]
+  },
+  "L3_rating": "Weak",
+  "L3_reason": "Tested at very large scale (Pass), but TRI is a systems-change and government-embedding organization, not a tech builder. Its digital tools are co-designed for government platforms engineered by others (Digital India Corporation / LokOS), its AI comes from a vendor (NIRAMAI), and there is no CTO, engineering team, GitHub or tech hiring. Under the rule 'Tech-enabled only = Weak' it rates Weak. A human reviewer could upgrade it to Good if TRI shows it built the VPRP app or Enterprise Planning Tool in-house. Also note TRI is about 10 years old (Jan 2016), large (312 staff, about ₹100 crore annual spend) and mature, which makes it an atypical incubator applicant.",
+  "funding_backers": "Tata Trusts (incubator/promoter). Bill & Melinda Gates Foundation, with multiple committed grants including USD 2.26M (Oct 2021, women's access to programmes via collective action) and USD 3.78M (Oct 2019, agriculture). Also IKEA Foundation, UN Women (via PRADAN), Aspen Institute, Walmart Foundation, HUL. Listed on India's Social Stock Exchange (social audit by Lawfin Services). FY2025-26 on-book programme spend was about ₹105.66 crore (10,565.80 lakh); FY2024-25 was about ₹95.5 crore.",
+  "team_size": "312 professionals as of 31 Mar 2026 (219 employees + 93 others), per the FY2025-26 annual report",
+  "reach_metrics": "8 states, 42 districts, 165 blocks, 2,405 GPs, 20,399 villages (website). Lakhpati Didi about 38 lakh women nationally (FY26). 6 lakh people screened for NCDs under Mission Anandi Phase 3. ₹5,024 crore mobilised in FY26 (social-audited).",
+  "recent_activity": "Aug 2026: partnership with the Chhattisgarh government and 10-year anniversary coverage (Krishi Jagran, The News Mill). FY2025-26 annual report published. India Rural Colloquy 2026 state editions (Chhattisgarh, Assam, MP, UP). Quarterly TRIbune Jan-Mar 2026 (Apr 2026).",
+  "red_flags": [
+    "Organization founded in 2015 per its own website, but the Indian entity was incorporated Jan 2016 (MCA CIN U74900DL2016NPL289589), so L2.age passes narrowly. It turns 10 in Jan 2026, which may matter for a '1-10 years old' cut-off.",
+    "Large, mature organization (312 staff, about ₹100 crore per year, SSE-listed, Gates and Tata-backed), so its fit with an incubator is doubtful.",
+    "Possible leadership transition: Anish Kumar (long-time MD) appears only in the Board section of FY2025-26, and Anirban Ghose is the 'present MD'.",
+    "Impact figures largely describe government programmes TRI supports (Lakhpati Didi, NRLM). Attribution is TRI-reported and not independently evaluated."
+  ],
+  "insights": [
+    "TRI's real asset is deep embedding in government (MoRD/DAY-NRLM, state SRLMs, Panchayati Raj). It is a distribution partner for tech non-profits more than a candidate. Outreach could pitch TRI as a deployment partner or mentor for Delta cohort organizations.",
+    "Anirban Ghose pioneered automated SHG bookkeeping and is a Senior Fellow of TRI's Foundation for Inclusive Technology (with Dhwani). He is the most tech-inclined leader and the natural contact for any tech conversation.",
+    "TRI is listed on the Social Stock Exchange and publishes a social-audited 'investment mobilised' figure (₹5,024 crore in FY26), a signal of strong reporting discipline for any funder or partner conversation."
+  ]
+}
