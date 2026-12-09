@@ -1,0 +1,68 @@
+[
+ {"org": "Inqui-Lab Foundation", "deep_file": "inqui-lab-foundation.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(ii)"], "other_items": [],
+  "primary_program": "Design-thinking / problem-solving education (UniSolve School Innovation Challenge, Think & Make, Jigyasa Club, YFSI) delivered through state school systems",
+  "beneficiaries": "Mainly government and welfare-school students aged 12-19 (Telangana, Tamil Nadu, Karnataka, AP, Odisha) and college youth; some private-school work",
+  "share_in_i_iii": "~100% of programs (all are school/college education); exact share for government vs private schools unknown",
+  "reasoning": "Every program Inqui-Lab lists is student education (problem-solving, innovation and 21st-century skills), which is item (ii) education [1][3]. Independent coverage confirms that its flagship School Innovation Challenge targets government high schools with the state government and UNICEF, for example 64,583 students from 4,564 schools in 2023 [2][4]. give.do classifies it as Education / Child & Youth Development / Skill Development with 80G and 12A, and notes that some work also happens in private schools [3].",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://inquilabfoundation.org/", "tier":"T3", "date":"undated", "evidence":"Programs: Think & Make (grades 8-9), UniSolve (with UNICEF Office of Innovation and YuWaah), YFSI, Jigyasa Club (Odisha govt), Project DESI, Maya Bazaar; testimonials from government and welfare schools"},
+   {"n":2, "url":"https://telanganatoday.com/state-unveils-telangana-school-innovation-challenge-2021", "tier":"T2", "date":"2021", "evidence":"Telangana School Innovation Challenge for government schools launched by the state with UNICEF, YuWaah and Inqui-Lab, covering 5,000+ schools in 33 districts"},
+   {"n":3, "url":"https://give.do/discover/19ZP/inqui-lab-inventions-foundation", "tier":"T2", "date":"undated", "evidence":"Sectors: Education, Child & Youth Development, Skill Development; youth aged 12-19; 250,000+ students; 80G and 12A listed, CSR-1 not available; Think & Make runs in public and private schools"},
+   {"n":4, "url":"https://telanganatoday.com/ts-school-innovation-challenge-conducted-to-promote-design-thinking-innovation", "tier":"T2", "date":"2023", "evidence":"Third edition: 64,583 students from 4,564 schools"},
+   {"n":5, "url":"https://inquilabfoundation.org/wp-content/uploads/2025/07/Annual-Report-2023-2024-1.pdf", "tier":"T3", "date":"2025-07", "evidence":"FY23-24: 1.9 lakh students and 11,800 teachers via the AIM ATL Marathon; Jigyasa Club in about 8,000 Odisha government high schools (per the deep profile)"}
+  ]},
+ {"org": "Open Healthcare Network Foundation", "deep_file": "open-healthcare-network-foundation.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(i)"], "other_items": ["(iv) animal welfare (minor: Care Janwar veterinary module)"],
+  "primary_program": "CARE, an open-source EMR/HMIS Digital Public Good, self-hosted by state governments and public hospitals for TeleICU, palliative care, maternal and child health and hospital workflows",
+  "beneficiaries": "Patients of government/public hospitals and home-based palliative care (largely people who cannot afford private care), plus the health workers and state health systems serving them",
+  "share_in_i_iii": "~95% of programs (health care); a small veterinary module (Care Janwar) is outside",
+  "reasoning": "The organization's only product is CARE, a hospital and health-system platform covering emergency and critical care, TeleICU, mother and child health and palliative care, so its work is health care under item (i) [1]. Independent sources show the end beneficiaries are public-health patients. 10BedICU runs CARE in 200+ government hospitals, where 'the majority of people who cannot afford private hospitals go for critical care' [2]. In Kerala it is used with NHM for home-based palliative care [3]. This is systems strengthening through government, which the calibration counts as (i).",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://ohc.network/", "tier":"T3", "date":"2026", "evidence":"CARE: open-source EMR that 'governments, hospitals and clinics run themselves, from the front desk to the ICU'; TeleICU, emergency/critical care, mother and child health, palliative care, veterinary care"},
+   {"n":2, "url":"https://openai.com/index/10bedicu/", "tier":"T2", "date":"undated", "evidence":"10BedICU sets up ICUs in government hospitals running the CARE telehealth/EMR platform; 200+ hospitals in nine states; brings critical care to rural areas for people who cannot afford private hospitals"},
+   {"n":3, "url":"https://analyticsindiamag.com/ai-features/forget-propreitary-llms-open-networks-can-unlock-health-ais-upi-moment", "tier":"T2", "date":"2026-09", "evidence":"CARE began as the Kerala COVID 'War Room' system; open, FHIR-based health infrastructure (search snippets also mention the Kerala NHM home-based palliative care collaboration)"},
+   {"n":4, "url":"https://www.digitalpublicgoods.net/r/care", "tier":"T2", "date":"2023-03", "evidence":"CARE is a verified Digital Public Good (health), per the deep profile"}
+  ]},
+ {"org": "PUCAR (Public Collective for Avoidance and Resolution of Disputes)", "deep_file": "pucar.json", "previous": "Pass (flagged: secondary area)",
+  "verdict": "Pass (flagged: secondary area)", "items": ["(iii)"], "other_items": ["outside Schedule VII: judicial process reform / court technology and policy (Model Rules, SC AI-policy submissions)"],
+  "primary_program": "DRISTI open-source court platform powering Kerala HC's 24x7 ON Court in Kollam for cheque-dishonour (Sec 138 NI Act) cases, plus court-reform policy work",
+  "beneficiaries": "Litigants and advocates in Sec 138 cases in general (individuals and businesses), plus courts; no targeting of socially or economically backward groups is stated",
+  "share_in_i_iii": "unknown; the (iii) link is indirect (faster, cheaper, more accessible justice for all litigants, not targeted at disadvantaged groups)",
+  "reasoning": "Under the calibration, justice tech counts under (iii) when it reduces inequalities for disadvantaged people. PUCAR's court makes justice more accessible ('a court that goes to people'; SMS alerts; disposal in about 191 days against about 2 years) [1][2]. However, its stated beneficiaries are litigants and advocates broadly in cheque-bounce cases, and neither its own pages nor independent coverage say it targets poor or marginalised people [1][3][4]. The access-to-justice link to (iii) is plausible but not its explicit primary purpose, so the earlier 'Pass (flagged: secondary area)' still holds.",
+  "confidence": "medium",
+  "sources": [
+   {"n":1, "url":"https://pucar.org/dristi/", "tier":"T3", "date":"2026-12", "evidence":"Beneficiaries named as litigants and advocates; 'a court that goes to people'; dashboard (8 Dec 2026): 2,715 cases, 2,456 litigants, median 191 days to disposal against about 2 years; only Sec 138 NI Act cases"},
+   {"n":2, "url":"https://thesouthfirst.com/news/justice-anytime-anywhere-kerala-launches-indias-first-24x7-on-court/", "tier":"T2", "date":"2024-11", "evidence":"Kerala HC Computer Committee with PUCAR launched the 24x7 ON Court so litigants, lawyers and judges can engage anytime, anywhere; cheque-bounce cases otherwise drag 2-4 years"},
+   {"n":3, "url":"https://www.barandbench.com/news/indias-first-24x7-online-court-launched-in-kollam-kerala", "tier":"T2", "date":"2024-11", "evidence":"India's first 24x7 online court started in Kollam on 20 Nov 2024, for Sec 138 NI Act cheque-bounce cases (no beneficiary targeting stated)"},
+   {"n":4, "url":"https://pucar.org/about/", "tier":"T3", "date":"undated", "evidence":"Mission: transform dispute resolution and restore trust for 'millions disillusioned'; no mention of poor or marginalised groups"}
+  ]},
+ {"org": "Vowels of the People Association (VOPA)", "deep_file": "vowels-of-the-people-association.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(ii)", "(i)", "(iii)"], "other_items": [],
+  "primary_program": "Free vernacular digital learning (V-School) and the statewide NIPUN Maharashtra FLN assessment platform for SCERT Maharashtra; secondary school mental-health (MYCA) and addiction-prevention (SAIYAM) programs",
+  "beneficiaries": "Government and government-aided school children in Maharashtra (grades 2-5 FLN, State Board learners), including rural, low-income and tribal ashram-school students, and their teachers",
+  "share_in_i_iii": "~90%+ of programs in (ii) education; mental health (i) is a smaller secondary share",
+  "reasoning": "VOPA's main platforms are school-education tools: V-School free vernacular learning and the NIPUN Maharashtra FLN assessment used across 70,000+ government and aided schools. Both fall under item (ii) [1][3]. Independent coverage shows V-School serves low-income rural children who 'didn't have money to spend on online classes', including through a Tribal Development Department partnership, which also supports (iii) [2]. Its MYCA/SAIYAM mental-health and addiction-prevention work adds preventive health (i) as a secondary area [1].",
+  "confidence": "high",
+  "sources": [
+   {"n":1, "url":"https://vopa.in/about", "tier":"T3", "date":"2026", "evidence":"Section 8 non-profit (2018) building platforms for education and mental health systems with state governments; began with 'underserved communities in Maharashtra'"},
+   {"n":2, "url":"https://www.thebetterindia.com/294527/maharashtra-man-develops-unique-free-learning-app-for-rural-children-vopa-vschool/amp/", "tier":"T2", "date":"2022-08", "evidence":"Free learning app for rural children in Marathwada who could not afford online classes; adopted by Beed, Jalgaon and Nashik Zila Parishads and the Tribal Development Department"},
+   {"n":3, "url":"https://education21.in/?p=5117", "tier":"T2", "date":"2023-08", "evidence":"V-School: 3M students and 40,000 teachers, free State Board content in Marathi, Semi-English and Urdu"},
+   {"n":4, "url":"https://give.do/discover/18P9/vopa-vowels-of-the-people-association/", "tier":"T2", "date":"undated", "evidence":"Listed as an education non-profit (search result)"}
+  ]},
+ {"org": "Ally (Ally For Mental Health Foundation)", "deep_file": "ally.json", "previous": "Pass",
+  "verdict": "Pass", "items": ["(i)", "(ii)"], "other_items": [],
+  "primary_program": "Open-source AI tools for the mental-health workforce: Ally Learn (voice-AI roleplay training, debrief, supervisor review) and Ally Assist (session notes copilot)",
+  "beneficiaries": "Counsellors, lay and community helpers (teachers, ASHA workers, caregivers, helpline volunteers) at partner NGOs, and through them people needing mental health care, especially in rural and underserved regions",
+  "share_in_i_iii": "~100% of programs (mental health care capacity); end-beneficiary reach is unquantified",
+  "reasoning": "Ally's whole output is tooling to train and support people who deliver mental health care. That is health care under item (i), working through workforce capacity, plus employment-enhancing vocational skills for counsellors under item (ii) [1][2]. ElevenLabs' Impact Program announcement says Ally trains teachers, ASHA workers and caregivers to close the shortage of mental-health professionals 'particularly in rural and underserved regions' [3]. The link to end beneficiaries is indirect, and no reach numbers are public. The Schedule VII fit is still clear.",
+  "confidence": "medium",
+  "sources": [
+   {"n":1, "url":"https://helloally.ai/", "tier":"T3", "date":"2025", "evidence":"Not-for-profit building digital public goods 'that help care scale'; simulation creator for trainers and copilot for counsellors; care is delivered by 'families, teachers, peers, managers, health workers, volunteers'"},
+   {"n":2, "url":"https://www.keyvalue.systems/success-stories/ally/", "tier":"T3", "date":"undated", "evidence":"Engineering partner case study: platform helps mental health organizations train, practise and deliver care; training extended to families, teachers and community volunteers; addresses the critical shortage of mental health professionals"},
+   {"n":3, "url":"https://analyticsindiamag.com/ai-news/elevenlabs-expands-impact-programme-to-india-launches-professors-initiative-at-iit-delhi", "tier":"T2", "date":"2026-02", "evidence":"Ally will use ElevenLabs voice tech for AI mental-health training simulations for teachers, ASHA workers and caregivers; co-founder cites a shortage of trained professionals in rural and underserved regions"},
+   {"n":4, "url":"https://www.actgrants.in/portfolio", "tier":"T2", "date":"undated", "evidence":"ACT Grants portfolio: 'Building an open-source tech stack to scale and supercharge India's mental health workforce' (per the deep profile)"}
+  ]}
+]
